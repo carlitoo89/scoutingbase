@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ScoutingBase — Carlos Almagro</title>
+<script src="data/competiciones.js"></script>
+<script src="data/dhc-unica.js"></script>
+<style>
+  :root {
+    --blue: #0057E7; --blue-dark: #0041B3; --blue-soft: #EEF4FF;
+    --bg: #F4F7FB; --card: #FFFFFF; --text: #0F172A; --muted: #64748B;
+    --border: #E2E8F0; --radius: 12px; --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  body { background: var(--bg); color: var(--text); display: flex; min-height: 100vh; }
+  .sidebar { width: 220px; background: var(--blue); color: #fff; padding: 20px 14px; display: flex; flex-direction: column; gap: 6px; position: fixed; inset: 0 auto 0 0; z-index: 20; }
+  .brand { display: flex; align-items: center; gap: 10px; padding: 4px 6px 18px; border-bottom: 1px solid rgba(255,255,255,0.18); margin-bottom: 8px; }
+  .brand-logo { width: 40px; height: 40px; border-radius: 10px; object-fit: cover; background: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; color: var(--blue); font-size: 16px; flex-shrink: 0; }
+  .brand-text b { display: block; font-size: 15px; }
+  .brand-text span { font-size: 11px; opacity: 0.85; }
+  .nav-btn { border: 0; background: transparent; color: rgba(255,255,255,0.88); padding: 10px 12px; border-radius: 9px; text-align: left; font-size: 14px; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 9px; }
+  .nav-btn:hover, .nav-btn.active { background: rgba(255,255,255,0.18); color: #fff; }
+  .sidebar-footer { margin-top: auto; display: flex; flex-direction: column; gap: 6px; }
+  .btn-white { background: #fff; color: var(--blue); border: 0; padding: 9px 12px; border-radius: 9px; font-weight: 700; cursor: pointer; font-size: 13px; }
+  .main { margin-left: 220px; flex: 1; padding: 22px 26px; max-width: 1360px; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; gap: 12px; flex-wrap: wrap; }
+  .topbar h1 { font-size: 22px; font-weight: 800; color: var(--blue-dark); }
+  .btn { border: 0; border-radius: 9px; padding: 8px 14px; font-weight: 700; font-size: 13px; cursor: pointer; }
+  .btn-primary { background: var(--blue); color: #fff; }
+  .btn-outline { background: #fff; color: var(--blue); border: 1px solid var(--blue); }
+  .btn-ghost { background: var(--blue-soft); color: var(--blue-dark); }
+  .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 7px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
+  .kpi-num { font-size: 28px; font-weight: 800; color: var(--blue); line-height: 1.1; }
+  .kpi-label { font-size: 12px; color: var(--muted); font-weight: 600; margin-top: 4px; }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .input, select, textarea { border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 13px; background: #fff; color: var(--text); outline: none; }
+  .match-card { background: #fff; border: 1px solid var(--border); border-radius: 11px; padding: 12px 14px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; cursor: pointer; }
+  .match-card:hover { border-color: var(--blue); }
+  .team-side { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 13px; }
+  .team-side.away { justify-content: flex-end; text-align: right; }
+  .crest { width: 26px; height: 26px; object-fit: contain; }
+  .score-box { background: var(--blue-soft); color: var(--blue-dark); font-weight: 800; padding: 5px 11px; border-radius: 8px; font-size: 14px; text-align: center; min-width: 68px; }
+  .score-meta { font-size: 10px; color: var(--muted); text-align: center; margin-top: 2px; font-weight: 600; }
+  .player-row { display: flex; align-items: center; gap: 9px; padding: 7px 8px; border-radius: 8px; border-bottom: 1px solid #F1F5F9; cursor: pointer; }
+  .player-row:hover { background: var(--blue-soft); }
+  .dorsal { width: 24px; text-align: center; font-weight: 800; font-size: 12px; color: var(--muted); }
+  .avatar { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; background: var(--blue-soft); color: var(--blue-dark); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 11px; flex-shrink: 0; border: 1px solid var(--border); }
+  .avatar-lg { width: 64px; height: 64px; font-size: 20px; border: 2px solid var(--blue); }
+  .p-name { font-size: 13px; font-weight: 700; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .p-rep-count { font-size: 11px; font-weight: 700; color: var(--blue-dark); background: var(--blue-soft); padding: 2px 6px; border-radius: 6px; }
+  .plus-btn { width: 26px; height: 26px; border-radius: 7px; border: 1px solid var(--blue); background: #fff; color: var(--blue); font-weight: 800; cursor: pointer; }
+  .plus-btn:hover { background: var(--blue); color: #fff; }
+  .badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 99px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+  .b-5 { background: #DCFCE7; color: #166534; } .b-4 { background: #DBEAFE; color: #1E40AF; }
+  .b-3 { background: #FFEDD5; color: #9A3412; } .b-2 { background: #F1F5F9; color: #475569; } .b-1 { background: #FEE2E2; color: #991B1B; }
+  .modal-bg { position: fixed; inset: 0; background: rgba(15,23,42,0.48); display: none; align-items: center; justify-content: center; z-index: 50; padding: 16px; }
+  .modal-bg.open { display: flex; }
+  .modal { background: #fff; border-radius: 14px; width: 100%; max-width: 680px; max-height: 92vh; overflow-y: auto; padding: 20px; }
+  .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; gap: 10px; }
+  .close-x { background: #F1F5F9; border: 0; width: 30px; height: 30px; border-radius: 8px; font-size: 16px; cursor: pointer; font-weight: 700; }
+  .opt-group { margin-bottom: 12px; }
+  .opt-label { font-size: 12px; font-weight: 800; color: var(--muted); text-transform: uppercase; margin-bottom: 6px; }
+  .opt-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .opt-btn { border: 1px solid var(--border); background: #fff; padding: 7px 11px; border-radius: 8px; font-size: 12px; font-weight: 700; cursor: pointer; }
+  .opt-btn.sel { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .profile-head { display: flex; gap: 14px; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 14px; margin-bottom: 14px; flex-wrap: wrap; }
+  .comp-pill { border: 1px solid var(--border); background: #fff; border-radius: 99px; padding: 5px 12px; font-size: 12px; font-weight: 700; cursor: pointer; color: var(--blue-dark); }
+  .comp-pill.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .stats-bar { display: flex; gap: 14px; flex-wrap: wrap; background: var(--blue-soft); padding: 10px 14px; border-radius: 10px; font-weight: 800; font-size: 13px; color: var(--blue-dark); margin: 10px 0 14px; }
+  .report-item { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 10px; border: 1px solid var(--border); border-radius: 9px; margin-bottom: 7px; cursor: pointer; }
+  .ac-list { border: 1px solid var(--border); border-radius: 8px; max-height: 200px; overflow-y: auto; margin-top: 4px; background: #fff; }
+  .ac-item { display: flex; align-items: center; gap: 8px; padding: 7px 10px; cursor: pointer; border-bottom: 1px solid #F1F5F9; font-size: 12px; }
+  @media (max-width: 780px) { .sidebar { position: static; width: 100%; flex-direction: row; flex-wrap: wrap; } .main { margin-left: 0; padding: 14px; } .grid-2 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand">
+    <img src="logo.png" class="brand-logo" alt="CA" onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';" />
+    <div id="logoFallback" class="brand-logo" style="display:none;">CA</div>
+    <div class="brand-text"><b>ScoutingBase</b><span>Carlos Almagro</span></div>
+  </div>
+  <button class="nav-btn active" data-view="dashboard">📊 Dashboard</button>
+  <button class="nav-btn" data-view="jornadas">📅 Jornadas</button>
+  <button class="nav-btn" data-view="jugadores">🔎 Jugadores</button>
+  <button class="nav-btn" data-view="informes">📄 Informes</button>
+  <div class="sidebar-footer">
+    <button class="btn-white" onclick="openManualReport()">+ Informe manual</button>
+    <button class="nav-btn" style="font-size:12px;" onclick="exportJSON()">⬇️ Exportar JSON</button>
+  </div>
+</aside>
+<main class="main" id="app"></main>
+<div class="modal-bg" id="modalBg" onclick="if(event.target===this) closeModal()"><div class="modal" id="modalBody"></div></div>
+<script>
+const CATALOGO = window.RFAF_CATALOGO || { competiciones: [] };
+const COMP_MAP = window.RFAF_COMP_DATA || {};
+const DATA = (() => {
+  const keys = Object.keys(COMP_MAP);
+  if (!keys.length) return window.RFAF_DATA || { matches: [], playerPhotos: {}, jornadasDisponibles: [] };
+  const matches = [];
+  const playerPhotos = {};
+  const jSet = new Set();
+  let actualizado = "";
+  for (const k of keys) {
+    const c = COMP_MAP[k] || {};
+    (c.matches || []).forEach(m => matches.push(m));
+    Object.assign(playerPhotos, c.playerPhotos || {});
+    (c.jornadasDisponibles || []).forEach(j => jSet.add(Number(j)));
+    if ((c.actualizado || "") > actualizado) actualizado = c.actualizado;
+  }
+  return {
+    matches,
+    playerPhotos,
+    jornadasDisponibles: [...jSet].sort((a, b) => a - b),
+    actualizado,
+  };
+})();
+const PHOTOS = DATA.playerPhotos || {};
+const REPORTS_KEY = "scouting_reports_v3";
+const PROFILES_KEY = "scouting_profiles_v1";
+
+const CALIF_RANK = { "Firmar": 5, "Destacado": 4, "Seguimiento": 3, "Pendiente de ver": 2, "Descartar": 1 };
+const CALIF_EMOJI = { "Firmar": "🟢", "Destacado": "🔵", "Seguimiento": "🟠", "Pendiente de ver": "⚪", "Descartar": "🔴" };
+const CALIF_LIST = ["Firmar", "Destacado", "Seguimiento", "Pendiente de ver", "Descartar"];
+const ATTR_LIST = [
+  { v: "Diferencial", lbl: "★ Diferencial" },
+  { v: "Alta", lbl: "+ Alta" },
+  { v: "Correcta", lbl: "= Correcta" },
+  { v: "Limitada", lbl: "- Limitada" },
+];
+const TALLA_LIST = [
+  { v: "Alta", lbl: "▲ Alta" },
+  { v: "Media", lbl: "● Media" },
+  { v: "Baja", lbl: "▼ Baja" },
+];
+const PIE_LIST = ["Zurdo", "Ambidiestro", "Diestro"];
+
+let state = {
+  view: "dashboard",
+  federacion: "RFAF",
+  categoria: "Cadete",
+  division: "División de Honor",
+  grupo: "Grupo Único",
+  jornada: (DATA.jornadasDisponibles && DATA.jornadasDisponibles[0]) || 1,
+  matchId: null,
+  playerSearch: "",
+  playerClub: "",
+  playerComp: "",
+  playerYear: "",
+  playerCalif: "",
+};
+
+function loadReports() { try { return JSON.parse(localStorage.getItem(REPORTS_KEY) || "[]"); } catch { return []; } }
+function saveReports(arr) { localStorage.setItem(REPORTS_KEY, JSON.stringify(arr)); }
+function loadProfiles() { try { return JSON.parse(localStorage.getItem(PROFILES_KEY) || "{}"); } catch { return {}; } }
+function saveProfiles(obj) { localStorage.setItem(PROFILES_KEY, JSON.stringify(obj)); }
+
+function initials(name) {
+  if (!name) return "?";
+  const parts = name.replace(",", " ").trim().split(/\s+/).filter(Boolean);
+  return ((parts[0]?.[0] || "") + (parts[1]?.[0] || "")).toUpperCase() || "?";
+}
+function escapeHtml(s) {
+  return String(s || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+}
+function avatarHtml(pid, name, lg = false) {
+  const cls = lg ? "avatar avatar-lg" : "avatar";
+  const src = PHOTOS[pid];
+  if (src) return `<img class="${cls}" src="${src}" alt="${escapeHtml(name)}" />`;
+  return `<div class="${cls}">${initials(name)}</div>`;
+}
+function badgeHtml(calif) {
+  if (!calif) return "";
+  const r = CALIF_RANK[calif] || 2;
+  return `<span class="badge b-${r}">${CALIF_EMOJI[calif] || ""} ${escapeHtml(calif)}</span>`;
+}
+function getBestCalif(reports) {
+  let best = ""; let bestR = 0;
+  for (const rep of reports) {
+    const r = CALIF_RANK[rep.calificacion] || 0;
+    if (r > bestR) { bestR = r; best = rep.calificacion; }
+  }
+  return best;
+}
+
+function buildPlayerIndex() {
+  const map = {};
+  const profiles = loadProfiles();
+  const reports = loadReports();
+  for (const m of (DATA.matches || [])) {
+    const comp = m.competicion || DATA.competicion || "División de Honor Cadete";
+    const add = (p, club, isStarter) => {
+      if (!p || !p.playerId) return;
+      if (!map[p.playerId]) {
+        const prof = profiles[p.playerId] || {};
+        map[p.playerId] = {
+          playerId: p.playerId, name: p.name, number: p.number || "", club,
+          birthDate: prof.birthDate || "", lateralidad: prof.lateralidad || "", talla: prof.talla || "",
+          isManual: false, comps: {}, reports: [],
+        };
+      }
+      const rec = map[p.playerId];
+      rec.number = p.number || rec.number;
+      rec.club = club || rec.club;
+      if (!rec.comps[comp]) rec.comps[comp] = { T: 0, S: 0, G: 0, A: 0, R: 0 };
+      if (isStarter) rec.comps[comp].T += 1; else rec.comps[comp].S += 1;
+      const ev = (m.events || {})[p.playerId];
+      if (ev) {
+        rec.comps[comp].G += ev.goals || 0;
+        rec.comps[comp].A += ev.yellow || 0;
+        rec.comps[comp].R += ev.red || 0;
+      }
+    };
+    (m.homeStarters || []).forEach(p => add(p, m.home, true));
+    (m.homeBench || []).forEach(p => add(p, m.home, false));
+    (m.awayStarters || []).forEach(p => add(p, m.away, true));
+    (m.awayBench || []).forEach(p => add(p, m.away, false));
+  }
+  for (const rep of reports) {
+    if (!rep.playerId) continue;
+    if (!map[rep.playerId]) {
+      const prof = profiles[rep.playerId] || {};
+      map[rep.playerId] = {
+        playerId: rep.playerId, name: prof.name || rep.playerName || rep.playerId,
+        number: prof.number || "", club: prof.club || rep.club || "Manual",
+        birthDate: prof.birthDate || "", lateralidad: prof.lateralidad || rep.lateralidad || "",
+        talla: prof.talla || rep.talla || "", isManual: rep.playerId.startsWith("manual_"),
+        comps: {}, reports: [],
+      };
+    }
+    const rec = map[rep.playerId];
+    const comp = rep.competicion || "Otro";
+    if (!rec.comps[comp]) rec.comps[comp] = { T: 0, S: 0, G: 0, A: 0, R: 0 };
+    rec.reports.push(rep);
+    if (!rec.lateralidad && rep.lateralidad) rec.lateralidad = rep.lateralidad;
+    if (!rec.talla && rep.talla) rec.talla = rep.talla;
+  }
+  Object.values(map).forEach(p => {
+    p.reports.sort((a, b) => (b.createdAt || "").localeCompare(a.createdAt || ""));
+    p.bestCalif = getBestCalif(p.reports);
+  });
+  return map;
+}
+
+document.querySelectorAll(".nav-btn[data-view]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    state.view = btn.dataset.view; state.matchId = null;
+    document.querySelectorAll(".nav-btn[data-view]").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active"); render();
+  });
+});
+
+function render() {
+  const app = document.getElementById("app");
+  if (state.matchId) { renderMatch(app); return; }
+  if (state.view === "dashboard") renderDashboard(app);
+  else if (state.view === "jornadas") renderJornadas(app);
+  else if (state.view === "jugadores") renderJugadores(app);
+  else if (state.view === "informes") renderInformes(app);
+}
+
+function renderDashboard(app) {
+  const reports = loadReports();
+  const idx = buildPlayerIndex();
+  const allP = Object.values(idx);
+  const topFirmar = allP.filter(p => p.bestCalif === "Firmar").length;
+  const topDest = allP.filter(p => p.bestCalif === "Destacado").length;
+  const actas = (DATA.matches || []).filter(m => (m.homeStarters || []).length > 0).length;
+  const recent = [...reports].sort((a, b) => (b.createdAt || "").localeCompare(a.createdAt || "")).slice(0, 6);
+  app.innerHTML = `
+    <div class="topbar"><h1>Dashboard</h1><button class="btn btn-primary" onclick="openManualReport()">+ Informe manual</button></div>
+    <div class="grid-4">
+      <div class="card"><div class="kpi-num">${(DATA.matches || []).length}</div><div class="kpi-label">Partidos</div></div>
+      <div class="card"><div class="kpi-num">${actas}</div><div class="kpi-label">Actas con alineación</div></div>
+      <div class="card"><div class="kpi-num">${allP.length}</div><div class="kpi-label">Jugadores únicos</div></div>
+      <div class="card"><div class="kpi-num">${reports.length}</div><div class="kpi-label">Informes guardados</div></div>
+      <div class="card"><div class="kpi-num" style="color:#166534;">${topFirmar}</div><div class="kpi-label">🟢 Firmar</div></div>
+      <div class="card"><div class="kpi-num" style="color:#1E40AF;">${topDest}</div><div class="kpi-label">🔵 Destacado</div></div>
+    </div>
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h3 style="font-size:15px;">Últimos informes</h3>
+        <span style="font-size:11px;color:var(--muted);">Actualizado: ${escapeHtml(DATA.actualizado || "-")}</span>
+      </div>
+      ${recent.length ? recent.map(r => `
+        <div class="report-item" onclick="openPlayer('${escapeHtml(r.playerId)}')">
+          <div style="display:flex;align-items:center;gap:10px;">
+            ${avatarHtml(r.playerId, r.playerName)}
+            <div><div style="font-weight:700;font-size:13px;">${escapeHtml(r.playerName || r.playerId)}</div>
+            <div style="font-size:11px;color:var(--muted);">${escapeHtml(r.competicion || "")} · ${escapeHtml(r.date || "")} · ${escapeHtml(r.scoutName || "Carlos Almagro")}</div></div>
+          </div>
+          ${badgeHtml(r.calificacion)}
+        </div>`).join("") : `<div style="color:var(--muted);font-size:13px;padding:12px 0;">Todavía no hay informes guardados. Entra en una jornada o crea un informe manual.</div>`}
+    </div>`;
+}
+
+function enrichMatchesMeta() {
+  return (DATA.matches || []).map(m => ({
+    ...m,
+    federacion: m.federacion || "RFAF",
+    categoria: m.categoria || "Cadete",
+    division: m.division || "División de Honor",
+    grupo: m.grupo || "Grupo Único",
+  }));
+}
+
+function renderJornadas(app) {
+  const allM = enrichMatchesMeta();
+
+  const feds = [...new Set(allM.map(m => m.federacion))].sort();
+  if (!feds.includes(state.federacion)) state.federacion = feds[0] || "";
+  const mFed = allM.filter(m => m.federacion === state.federacion);
+
+  const cats = [...new Set(mFed.map(m => m.categoria))].sort();
+  if (!cats.includes(state.categoria)) state.categoria = cats[0] || "";
+  const mCat = mFed.filter(m => m.categoria === state.categoria);
+
+  const divs = [...new Set(mCat.map(m => m.division))].sort();
+  if (!divs.includes(state.division)) state.division = divs[0] || "";
+  const mDiv = mCat.filter(m => m.division === state.division);
+
+  const grps = [...new Set(mDiv.map(m => m.grupo))].sort();
+  if (!grps.includes(state.grupo)) state.grupo = grps[0] || "";
+  const mGrp = mDiv.filter(m => m.grupo === state.grupo);
+
+  const jList = [...new Set(mGrp.map(m => Number(m.jornadaNum)).filter(n => !isNaN(n)))].sort((a, b) => a - b);
+  if (!jList.includes(Number(state.jornada))) state.jornada = jList[0] || 1;
+
+  const matches = mGrp.filter(m => Number(m.jornadaNum) === Number(state.jornada));
+
+  app.innerHTML = `
+    <div class="topbar">
+      <h1>Buscar Partidos</h1>
+      <span style="font-size:12px;color:var(--muted);font-weight:700;">${matches.length} partidos</span>
+    </div>
+    <div class="card" style="margin-bottom:14px;">
+      <div class="filters" style="margin-bottom:0;">
+        <div style="display:flex;flex-direction:column;gap:4px;">
+          <span class="opt-label" style="margin:0;">Federación</span>
+          <select class="input" onchange="state.federacion=this.value; state.categoria=''; state.division=''; state.grupo=''; render();">
+            ${feds.map(v => `<option value="${escapeHtml(v)}" ${state.federacion === v ? "selected" : ""}>${escapeHtml(v)}</option>`).join("")}
+          </select>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:4px;">
+          <span class="opt-label" style="margin:0;">Categoría</span>
+          <select class="input" onchange="state.categoria=this.value; state.division=''; state.grupo=''; render();">
+            ${cats.map(v => `<option value="${escapeHtml(v)}" ${state.categoria === v ? "selected" : ""}>${escapeHtml(v)}</option>`).join("")}
+          </select>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:4px;">
+          <span class="opt-label" style="margin:0;">División</span>
+          <select class="input" onchange="state.division=this.value; state.grupo=''; render();">
+            ${divs.map(v => `<option value="${escapeHtml(v)}" ${state.division === v ? "selected" : ""}>${escapeHtml(v)}</option>`).join("")}
+          </select>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:4px;">
+          <span class="opt-label" style="margin:0;">Grupo</span>
+          <select class="input" onchange="state.grupo=this.value; render();">
+            ${grps.map(v => `<option value="${escapeHtml(v)}" ${state.grupo === v ? "selected" : ""}>${escapeHtml(v)}</option>`).join("")}
+          </select>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:4px;">
+          <span class="opt-label" style="margin:0;">Jornada</span>
+          <select class="input" onchange="state.jornada=this.value; render();">
+            ${jList.map(j => `<option value="${j}" ${Number(state.jornada) === j ? "selected" : ""}>Jornada ${j}</option>`).join("")}
+          </select>
+        </div>
+      </div>
+    </div>
+    <div style="display:grid;gap:10px;">
+      ${matches.length ? matches.map(m => {
+        const hasActa = (m.homeStarters || []).length > 0;
+        return `<div class="match-card" onclick="state.matchId='${m.id}'; render();">
+          <div class="team-side">${m.homeCrest ? `<img class="crest" src="${m.homeCrest}" />` : ""}<span>${escapeHtml(m.home)}</span></div>
+          <div><div class="score-box">${escapeHtml(m.score)}</div><div class="score-meta">${escapeHtml(m.date)} ${hasActa ? "· ✅ Acta" : ""}</div></div>
+          <div class="team-side away"><span>${escapeHtml(m.away)}</span>${m.awayCrest ? `<img class="crest" src="${m.awayCrest}" />` : ""}</div>
+        </div>`;
+      }).join("") : `<div class="card" style="color:var(--muted);font-size:13px;">No hay partidos para esta selección.</div>`}
+    </div>`;
+}
+
+function renderMatch(app) {
+  const m = (DATA.matches || []).find(x => x.id === state.matchId);
+  if (!m) { state.matchId = null; render(); return; }
+  const idx = buildPlayerIndex();
+  const renderTeamList = (title, starters, bench, club) => {
+    const row = (p) => {
+      const rec = idx[p.playerId] || { reports: [], bestCalif: "" };
+      const cnt = rec.reports.length;
+      const ev = (m.events || {})[p.playerId];
+      const evTxt = ev ? `${ev.goals ? " ⚽" + ev.goals : ""}${ev.yellow ? " 🟨" + ev.yellow : ""}${ev.red ? " 🟥" + ev.red : ""}` : "";
+      return `<div class="player-row" onclick="openPlayer('${p.playerId}')">
+        <div class="dorsal">${escapeHtml(p.number)}</div>${avatarHtml(p.playerId, p.name)}
+        <div class="p-name">${escapeHtml(p.name)}<span style="font-size:11px;font-weight:600;color:var(--muted);">${evTxt}</span></div>
+        ${cnt ? `<span class="p-rep-count">📄${cnt}</span> ${badgeHtml(rec.bestCalif)}` : ""}
+        <button class="plus-btn" title="Nuevo informe" onclick="event.stopPropagation(); openReportModal('${p.playerId}','${escapeHtml(p.name)}','${escapeHtml(club)}','${m.id}','${escapeHtml(m.competicion || "División de Honor Cadete")}','${escapeHtml(m.date)}')">+</button>
+      </div>`;
+    };
+    return `<div class="card"><h3 style="font-size:15px;margin-bottom:10px;color:var(--blue-dark);">${escapeHtml(title)}</h3>
+      <div class="opt-label">Titulares</div>${starters.length ? starters.map(row).join("") : `<div style="color:var(--muted);font-size:12px;margin-bottom:10px;">Sin acta descargada todavía.</div>`}
+      <div class="opt-label" style="margin-top:12px;">Suplentes</div>${bench.map(row).join("")}</div>`;
+  };
+  app.innerHTML = `<div class="topbar"><div style="display:flex;align-items:center;gap:10px;">
+      <button class="btn btn-ghost btn-sm" onclick="state.matchId=null; render();">← Volver</button>
+      <h1>${escapeHtml(m.home)} ${escapeHtml(m.score)} ${escapeHtml(m.away)}</h1></div>
+      <span style="font-size:12px;color:var(--muted);font-weight:700;">${escapeHtml(m.jornada)} · ${escapeHtml(m.date)}</span></div>
+    <div class="grid-2">${renderTeamList(m.home, m.homeStarters || [], m.homeBench || [], m.home)}${renderTeamList(m.away, m.awayStarters || [], m.awayBench || [], m.away)}</div>`;
+}
+
+function renderJugadores(app) {
+  const idx = buildPlayerIndex();
+  const all = Object.values(idx);
+  const clubs = [...new Set(all.map(p => p.club).filter(Boolean))].sort();
+  const comps = [...new Set(all.flatMap(p => Object.keys(p.comps)))].sort();
+  const filtered = all.filter(p => {
+    if (state.playerSearch && !p.name.toLowerCase().includes(state.playerSearch.toLowerCase())) return false;
+    if (state.playerClub && p.club !== state.playerClub) return false;
+    if (state.playerComp && !p.comps[state.playerComp]) return false;
+    if (state.playerYear && !(p.birthDate || "").includes(state.playerYear)) return false;
+    if (state.playerCalif && p.bestCalif !== state.playerCalif) return false;
+    return true;
+  }).sort((a, b) => (CALIF_RANK[b.bestCalif] || 0) - (CALIF_RANK[a.bestCalif] || 0) || a.name.localeCompare(b.name));
+  app.innerHTML = `<div class="topbar"><h1>Jugadores (${filtered.length})</h1><button class="btn btn-primary" onclick="openManualReport()">+ Informe manual</button></div>
+    <div class="filters">
+      <input class="input" placeholder="Buscar nombre..." value="${escapeHtml(state.playerSearch)}" oninput="state.playerSearch=this.value; renderJugadores(document.getElementById('app'));" />
+      <select onchange="state.playerClub=this.value; render();"><option value="">Todos los clubes</option>${clubs.map(c => `<option value="${escapeHtml(c)}" ${state.playerClub === c ? "selected" : ""}>${escapeHtml(c)}</option>`).join("")}</select>
+      <select onchange="state.playerComp=this.value; render();"><option value="">Todas las competiciones</option>${comps.map(c => `<option value="${escapeHtml(c)}" ${state.playerComp === c ? "selected" : ""}>${escapeHtml(c)}</option>`).join("")}</select>
+      <input class="input" style="width:120px;" placeholder="Año nac." value="${escapeHtml(state.playerYear)}" oninput="state.playerYear=this.value; renderJugadores(document.getElementById('app'));" />
+      <select onchange="state.playerCalif=this.value; render();"><option value="">Todas las calificaciones</option>${CALIF_LIST.map(c => `<option value="${c}" ${state.playerCalif === c ? "selected" : ""}>${CALIF_EMOJI[c]} ${c}</option>`).join("")}</select>
+    </div>
+    <div class="card">${filtered.slice(0, 120).map(p => `<div class="player-row" onclick="openPlayer('${p.playerId}')">
+      <div class="dorsal">${escapeHtml(p.number || "-")}</div>${avatarHtml(p.playerId, p.name)}
+      <div class="p-name">${escapeHtml(p.name)} <span style="font-size:11px;color:var(--muted);font-weight:600;">· ${escapeHtml(p.club)} ${p.birthDate ? "· " + escapeHtml(p.birthDate) : ""}</span></div>
+      ${p.reports.length ? `<span class="p-rep-count">📄${p.reports.length}</span> ${badgeHtml(p.bestCalif)}` : ""}
+      <button class="plus-btn" onclick="event.stopPropagation(); openReportModal('${p.playerId}','${escapeHtml(p.name)}','${escapeHtml(p.club)}','','División de Honor Cadete','')">+</button>
+    </div>`).join("")}</div>`;
+}
+
+function renderInformes(app) {
+  const reports = loadReports().sort((a, b) => (b.createdAt || "").localeCompare(a.createdAt || ""));
+  app.innerHTML = `<div class="topbar"><h1>Informes guardados (${reports.length})</h1><button class="btn btn-outline" onclick="exportJSON()">⬇️ Exportar JSON</button></div>
+    <div class="card">${reports.length ? reports.map(r => `<div class="report-item" onclick="openReportDetail('${r.id}')">
+      <div style="display:flex;align-items:center;gap:10px;">${avatarHtml(r.playerId, r.playerName)}
+        <div><div style="font-weight:700;font-size:13px;">${escapeHtml(r.playerName || r.playerId)} <span style="font-size:11px;color:var(--muted);">· ${escapeHtml(r.club || "")}</span></div>
+        <div style="font-size:11px;color:var(--muted);">${escapeHtml(r.competicion || "")} · ${escapeHtml(r.date || "")} · ${escapeHtml(r.scoutName || "Carlos Almagro")}</div></div></div>
+      ${badgeHtml(r.calificacion)}</div>`).join("") : `<div style="color:var(--muted);font-size:13px;">Sin informes todavía.</div>`}</div>`;
+}
+
+function openModal(html) { document.getElementById("modalBody").innerHTML = html; document.getElementById("modalBg").classList.add("open"); }
+function closeModal() { document.getElementById("modalBg").classList.remove("open"); }
+
+function openPlayer(playerId, selectedComp = null) {
+  const p = buildPlayerIndex()[playerId]; if (!p) return;
+  const comps = Object.keys(p.comps);
+  const comp = selectedComp || comps[0] || "";
+  const st = p.comps[comp] || { T: 0, S: 0, G: 0, A: 0, R: 0 };
+  openModal(`<div class="modal-head"><div style="font-size:12px;color:var(--muted);font-weight:700;">ID: ${escapeHtml(p.playerId)}</div><button class="close-x" onclick="closeModal()">×</button></div>
+    <div class="profile-head">${avatarHtml(p.playerId, p.name, true)}<div style="flex:1;">
+      <div style="font-size:19px;font-weight:800;">${p.number ? "#" + escapeHtml(p.number) + " " : ""}${escapeHtml(p.name)}</div>
+      <div style="font-size:13px;color:var(--muted);font-weight:600;">${escapeHtml(p.club)} ${p.birthDate ? "· " + escapeHtml(p.birthDate) : ""} ${p.lateralidad ? "· " + escapeHtml(p.lateralidad) : ""} ${p.talla ? "· Talla " + escapeHtml(p.talla) : ""}</div>
+      <div style="margin-top:6px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;">${p.bestCalif ? badgeHtml(p.bestCalif) : ""}<span style="font-size:12px;font-weight:700;color:var(--blue-dark);">📄 ${p.reports.length} informes</span></div></div>
+      <button class="btn btn-primary" onclick="openReportModal('${p.playerId}','${escapeHtml(p.name)}','${escapeHtml(p.club)}','','${escapeHtml(comp || "División de Honor Cadete")}','')">+ Informe</button></div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">${comps.map(c => `<button class="comp-pill ${c === comp ? "active" : ""}" onclick="openPlayer('${p.playerId}','${escapeHtml(c)}')">${escapeHtml(c)}</button>`).join("")}</div>
+    <div class="stats-bar"><span>▶️ ${st.T}T</span><span>🔄 ${st.S}S</span><span>⚽ ${st.G}</span><span>🟨 ${st.A}</span><span>🟥 ${st.R}</span></div>
+    <div style="display:flex;gap:8px;align-items:center;margin-bottom:14px;">
+      <input class="input" id="profBirth" placeholder="Año/Fecha nac. (ej. 2011)" value="${escapeHtml(p.birthDate)}" style="width:180px;" />
+      <button class="btn btn-outline btn-sm" onclick="saveBirthDate('${p.playerId}')">Guardar año</button></div>
+    <div class="opt-label">Histórico de informes</div>
+    ${p.reports.length ? p.reports.map(r => `<div class="report-item" onclick="openReportDetail('${r.id}')">
+      <div><div style="font-weight:700;font-size:13px;">${escapeHtml(r.competicion || "")} · ${escapeHtml(r.date || "")}</div>
+      <div style="font-size:11px;color:var(--muted);">Scout: ${escapeHtml(r.scoutName || "Carlos Almagro")}</div></div>${badgeHtml(r.calificacion)}</div>`).join("") : `<div style="font-size:12px;color:var(--muted);">Sin informes para este jugador todavía.</div>`}`);
+}
+
+function saveBirthDate(pid) {
+  const profiles = loadProfiles();
+  if (!profiles[pid]) profiles[pid] = {};
+  profiles[pid].birthDate = document.getElementById("profBirth").value.trim();
+  saveProfiles(profiles); openPlayer(pid);
+}
+
+let draft = {};
+function setDraft(k, v, el) {
+  draft[k] = v; el.parentElement.querySelectorAll(".opt-btn").forEach(b => b.classList.remove("sel")); el.classList.add("sel");
+}
+
+function openReportModal(playerId, playerName, club, matchId, competicion, date) {
+  draft = {
+    playerId, playerName, club, matchId: matchId || "", competicion: competicion || "División de Honor Cadete",
+    date: date || new Date().toISOString().slice(0, 10), scoutName: "Carlos Almagro",
+    calificacion: "Seguimiento", tecnica: "Correcta", tactica: "Correcta", fisica: "Correcta",
+    psicologica: "Correcta", talla: "Media", lateralidad: "Diestro", notes: ""
+  };
+  const group = (key, label, items) => `<div class="opt-group"><div class="opt-label">${label}</div><div class="opt-row">
+    ${items.map(it => {
+      const val = typeof it === "string" ? it : it.v; const lbl = typeof it === "string" ? it : it.lbl;
+      return `<button type="button" class="opt-btn ${draft[key] === val ? "sel" : ""}" onclick="setDraft('${key}','${escapeHtml(val)}',this)">${lbl}</button>`;
+    }).join("")}</div></div>`;
+  openModal(`<div class="modal-head"><h2 style="font-size:17px;color:var(--blue-dark);">Nuevo Informe — ${escapeHtml(playerName)}</h2><button class="close-x" onclick="closeModal()">×</button></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+      <input class="input" style="flex:1;" value="${escapeHtml(draft.competicion)}" placeholder="Competición" oninput="draft.competicion=this.value" />
+      <input class="input" style="width:140px;" value="${escapeHtml(draft.date)}" placeholder="Fecha" oninput="draft.date=this.value" />
+      <input class="input" style="width:160px;" value="${escapeHtml(draft.scoutName)}" placeholder="Scout" oninput="draft.scoutName=this.value" /></div>
+    ${group("calificacion", "Calificación actual", CALIF_LIST.map(c => ({ v: c, lbl: CALIF_EMOJI[c] + " " + c })))}
+    ${group("tecnica", "Técnica", ATTR_LIST)} ${group("tactica", "Táctica", ATTR_LIST)}
+    ${group("fisica", "Física", ATTR_LIST)} ${group("psicologica", "Psicológica", ATTR_LIST)}
+    ${group("talla", "Talla / Altura", TALLA_LIST)} ${group("lateralidad", "Pie / Lateralidad", PIE_LIST)}
+    <div class="opt-group"><div class="opt-label">Notas</div><textarea class="input" style="width:100%;min-height:70px;" placeholder="Observaciones breves..." oninput="draft.notes=this.value"></textarea></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;"><button class="btn btn-ghost" onclick="closeModal()">Cancelar</button><button class="btn btn-primary" onclick="saveDraftReport()">Guardar informe</button></div>`);
+}
+
+function saveDraftReport() {
+  const reports = loadReports();
+  reports.push({ ...draft, id: "rep_" + Date.now(), createdAt: new Date().toISOString() });
+  saveReports(reports); closeModal(); render();
+}
+
+function openReportDetail(repId) {
+  const rep = loadReports().find(r => r.id === repId); if (!rep) return;
+  openModal(`<div class="modal-head"><h2 style="font-size:17px;">${escapeHtml(rep.playerName)}</h2><button class="close-x" onclick="closeModal()">×</button></div>
+    <div style="margin-bottom:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;">${badgeHtml(rep.calificacion)}<span style="font-size:12px;color:var(--muted);">${escapeHtml(rep.competicion)} · ${escapeHtml(rep.date)} · ${escapeHtml(rep.scoutName)}</span></div>
+    <div class="stats-bar" style="font-size:12px;"><span>Técnica: ${escapeHtml(rep.tecnica)}</span><span>Táctica: ${escapeHtml(rep.tactica)}</span><span>Física: ${escapeHtml(rep.fisica)}</span><span>Psicológica: ${escapeHtml(rep.psicologica)}</span><span>Talla: ${escapeHtml(rep.talla)}</span><span>Pie: ${escapeHtml(rep.lateralidad)}</span></div>
+    <div class="card" style="background:#F8FAFC;font-size:13px;min-height:60px;">${escapeHtml(rep.notes || "Sin notas.")}</div>
+    <div style="display:flex;justify-content:space-between;margin-top:12px;"><button class="btn btn-ghost btn-sm" onclick="openPlayer('${rep.playerId}')">Ver ficha del jugador</button><button class="btn btn-sm" style="background:#FEE2E2;color:#991B1B;" onclick="deleteReport('${rep.id}')">Eliminar informe</button></div>`);
+}
+
+function deleteReport(repId) { saveReports(loadReports().filter(r => r.id !== repId)); closeModal(); render(); }
+
+function openManualReport() {
+  openModal(`<div class="modal-head"><h2 style="font-size:17px;color:var(--blue-dark);">+ Informe manual</h2><button class="close-x" onclick="closeModal()">×</button></div>
+    <div class="opt-label">Buscar jugador existente</div>
+    <input class="input" style="width:100%;" placeholder="Escribe nombre para autocompletar..." oninput="renderAc(this.value)" />
+    <div id="acResults"></div>
+    <div style="border-top:1px solid var(--border);margin:14px 0;padding-top:14px;">
+      <div class="opt-label">O crear jugador manual nuevo</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+        <input class="input" id="mName" style="flex:1;" placeholder="Nombre completo" />
+        <input class="input" id="mClub" style="flex:1;" placeholder="Club" />
+        <input class="input" id="mYear" style="width:110px;" placeholder="Año nac." /></div>
+      <button class="btn btn-primary" onclick="createManualAndReport()">Continuar al informe</button></div>`);
+}
+
+function renderAc(q) {
+  const box = document.getElementById("acResults");
+  if (!q || q.trim().length < 2) { box.innerHTML = ""; return; }
+  const hits = Object.values(buildPlayerIndex()).filter(p => p.name.toLowerCase().includes(q.toLowerCase())).slice(0, 8);
+  box.innerHTML = hits.length ? `<div class="ac-list">${hits.map(p => `<div class="ac-item" onclick="openReportModal('${p.playerId}','${escapeHtml(p.name)}','${escapeHtml(p.club)}','','Amistoso / Otro','')">${avatarHtml(p.playerId, p.name)}<div><b>${escapeHtml(p.name)}</b><div style="color:var(--muted);">${escapeHtml(p.club)} ${p.birthDate ? "· " + escapeHtml(p.birthDate) : ""} · ${escapeHtml(p.playerId)}</div></div></div>`).join("")}</div>` : "";
+}
+
+function createManualAndReport() {
+  const name = document.getElementById("mName").value.trim();
+  const club = document.getElementById("mClub").value.trim() || "Manual";
+  const year = document.getElementById("mYear").value.trim();
+  if (!name) return alert("Escribe el nombre del jugador.");
+  const pid = "manual_" + Date.now();
+  const profiles = loadProfiles(); profiles[pid] = { name, club, birthDate: year }; saveProfiles(profiles);
+  openReportModal(pid, name, club, "", "Amistoso / Otro", "");
+}
+
+function exportJSON() {
+  const payload = { exportedAt: new Date().toISOString(), reports: loadReports(), profiles: loadProfiles() };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+  a.download = "scoutingbase_backup_" + new Date().toISOString().slice(0, 10) + ".json"; a.click();
+}
+
+render();
+</script>
+</body>
+</html>
