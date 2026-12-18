@@ -1,0 +1,73 @@
+name: Actualizar ScoutingBase
+
+on:
+  schedule:
+    # Viernes 16:00 -> Solo horarios/previas
+    - cron: '0 15 * * 5'
+    # Lunes a Jueves 08:00 y 20:00 -> Tandas cortas de 4 actas
+    - cron: '0 7,19 * * 1,2,3,4'
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'Modo (horarios, actas o todo)'
+        required: false
+        default: 'actas'
+      comp:
+        description: 'Competición (dhc-unica o dhj-g4, vacío = ambas)'
+        required: false
+        default: ''
+      partido:
+        description: 'ID exacto de un partido en directo (opcional)'
+        required: false
+        default: ''
+      tanda:
+        description: 'Máximo de actas nuevas por ejecución'
+        required: false
+        default: '4'
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ejecutar sincronización
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODO="${{ github.event.inputs.modo || 'actas' }}"
+            COMP="${{ github.event.inputs.comp }}"
+            PARTIDO="${{ github.event.inputs.partido }}"
+            TANDA="${{ github.event.inputs.tanda || '4' }}"
+          else
+            DIA=$(date -u +%u)
+            if [ "$DIA" = "5" ]; then
+              MODO="horarios"
+            else
+              MODO="actas"
+            fi
+            COMP=""
+            PARTIDO=""
+            TANDA="4"
+          fi
+
+          CMD="python3 sync_multi.py --modo $MODO --tanda $TANDA"
+          [ -n "$COMP" ] && CMD="$CMD --comp $COMP"
+          [ -n "$PARTIDO" ] && CMD="$CMD --partido $PARTIDO"
+          echo "Ejecutando: $CMD"
+          $CMD
+
+      - name: Guardar cambios en GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ actas/ data.js rfaf_liga_completa.json || true
+          git diff --staged --quiet || (git commit -m "Actualización automática ($MODO)" && git push)
