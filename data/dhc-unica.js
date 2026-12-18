@@ -1,6 +1,6 @@
 window.RFAF_COMP_DATA = window.RFAF_COMP_DATA || {};
 window.RFAF_COMP_DATA["dhc-unica"] = {
-  "actualizado": "2026-12-18 13:27",
+  "actualizado": "2026-12-18 15:28",
   "competicion": "División de Honor Cadete",
   "jornada": 14,
   "jornadasDisponibles": [
@@ -383,266 +383,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
   },
   "matches": [
     {
-      "id": "dhc-j1-01",
+      "id": "dhc-unica-j1-2650180",
       "codActa": "2650180",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 1",
       "jornadaNum": 1,
-      "date": "10-09-2026",
-      "time": "19:30",
-      "home": "REAL BETIS BALOMPIE S.A.D.",
-      "away": "CORDOBA C.F.",
+      "date": "Por confirmar",
+      "time": "",
+      "home": "Local 1",
+      "away": "Visitante 1",
       "homeCrest": "",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650180&cod_acta=2650180",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j1-01.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_15530491",
-          "number": "1",
-          "name": "NARANJO RODRIGUEZ, IKER"
-        },
-        {
-          "playerId": "rfaf_14671771",
-          "number": "3",
-          "name": "SANCHEZ LEON, DARIO"
-        },
-        {
-          "playerId": "rfaf_9191540",
-          "number": "4",
-          "name": "ARTILLO GELO, JAVIER"
-        },
-        {
-          "playerId": "rfaf_8281081",
-          "number": "5",
-          "name": "NAVARRO PEREZ, BELTRAN"
-        },
-        {
-          "playerId": "rfaf_11110317",
-          "number": "6",
-          "name": "FERNANDEZ MARTIN, BRUNO"
-        },
-        {
-          "playerId": "rfaf_11980226",
-          "number": "7",
-          "name": "PERALTA TORRES, JUAN"
-        },
-        {
-          "playerId": "rfaf_34991147",
-          "number": "9",
-          "name": "COULIBALY CAMARA, MAMADOU"
-        },
-        {
-          "playerId": "rfaf_14596352",
-          "number": "10",
-          "name": "GONZÁLEZ CRUZ, EDUARDO"
-        },
-        {
-          "playerId": "rfaf_22531827",
-          "number": "11",
-          "name": "POLO MARTINEZ, TIAGO"
-        },
-        {
-          "playerId": "rfaf_15502366",
-          "number": "20",
-          "name": "DIAZ VELASCO, MARIO"
-        },
-        {
-          "playerId": "rfaf_5605792",
-          "number": "21",
-          "name": "RAMOS PEREZ, MARCO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_29978327",
-          "number": "13",
-          "name": "CASTRO CISNEROS, DANEL"
-        },
-        {
-          "playerId": "rfaf_8102971",
-          "number": "8",
-          "name": "RODRIGUEZ CASTAÑO, JESUS"
-        },
-        {
-          "playerId": "rfaf_5069321",
-          "number": "16",
-          "name": "GRUESO LOPEZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_9024848",
-          "number": "17",
-          "name": "MANCHEÑO VARGAS, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_14520544",
-          "number": "19",
-          "name": "MATITO MONTAÑO, JUAN"
-        },
-        {
-          "playerId": "rfaf_8395190",
-          "number": "22",
-          "name": "SINA CALDERON, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_39641926",
-          "number": "23",
-          "name": "AMUNEKE ALONSO, JOSEPH"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_5151008",
-          "number": "1",
-          "name": "CASTILLO MARTINEZ, ARTURO"
-        },
-        {
-          "playerId": "rfaf_10808211",
-          "number": "2",
-          "name": "UREÑA ROSA, PABLO"
-        },
-        {
-          "playerId": "rfaf_17736545",
-          "number": "3",
-          "name": "JARABA JIMÉNEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_10921523",
-          "number": "4",
-          "name": "RAMIREZ ROLDAN, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_9787872",
-          "number": "5",
-          "name": "RAMIREZ TORRES, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_10808960",
-          "number": "6",
-          "name": "RUIZ SARRASIN, ANDRES"
-        },
-        {
-          "playerId": "rfaf_8550024",
-          "number": "7",
-          "name": "PALACIOS VILCHES, AITOR"
-        },
-        {
-          "playerId": "rfaf_4215385",
-          "number": "8",
-          "name": "MORALES ROSAL, ANTONIO JESUS"
-        },
-        {
-          "playerId": "rfaf_8073682",
-          "number": "9",
-          "name": "CHAVES CONTINENTE, DAVID"
-        },
-        {
-          "playerId": "rfaf_5184749",
-          "number": "10",
-          "name": "CRISTINO CASTRO, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_14689057",
-          "number": "11",
-          "name": "CASTELLANO MUÑOZ DE LEON, MANUEL"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_5547122",
-          "number": "13",
-          "name": "DOMINGUEZ MOYA, ALVARO"
-        },
-        {
-          "playerId": "rfaf_11495722",
-          "number": "14",
-          "name": "DOMINGUEZ SAEZ, RODRIGO"
-        },
-        {
-          "playerId": "rfaf_14521222",
-          "number": "15",
-          "name": "ESCUDERO REY, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_11143639",
-          "number": "16",
-          "name": "GUTIERREZ DE RAVE JURADO, JAVIER"
-        },
-        {
-          "playerId": "rfaf_15558591",
-          "number": "17",
-          "name": "MOLERO CAMPOS, ANTONIO JOSE"
-        },
-        {
-          "playerId": "rfaf_32690479",
-          "number": "18",
-          "name": "MORANTE, LORENZO"
-        },
-        {
-          "playerId": "rfaf_14510993",
-          "number": "19",
-          "name": "LOPEZ MORENO, JUAN"
-        }
-      ],
-      "events": {
-        "rfaf_11980226": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "16"
-          ],
-          "cardMins": [
-            "A81'"
-          ]
-        },
-        "rfaf_5184749": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "33"
-          ],
-          "cardMins": []
-        },
-        "rfaf_5605792": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "49"
-          ],
-          "cardMins": []
-        },
-        "rfaf_14520544": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A77'"
-          ]
-        },
-        "rfaf_10921523": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A21'"
-          ]
-        },
-        "rfaf_15558591": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A78'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -650,282 +409,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j1-02",
+      "id": "dhc-unica-j1-2650184",
       "codActa": "2650184",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 1",
       "jornadaNum": 1,
-      "date": "12-09-2026",
-      "time": "12:00",
-      "home": "C.D. ALTAIR",
-      "away": "C.D. CULTURAL NUEVO MOLINO",
+      "date": "10-09-2026",
+      "time": "19:30",
+      "home": "CORDOBA C.F.",
+      "away": "C.D. ALTAIR",
       "homeCrest": "",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650184&cod_acta=2650184",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j1-02.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_8141736",
-          "number": "1",
-          "name": "MORALES MARQUEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_18321775",
-          "number": "2",
-          "name": "MORENO CALDERON, RUBEN"
-        },
-        {
-          "playerId": "rfaf_15315145",
-          "number": "3",
-          "name": "ANGULO MORENO, GERMAN"
-        },
-        {
-          "playerId": "rfaf_17696202",
-          "number": "4",
-          "name": "HERRERO LUNA, DARÍO"
-        },
-        {
-          "playerId": "rfaf_15368223",
-          "number": "5",
-          "name": "RIVAS NUÑEZ, JOAQUIN"
-        },
-        {
-          "playerId": "rfaf_34490352",
-          "number": "6",
-          "name": "CAMARGO FERRE, CHRISTIAN"
-        },
-        {
-          "playerId": "rfaf_10417403",
-          "number": "7",
-          "name": "GARCIA RODRIGUEZ, JOSE ANTONIO"
-        },
-        {
-          "playerId": "rfaf_10911139",
-          "number": "8",
-          "name": "BENITEZ CABALLERO, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_7994576",
-          "number": "9",
-          "name": "GORMAZ BAUTISTA, JESUS"
-        },
-        {
-          "playerId": "rfaf_11904172",
-          "number": "10",
-          "name": "GALLEGO COBANO, DIEGO"
-        },
-        {
-          "playerId": "rfaf_10418191",
-          "number": "11",
-          "name": "GARCIA FERNANDEZ, ALVARO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_9571678",
-          "number": "13",
-          "name": "CADENAS MORENO, MARIO"
-        },
-        {
-          "playerId": "rfaf_19264708",
-          "number": "12",
-          "name": "MATEOS ALVAREZ, PABLO FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_29306174",
-          "number": "14",
-          "name": "SEVILLANO JIMENEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_16994085",
-          "number": "15",
-          "name": "GARROTE LOZANO, JERONIMO"
-        },
-        {
-          "playerId": "rfaf_12530260",
-          "number": "16",
-          "name": "ROMERO QUINTANA, ROMEO"
-        },
-        {
-          "playerId": "rfaf_26694206",
-          "number": "17",
-          "name": "FERNANDEZ SANCHEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_18514937",
-          "number": "18",
-          "name": "MONTERO MEGIAS, ALONSO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_15536779",
-          "number": "23",
-          "name": "RAMIREZ CRUZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_9036938",
-          "number": "2",
-          "name": "BARRERA MENA, RAÚL"
-        },
-        {
-          "playerId": "rfaf_45601332",
-          "number": "3",
-          "name": "CHEN, YANXUAN"
-        },
-        {
-          "playerId": "rfaf_8952153",
-          "number": "8",
-          "name": "ARIAS MARQUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_12061033",
-          "number": "9",
-          "name": "VAZQUEZ VILLEGAS, JOSE ANGEL"
-        },
-        {
-          "playerId": "rfaf_8247267",
-          "number": "11",
-          "name": "DELGADO RODRIGUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_15347785",
-          "number": "18",
-          "name": "PEREZ PEREZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_26938472",
-          "number": "20",
-          "name": "GÓMEZ GÓMEZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_7535512",
-          "number": "22",
-          "name": "ROMERO GOMEZ, JESUS"
-        },
-        {
-          "playerId": "rfaf_12120270",
-          "number": "28",
-          "name": "RADU RADU, ALEXIS"
-        },
-        {
-          "playerId": "rfaf_19324196",
-          "number": "35",
-          "name": "TORONJO RODRIGUEZ, DANIEL"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_15347853",
-          "number": "1",
-          "name": "PEREZ PEREZ, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_11737406",
-          "number": "4",
-          "name": "BERMUDEZ ORREGO, JUAN MANUEL"
-        },
-        {
-          "playerId": "rfaf_36098741",
-          "number": "6",
-          "name": "SOSA CRUZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_30899596",
-          "number": "7",
-          "name": "RUESGA GONZALEZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_10386574",
-          "number": "10",
-          "name": "CHAVES SANTANA, JERO"
-        },
-        {
-          "playerId": "rfaf_8182771",
-          "number": "19",
-          "name": "VÁZQUEZ SÁNCHEZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_11650358",
-          "number": "30",
-          "name": "ARENAS CONTRERAS, JAVIER"
-        }
-      ],
-      "events": {
-        "rfaf_7994576": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "11"
-          ],
-          "cardMins": []
-        },
-        "rfaf_12120270": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "22"
-          ],
-          "cardMins": []
-        },
-        "rfaf_26694206": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "37"
-          ],
-          "cardMins": []
-        },
-        "rfaf_10911139": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "55"
-          ],
-          "cardMins": []
-        },
-        "rfaf_34490352": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A25'"
-          ]
-        },
-        "rfaf_19264708": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A80'"
-          ]
-        },
-        "rfaf_17696202": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A85'"
-          ]
-        },
-        "rfaf_45601332": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A40'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -933,283 +435,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j1-03",
+      "id": "dhc-unica-j1-2650181",
       "codActa": "2650181",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 1",
       "jornadaNum": 1,
       "date": "12-09-2026",
-      "time": "14:15",
-      "home": "U.D. ALMERIA S.A.D.",
-      "away": "R.C.R. HUELVA, S.A.D.",
+      "time": "12:00",
+      "home": "C.D. CULTURAL NUEVO MOLINO",
+      "away": "U.D. ALMERIA S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175243_escudoudalmeria.JPG",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650181&cod_acta=2650181",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j1-03.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_13084694",
-          "number": "13",
-          "name": "NUÑO RODRIGUEZ, SERGIO"
-        },
-        {
-          "playerId": "rfaf_13153872",
-          "number": "2",
-          "name": "JABALERA GARCIA, VICTOR"
-        },
-        {
-          "playerId": "rfaf_48605413",
-          "number": "3",
-          "name": "PONS MARTINEZ, ALEX"
-        },
-        {
-          "playerId": "rfaf_48593222",
-          "number": "4",
-          "name": "PEREZ MOLINA, ALEX"
-        },
-        {
-          "playerId": "rfaf_11583141",
-          "number": "7",
-          "name": "MORENO LARA, ALONSO"
-        },
-        {
-          "playerId": "rfaf_5929802",
-          "number": "8",
-          "name": "FERNANDEZ MURCIA, YERAI"
-        },
-        {
-          "playerId": "rfaf_8306828",
-          "number": "9",
-          "name": "FERNANDEZ SANCHEZ, JUAN MANUEL"
-        },
-        {
-          "playerId": "rfaf_48591841",
-          "number": "12",
-          "name": "GARCIA PALMA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_18262287",
-          "number": "14",
-          "name": "DOMINGUEZ ORTEGA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_5813990",
-          "number": "19",
-          "name": "AMADO PEREZ, CARLOS"
-        },
-        {
-          "playerId": "rfaf_3040343",
-          "number": "20",
-          "name": "RODRIGUEZ IBORRA, HUGO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_47833414",
-          "number": "1",
-          "name": "PAREDES MARTINEZ, RUBEN"
-        },
-        {
-          "playerId": "rfaf_11423426",
-          "number": "6",
-          "name": "RODRIGUEZ BLANCO, FABIO"
-        },
-        {
-          "playerId": "rfaf_13095882",
-          "number": "10",
-          "name": "CANO GARCIA, RAUL"
-        },
-        {
-          "playerId": "rfaf_8547942",
-          "number": "11",
-          "name": "PICON LIMA, AFELLAY"
-        },
-        {
-          "playerId": "rfaf_11324293",
-          "number": "15",
-          "name": "SANCHEZ MARTINEZ, LUCAS"
-        },
-        {
-          "playerId": "rfaf_8607658",
-          "number": "17",
-          "name": "MONTAÑES PEREZ, IZAN"
-        },
-        {
-          "playerId": "rfaf_29152457",
-          "number": "21",
-          "name": "PERLAZA LOPEZ, GEYLER ANDRES"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_8217659",
-          "number": "1",
-          "name": "ROSADO MORA, IVAN"
-        },
-        {
-          "playerId": "rfaf_18363336",
-          "number": "2",
-          "name": "IGLESIAS FELIX, JUAN LORENZO"
-        },
-        {
-          "playerId": "rfaf_15892663",
-          "number": "3",
-          "name": "GUERRERO LEIVA, PABLO"
-        },
-        {
-          "playerId": "rfaf_9185488",
-          "number": "4",
-          "name": "LINERO SANCHEZ, JOSE RAMON"
-        },
-        {
-          "playerId": "rfaf_9215130",
-          "number": "5",
-          "name": "GUERRERO REGIDOR, PABLO"
-        },
-        {
-          "playerId": "rfaf_27108729",
-          "number": "6",
-          "name": "MARTINEZ SUAREZ, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_16004770",
-          "number": "7",
-          "name": "FRAMILIO HERNANDEZ, JOSÉ ANGEL"
-        },
-        {
-          "playerId": "rfaf_10614723",
-          "number": "8",
-          "name": "MENDOZA MACIAS, PABLO"
-        },
-        {
-          "playerId": "rfaf_11301458",
-          "number": "9",
-          "name": "ALONSO MARTIN, HUGO"
-        },
-        {
-          "playerId": "rfaf_4879768",
-          "number": "10",
-          "name": "MORALES SANCHEZ, OLIVER"
-        },
-        {
-          "playerId": "rfaf_8309997",
-          "number": "11",
-          "name": "PERIAÑEZ BEJERANO, QUIQUE"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_15327404",
-          "number": "13",
-          "name": "SERRANO MARTÍN, JAVIER"
-        },
-        {
-          "playerId": "rfaf_8146597",
-          "number": "12",
-          "name": "MORENO GAMEZ, MARCOS"
-        },
-        {
-          "playerId": "rfaf_2928288",
-          "number": "14",
-          "name": "MARTIN GOMEZ, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_24832258",
-          "number": "15",
-          "name": "NAVARRO RODRÍGUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_7537048",
-          "number": "16",
-          "name": "CLEMENTE GOMEZ, AITOR"
-        },
-        {
-          "playerId": "rfaf_11705015",
-          "number": "17",
-          "name": "RIVERA JALDON, DAVID"
-        },
-        {
-          "playerId": "rfaf_7536252",
-          "number": "18",
-          "name": "ESPINA SOTO, DAVID"
-        }
-      ],
-      "events": {
-        "rfaf_15892663": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "2"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8306828": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "17"
-          ],
-          "cardMins": []
-        },
-        "rfaf_13153872": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A85'"
-          ]
-        },
-        "rfaf_5929802": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A87'"
-          ]
-        },
-        "rfaf_8607658": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A88'"
-          ]
-        },
-        "rfaf_11324293": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A94'"
-          ]
-        },
-        "rfaf_8146597": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A55'"
-          ]
-        },
-        "rfaf_9185488": {
-          "goals": 0,
-          "yellow": 2,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A82'",
-            "A88'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -1217,250 +461,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j1-04",
+      "id": "dhc-unica-j1-2650187",
       "codActa": "2650187",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 1",
       "jornadaNum": 1,
       "date": "12-09-2026",
-      "time": "18:00",
-      "home": "SENECA C.F.",
-      "away": "A.D. MALAKA C.F.",
+      "time": "14:15",
+      "home": "R.C.R. HUELVA, S.A.D.",
+      "away": "SENECA C.F.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000685701_ESCUDO.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650187&cod_acta=2650187",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j1-04.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_8865424",
-          "number": "1",
-          "name": "RUIZ WELLINGTON, SERGIO"
-        },
-        {
-          "playerId": "rfaf_5949659",
-          "number": "2",
-          "name": "SANCHEZ CABELLO, IKER"
-        },
-        {
-          "playerId": "rfaf_14243557",
-          "number": "3",
-          "name": "DOMENECH FRANCES, DANIEL"
-        },
-        {
-          "playerId": "rfaf_8322519",
-          "number": "4",
-          "name": "ALONSO GONZALEZ, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_5602194",
-          "number": "5",
-          "name": "AGUILAR SILVA, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_9787390",
-          "number": "6",
-          "name": "GARRIDO RODRIGUEZ, ALVARO"
-        },
-        {
-          "playerId": "rfaf_34663001",
-          "number": "7",
-          "name": "NEVADO COCA, ANGEL LUIS"
-        },
-        {
-          "playerId": "rfaf_11133790",
-          "number": "8",
-          "name": "AGUAYO DE LA CUESTA, DAVID"
-        },
-        {
-          "playerId": "rfaf_5552642",
-          "number": "9",
-          "name": "MARQUEZ GONZALEZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_4803724",
-          "number": "10",
-          "name": "CARO EL HASNAOUI, ADAM"
-        },
-        {
-          "playerId": "rfaf_4420270",
-          "number": "11",
-          "name": "VARGAS DIEZ, MIGUEL"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_9776105",
-          "number": "13",
-          "name": "BECERRA RUBIO, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_15555640",
-          "number": "12",
-          "name": "GONZALEZ GONZALEZ, LUCAS"
-        },
-        {
-          "playerId": "rfaf_10807519",
-          "number": "14",
-          "name": "PORRAS SANTACRUZ, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_34389262",
-          "number": "15",
-          "name": "AFAN GARCIA, HUGO"
-        },
-        {
-          "playerId": "rfaf_20506728",
-          "number": "16",
-          "name": "GUTIERREZ SANCHEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_10201381",
-          "number": "17",
-          "name": "QUINTANA BAENA, JUAN"
-        },
-        {
-          "playerId": "rfaf_23725579",
-          "number": "18",
-          "name": "CUBILLO TIENDA, ALBERTO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_8349969",
-          "number": "13",
-          "name": "ROPERO GÓMEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_12920129",
-          "number": "3",
-          "name": "SANCHEZ NAVAS, RUBEN"
-        },
-        {
-          "playerId": "rfaf_13700799",
-          "number": "4",
-          "name": "JURADO GORDILLO, HUGO"
-        },
-        {
-          "playerId": "rfaf_8257814",
-          "number": "7",
-          "name": "GUTIERREZ GONZALEZ, OLIVER"
-        },
-        {
-          "playerId": "rfaf_4928733",
-          "number": "8",
-          "name": "RUZ GAMEZ, RUBEN"
-        },
-        {
-          "playerId": "rfaf_20709653",
-          "number": "9",
-          "name": "CARRASCO ARENAS, LEO"
-        },
-        {
-          "playerId": "rfaf_33725740",
-          "number": "10",
-          "name": "SUVIRI MARTIN, CRISTHYAN"
-        },
-        {
-          "playerId": "rfaf_11956732",
-          "number": "11",
-          "name": "GOMEZ CANTERO, ROMAN"
-        },
-        {
-          "playerId": "rfaf_11921521",
-          "number": "24",
-          "name": "RODRIGUEZ SANCHEZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_18985250",
-          "number": "32",
-          "name": "TORRES TRAICO, JESUS"
-        },
-        {
-          "playerId": "rfaf_9382330",
-          "number": "55",
-          "name": "MARTIN VIVAR, DAVID"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_12017123",
-          "number": "1",
-          "name": "VILCHEZ MUÑOZ, IVAN"
-        },
-        {
-          "playerId": "rfaf_14444229",
-          "number": "2",
-          "name": "CARVAJAL DE HARO, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_14716540",
-          "number": "5",
-          "name": "SUAREZ PEREZ, ENRIQUE"
-        },
-        {
-          "playerId": "rfaf_38970557",
-          "number": "6",
-          "name": "MONTOZA MORENO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_12070668",
-          "number": "15",
-          "name": "POSTIGO ORTEGA, LEO"
-        },
-        {
-          "playerId": "rfaf_8353976",
-          "number": "19",
-          "name": "RAMOS FERNÁNDEZ, MARCOS"
-        }
-      ],
-      "events": {
-        "rfaf_11133790": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "32"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8353976": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "41"
-          ],
-          "cardMins": []
-        },
-        "rfaf_20506728": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A59'"
-          ]
-        },
-        "rfaf_12920129": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A40'"
-          ]
-        },
-        "rfaf_14444229": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A73'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -1468,307 +487,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j1-05",
+      "id": "dhc-unica-j1-2650182",
       "codActa": "2650182",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 1",
       "jornadaNum": 1,
       "date": "12-09-2026",
-      "time": "19:15",
-      "home": "U.D. LA MOSCA",
-      "away": "MALAGA C.F. S.A.D.",
+      "time": "18:00",
+      "home": "A.D. MALAKA C.F.",
+      "away": "U.D. LA MOSCA",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123043_admalaka-escudo.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650182&cod_acta=2650182",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j1-05.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_27623330",
-          "number": "1",
-          "name": "LOPEZ PARRILA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_12451495",
-          "number": "2",
-          "name": "BURGOS ESPILDORA, JAVIER"
-        },
-        {
-          "playerId": "rfaf_8395772",
-          "number": "7",
-          "name": "TORRES LIROLA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8369645",
-          "number": "10",
-          "name": "OCAÑA MONTESINOS, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_48782880",
-          "number": "12",
-          "name": "BACO BUSTOS, JAVIER ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8408340",
-          "number": "16",
-          "name": "JIMENEZ FAJARDO, JOSE"
-        },
-        {
-          "playerId": "rfaf_19313274",
-          "number": "19",
-          "name": "ARRABAL JIMENEZ, JUAN ANTONIO"
-        },
-        {
-          "playerId": "rfaf_8357849",
-          "number": "21",
-          "name": "GONZALEZ TRUJILLO, HECTOR"
-        },
-        {
-          "playerId": "rfaf_11799059",
-          "number": "23",
-          "name": "TRUJILLO HIJANO, RAUL"
-        },
-        {
-          "playerId": "rfaf_38032631",
-          "number": "24",
-          "name": "ULLA, ELADIO JUAN"
-        },
-        {
-          "playerId": "rfaf_25424096",
-          "number": "66",
-          "name": "CUESTA MORENO, SEBASTIAN"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_8243502",
-          "number": "13",
-          "name": "HUESO CANO, IVAN"
-        },
-        {
-          "playerId": "rfaf_11884540",
-          "number": "4",
-          "name": "GALDEANO RAMIREZ, MARIO"
-        },
-        {
-          "playerId": "rfaf_18754236",
-          "number": "8",
-          "name": "ROSALES MANNINEN, MIKA DAVID"
-        },
-        {
-          "playerId": "rfaf_11833242",
-          "number": "9",
-          "name": "RODRIGUEZ GARCIA, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_8361453",
-          "number": "17",
-          "name": "GOMEZ DE LA LINDE, JAIME"
-        },
-        {
-          "playerId": "rfaf_11784181",
-          "number": "20",
-          "name": "SILLERAS TEMES, CLAUDIO"
-        },
-        {
-          "playerId": "rfaf_13898245",
-          "number": "22",
-          "name": "CRESPILLO SANCHEZ, FRANCISCO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_8820377",
-          "number": "13",
-          "name": "BARRIONUEVO SANCHEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_18994092",
-          "number": "2",
-          "name": "ESPEJO RUIZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_15040001",
-          "number": "3",
-          "name": "SANCHEZ HIDALGO, LUCAS"
-        },
-        {
-          "playerId": "rfaf_11956674",
-          "number": "6",
-          "name": "AGUERA MUÑOZ, RAUL"
-        },
-        {
-          "playerId": "rfaf_8869380",
-          "number": "9",
-          "name": "ESCALONA CAÑETE, AITOR"
-        },
-        {
-          "playerId": "rfaf_4804535",
-          "number": "11",
-          "name": "RODRIGUEZ RODRIGUEZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_19081315",
-          "number": "17",
-          "name": "MARTIN VILCHEZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_12234474",
-          "number": "20",
-          "name": "DE AQUINO ROPERO, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_18830278",
-          "number": "21",
-          "name": "VALLEJO SÁNCHEZ, JORGE"
-        },
-        {
-          "playerId": "rfaf_14300917",
-          "number": "22",
-          "name": "GONZALEZ RIOS, UNAI"
-        },
-        {
-          "playerId": "rfaf_8378950",
-          "number": "25",
-          "name": "RUANO CASTRO, ISMAEL"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_15257462",
-          "number": "1",
-          "name": "RICO SANCHEZ, RAUL"
-        },
-        {
-          "playerId": "rfaf_11627058",
-          "number": "4",
-          "name": "GOMEZ JIMENEZ, ADRIANO"
-        },
-        {
-          "playerId": "rfaf_8351614",
-          "number": "5",
-          "name": "MONTOYA GONZALEZ, UNAY"
-        },
-        {
-          "playerId": "rfaf_15326477",
-          "number": "7",
-          "name": "MAMAN WVAME, AFEEZ OLAITAN"
-        },
-        {
-          "playerId": "rfaf_11827082",
-          "number": "8",
-          "name": "ANDRIN BRESTAVIZKTY, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_8244304",
-          "number": "10",
-          "name": "AMADOR FERNANDEZ, IGNACIO"
-        }
-      ],
-      "events": {
-        "rfaf_8869380": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "20"
-          ],
-          "cardMins": []
-        },
-        "rfaf_13898245": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "36"
-          ],
-          "cardMins": []
-        },
-        "rfaf_4804535": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "42"
-          ],
-          "cardMins": []
-        },
-        "rfaf_15326477": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "66",
-            "89"
-          ],
-          "cardMins": []
-        },
-        "rfaf_12451495": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "75"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11833242": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 1,
-          "goalMins": [],
-          "cardMins": [
-            "A53'",
-            "R89'"
-          ]
-        },
-        "rfaf_11884540": {
-          "goals": 0,
-          "yellow": 2,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A73'",
-            "A89'"
-          ]
-        },
-        "rfaf_8408340": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A81'"
-          ]
-        },
-        "rfaf_25424096": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A85'"
-          ]
-        },
-        "rfaf_12234474": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A81'"
-          ]
-        },
-        "rfaf_14300917": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A88'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -1776,264 +513,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j1-06",
+      "id": "dhc-unica-j1-2650186",
       "codActa": "2650186",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 1",
       "jornadaNum": 1,
       "date": "12-09-2026",
-      "time": "19:30",
-      "home": "GRANADA C.F. S.A.D.",
-      "away": "SEVILLA F.C., S.A.D.",
+      "time": "19:15",
+      "home": "MALAGA C.F. S.A.D.",
+      "away": "GRANADA C.F. S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001570135_ESCUDO_MALAGA_CF_P__gina_1.jpg",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000814686_Escudo_Granada_CF.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650186&cod_acta=2650186",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j1-06.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_17037240",
-          "number": "1",
-          "name": "GARRIDO MORENO, JOSE OSCAR"
-        },
-        {
-          "playerId": "rfaf_11408807",
-          "number": "2",
-          "name": "MORENO RAMIREZ, DIEGO"
-        },
-        {
-          "playerId": "rfaf_8488145",
-          "number": "3",
-          "name": "RUZ CIRRE, FRANCISCO MIGUEL"
-        },
-        {
-          "playerId": "rfaf_5030493",
-          "number": "4",
-          "name": "GARCIA MORENO, DAMIAN"
-        },
-        {
-          "playerId": "rfaf_25860642",
-          "number": "5",
-          "name": "PEREZ BELTRAN, LUIS"
-        },
-        {
-          "playerId": "rfaf_11654695",
-          "number": "6",
-          "name": "MECA GERVILLA, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_12093152",
-          "number": "7",
-          "name": "DIALLO SOUMAH, LANSANA MARQUIS"
-        },
-        {
-          "playerId": "rfaf_9430191",
-          "number": "8",
-          "name": "RUIZ AYBAR, MARCOS"
-        },
-        {
-          "playerId": "rfaf_8263202",
-          "number": "9",
-          "name": "VALENZUELA DE LA TORRE, SERGIO"
-        },
-        {
-          "playerId": "rfaf_11746134",
-          "number": "10",
-          "name": "CONDE RUEDAS, RAÚL"
-        },
-        {
-          "playerId": "rfaf_26994527",
-          "number": "11",
-          "name": "GONZALEZ MORENO, IGNACIO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_15773602",
-          "number": "13",
-          "name": "MONTES MIRANDA, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_6145286",
-          "number": "12",
-          "name": "LOPEZ VALERO, ROBERTO"
-        },
-        {
-          "playerId": "rfaf_8893094",
-          "number": "14",
-          "name": "NOGUERAS QUESADA, GABRIEL"
-        },
-        {
-          "playerId": "rfaf_13352197",
-          "number": "15",
-          "name": "CAMPILLO JIMÉNEZ, DIEGO"
-        },
-        {
-          "playerId": "rfaf_11669083",
-          "number": "16",
-          "name": "GARCÍA FERNANDEZ, ADRIÁN"
-        },
-        {
-          "playerId": "rfaf_45094482",
-          "number": "17",
-          "name": "CHELLAF BAALI LOUDAY, ABDELATIF"
-        },
-        {
-          "playerId": "rfaf_22996878",
-          "number": "18",
-          "name": "GARCIA PICAZO, ALVARO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_12394272",
-          "number": "13",
-          "name": "CARVAJAL GONZALEZ, JAVIER"
-        },
-        {
-          "playerId": "rfaf_11373111",
-          "number": "2",
-          "name": "DOMINGUEZ SALVAGO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_8127461",
-          "number": "3",
-          "name": "NAVARRO MONTERO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_11432368",
-          "number": "4",
-          "name": "ANTUNEZ CALERO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_33662288",
-          "number": "5",
-          "name": "DA SILVA FELIPE, GONZALO"
-        },
-        {
-          "playerId": "rfaf_11664410",
-          "number": "6",
-          "name": "MEDINA TRIGO, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_9162721",
-          "number": "7",
-          "name": "GAMAZA MONTERIOR, DAVID"
-        },
-        {
-          "playerId": "rfaf_8331707",
-          "number": "8",
-          "name": "MARTIN CALLEJO, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_44978380",
-          "number": "9",
-          "name": "REVES CORTADA, IGNASI"
-        },
-        {
-          "playerId": "rfaf_34685685",
-          "number": "10",
-          "name": "PEREZ RADULESCU, GABRIEL NICOLAS"
-        },
-        {
-          "playerId": "rfaf_33394239",
-          "number": "11",
-          "name": "JURADO RUIZ, FRANCISCO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_18901288",
-          "number": "1",
-          "name": "RUIZ MUÑOZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_45102725",
-          "number": "12",
-          "name": "GARCIA RODRIGUEZ, LUIS"
-        },
-        {
-          "playerId": "rfaf_12342036",
-          "number": "14",
-          "name": "SUAREZ SAMPEDRO, EDUARDO JAVIER"
-        },
-        {
-          "playerId": "rfaf_16463493",
-          "number": "15",
-          "name": "SALAS GRANADO, VICTOR"
-        },
-        {
-          "playerId": "rfaf_15539412",
-          "number": "16",
-          "name": "CORONIL MEDINILLA, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_44978120",
-          "number": "17",
-          "name": "ALOS GORRIZ, CARLOS"
-        },
-        {
-          "playerId": "rfaf_8129327",
-          "number": "18",
-          "name": "GUTIERREZ CEADA, PABLO"
-        }
-      ],
-      "events": {
-        "rfaf_25860642": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "53"
-          ],
-          "cardMins": []
-        },
-        "rfaf_6145286": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A78'"
-          ]
-        },
-        "rfaf_11654695": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A87'"
-          ]
-        },
-        "rfaf_9162721": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A40'"
-          ]
-        },
-        "rfaf_11664410": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A62'"
-          ]
-        },
-        "rfaf_33662288": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A78'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -2041,291 +539,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j1-07",
+      "id": "dhc-unica-j1-2650185",
       "codActa": "2650185",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 1",
       "jornadaNum": 1,
-      "date": "13-09-2026",
-      "time": "12:00",
-      "home": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
-      "away": "SAN ROQUE BALOMPIE",
+      "date": "12-09-2026",
+      "time": "19:30",
+      "home": "SEVILLA F.C., S.A.D.",
+      "away": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001136978_escudo_sfc_1_.jpg",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000643486_ESCUDO_BUENO.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650185&cod_acta=2650185",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j1-07.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_16118987",
-          "number": "1",
-          "name": "ANGELOV LALEV, NIKOLAY"
-        },
-        {
-          "playerId": "rfaf_7992171",
-          "number": "2",
-          "name": "GONZALEZ NAVARRO, ERIK"
-        },
-        {
-          "playerId": "rfaf_11493220",
-          "number": "3",
-          "name": "LUCENA MONTERO, OSCAR"
-        },
-        {
-          "playerId": "rfaf_11799263",
-          "number": "7",
-          "name": "QUINTERO APONTE, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_44584443",
-          "number": "8",
-          "name": "PINETTA LARRA, MATIAS JOSÉ"
-        },
-        {
-          "playerId": "rfaf_8109251",
-          "number": "9",
-          "name": "FUNES DURAN, SERGIO"
-        },
-        {
-          "playerId": "rfaf_5107627",
-          "number": "10",
-          "name": "ROMERO BRAVO, AGUSTIN"
-        },
-        {
-          "playerId": "rfaf_8352885",
-          "number": "20",
-          "name": "GONZÁLEZ GÓMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_14977613",
-          "number": "21",
-          "name": "ARANDA LOZANO, PABLO"
-        },
-        {
-          "playerId": "rfaf_18953003",
-          "number": "22",
-          "name": "MENDEZ CERVANTES, AITOR"
-        },
-        {
-          "playerId": "rfaf_14972282",
-          "number": "23",
-          "name": "GONZALEZ GARCIA, CRISTIANO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_7992571",
-          "number": "13",
-          "name": "FERNANDEZ MOYANO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_20952577",
-          "number": "5",
-          "name": "ARCOS PEREZ, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_4923263",
-          "number": "12",
-          "name": "LAGUNA GOMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_15235710",
-          "number": "14",
-          "name": "RUIZ ALVAREZ, JUAN"
-        },
-        {
-          "playerId": "rfaf_44873412",
-          "number": "15",
-          "name": "SANCHEZ ARANDA, RUBEN"
-        },
-        {
-          "playerId": "rfaf_15519191",
-          "number": "17",
-          "name": "HUESCA PUENTE, GONZALO"
-        },
-        {
-          "playerId": "rfaf_15943281",
-          "number": "19",
-          "name": "MARTINEZ ALONSO, MANUEL"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_15491878",
-          "number": "1",
-          "name": "ALBA ROMERO, RAUL"
-        },
-        {
-          "playerId": "rfaf_18952528",
-          "number": "2",
-          "name": "BARRAGAN BRENES, MANUEL"
-        },
-        {
-          "playerId": "rfaf_8200859",
-          "number": "9",
-          "name": "MARTIN ALVAREZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_11371860",
-          "number": "10",
-          "name": "CANO DOMINGUEZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_45961321",
-          "number": "11",
-          "name": "PEREA MORALES, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_14671278",
-          "number": "12",
-          "name": "MEDINA RUIZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_8666174",
-          "number": "14",
-          "name": "JIMENEZ GARCIA, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_15520009",
-          "number": "16",
-          "name": "GOMEZ SANCHEZ, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_8051876",
-          "number": "17",
-          "name": "EXPOSITO COUCHEIRO, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_21606869",
-          "number": "18",
-          "name": "DURAN BIZCOCHO, DAVID"
-        },
-        {
-          "playerId": "rfaf_11131869",
-          "number": "24",
-          "name": "SOLER MARTINEZ, JESUS"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_9120394",
-          "number": "13",
-          "name": "SANCHEZ VERVACKE, PABLO"
-        },
-        {
-          "playerId": "rfaf_8034989",
-          "number": "3",
-          "name": "CANTALAPIEDRA ROMO, IVAN"
-        },
-        {
-          "playerId": "rfaf_15269049",
-          "number": "4",
-          "name": "CABEZA ALONSO, SANTIAGO"
-        },
-        {
-          "playerId": "rfaf_9550181",
-          "number": "5",
-          "name": "MORENO LÓPEZ, JESÚS"
-        },
-        {
-          "playerId": "rfaf_9764004",
-          "number": "7",
-          "name": "VALVERDE SANCHEZ, SAMUEL"
-        },
-        {
-          "playerId": "rfaf_11532010",
-          "number": "8",
-          "name": "MATIAS RAMOS, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_32916181",
-          "number": "21",
-          "name": "BENJUMEA ABAURREA, PELAYO"
-        }
-      ],
-      "events": {
-        "rfaf_8051876": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "53"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8352885": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "58"
-          ],
-          "cardMins": []
-        },
-        "rfaf_14972282": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A38'"
-          ]
-        },
-        "rfaf_7992171": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A40'"
-          ]
-        },
-        "rfaf_18953003": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A72'"
-          ]
-        },
-        "rfaf_5107627": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A88'"
-          ]
-        },
-        "rfaf_21606869": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A55'"
-          ]
-        },
-        "rfaf_11532010": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A57'"
-          ]
-        },
-        "rfaf_11131869": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A78'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -2333,265 +565,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j1-08",
+      "id": "dhc-unica-j1-2650183",
       "codActa": "2650183",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 1",
       "jornadaNum": 1,
       "date": "13-09-2026",
-      "time": "17:30",
-      "home": "CADIZ C.F., S.A.D.",
-      "away": "C.F. FUTBOL TOURS C.F. ALHENDIN BALOMPIÉ INMOBILIARIA MARACENA",
+      "time": "12:00",
+      "home": "SAN ROQUE BALOMPIE",
+      "away": "CADIZ C.F., S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000178876_ESCUDO_OFICIAL_SRB.png",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000632407_escudotwitter.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650183&cod_acta=2650183",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j1-08.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_12751599",
-          "number": "1",
-          "name": "CALA ORTEGA, IGNACIO"
-        },
-        {
-          "playerId": "rfaf_8714233",
-          "number": "2",
-          "name": "JIMENEZ MELGAR, HUGO"
-        },
-        {
-          "playerId": "rfaf_48630899",
-          "number": "3",
-          "name": "LOBATO MUÑOZ, MARIO"
-        },
-        {
-          "playerId": "rfaf_5380257",
-          "number": "4",
-          "name": "JIMÉNEZ NAVARRETE, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_14413885",
-          "number": "5",
-          "name": "NARANJO RAMIREZ, ADAY"
-        },
-        {
-          "playerId": "rfaf_4403466",
-          "number": "6",
-          "name": "BERLANGA MESCUA, MANUEL"
-        },
-        {
-          "playerId": "rfaf_8699907",
-          "number": "7",
-          "name": "VALDES SANTOS, RAUL"
-        },
-        {
-          "playerId": "rfaf_10495530",
-          "number": "8",
-          "name": "GARCIA HERMOSIN, JUAN"
-        },
-        {
-          "playerId": "rfaf_9117149",
-          "number": "9",
-          "name": "GONZALEZ PEÑA, JOSE DAVID"
-        },
-        {
-          "playerId": "rfaf_9661766",
-          "number": "10",
-          "name": "TENORIO GIL, DAVID"
-        },
-        {
-          "playerId": "rfaf_8919081",
-          "number": "11",
-          "name": "ROMAN TORRES, ANGEL"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_11903839",
-          "number": "12",
-          "name": "ANDRADES GUERRERO, ABIEL"
-        },
-        {
-          "playerId": "rfaf_15854466",
-          "number": "13",
-          "name": "DE ALBA MONTERO, JAVIER"
-        },
-        {
-          "playerId": "rfaf_10655638",
-          "number": "14",
-          "name": "MORÓN MORALES, MANUEL"
-        },
-        {
-          "playerId": "rfaf_9511389",
-          "number": "15",
-          "name": "GARCIA RAMOS, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_8346626",
-          "number": "16",
-          "name": "MARCHINI RUBIO, CARLO"
-        },
-        {
-          "playerId": "rfaf_6935217",
-          "number": "17",
-          "name": "GONZALEZ MORENO, JOSE"
-        },
-        {
-          "playerId": "rfaf_8141425",
-          "number": "18",
-          "name": "VALDIVIA DUQUE, MARTIN"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_5029969",
-          "number": "1",
-          "name": "MOLINA PETRI, ERIC"
-        },
-        {
-          "playerId": "rfaf_29902452",
-          "number": "3",
-          "name": "SAAVEDRA MORENO, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_16053566",
-          "number": "5",
-          "name": "MARTINEZ MARIN, ISMAEL"
-        },
-        {
-          "playerId": "rfaf_7707283",
-          "number": "6",
-          "name": "GARCIA ESPEJO, HECTOR"
-        },
-        {
-          "playerId": "rfaf_15158563",
-          "number": "7",
-          "name": "LOPEZ LASTRA, MIGUEL ANGEL"
-        },
-        {
-          "playerId": "rfaf_15546905",
-          "number": "9",
-          "name": "URBANO TERRONES, IVAN"
-        },
-        {
-          "playerId": "rfaf_17204258",
-          "number": "10",
-          "name": "HERVÁS JUSTICIA, JOSE ÁNGEL"
-        },
-        {
-          "playerId": "rfaf_19335638",
-          "number": "14",
-          "name": "RODRIGUEZ MUÑOZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_11654490",
-          "number": "23",
-          "name": "MUÑOZ DIAZ, FLORENT"
-        },
-        {
-          "playerId": "rfaf_11502823",
-          "number": "24",
-          "name": "RODRÍGUEZ CUADRADO, SAMUEL"
-        },
-        {
-          "playerId": "rfaf_8495431",
-          "number": "66",
-          "name": "BARRANCO JIMENEZ, DANIEL"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_11859635",
-          "number": "2",
-          "name": "MACIAS LUCENA, MANUEL"
-        },
-        {
-          "playerId": "rfaf_17170392",
-          "number": "4",
-          "name": "FERNANDEZ ORTA, ALVARO"
-        },
-        {
-          "playerId": "rfaf_11796193",
-          "number": "11",
-          "name": "FERNANDEZ SANCHEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_11898339",
-          "number": "13",
-          "name": "BOLIVAR CARRETERO, ÁNGEL"
-        },
-        {
-          "playerId": "rfaf_19337326",
-          "number": "18",
-          "name": "ESPINOLA DE LA TORRE, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_15360132",
-          "number": "21",
-          "name": "COBOS GOMEZ, JOSE IGNACIO"
-        },
-        {
-          "playerId": "rfaf_11907094",
-          "number": "22",
-          "name": "SOLANO COLON, ANTONIO"
-        }
-      ],
-      "events": {
-        "rfaf_17204258": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "31"
-          ],
-          "cardMins": []
-        },
-        "rfaf_4403466": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "40"
-          ],
-          "cardMins": []
-        },
-        "rfaf_9117149": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "49",
-            "55"
-          ],
-          "cardMins": []
-        },
-        "rfaf_48630899": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A80'"
-          ]
-        },
-        "rfaf_6935217": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A86'"
-          ]
-        },
-        "rfaf_29902452": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A82'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -2599,286 +591,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j2-01",
+      "id": "dhc-unica-j2-2650189",
       "codActa": "2650189",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 2",
       "jornadaNum": 2,
-      "date": "19-09-2026",
-      "time": "11:00",
-      "home": "R.C.R. HUELVA, S.A.D.",
-      "away": "REAL BETIS BALOMPIE S.A.D.",
+      "date": "Por confirmar",
+      "time": "",
+      "home": "Local 1",
+      "away": "Visitante 1",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000685701_ESCUDO.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650189&cod_acta=2650189",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j2-01.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_15505782",
-          "number": "1",
-          "name": "CALERO VALENCIANO, JAIRO"
-        },
-        {
-          "playerId": "rfaf_18363336",
-          "number": "2",
-          "name": "IGLESIAS FELIX, JUAN LORENZO"
-        },
-        {
-          "playerId": "rfaf_15892663",
-          "number": "3",
-          "name": "GUERRERO LEIVA, PABLO"
-        },
-        {
-          "playerId": "rfaf_9215130",
-          "number": "4",
-          "name": "GUERRERO REGIDOR, PABLO"
-        },
-        {
-          "playerId": "rfaf_8146597",
-          "number": "5",
-          "name": "MORENO GAMEZ, MARCOS"
-        },
-        {
-          "playerId": "rfaf_27108729",
-          "number": "6",
-          "name": "MARTINEZ SUAREZ, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_16004770",
-          "number": "7",
-          "name": "FRAMILIO HERNANDEZ, JOSÉ ANGEL"
-        },
-        {
-          "playerId": "rfaf_24832258",
-          "number": "8",
-          "name": "NAVARRO RODRÍGUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_7536252",
-          "number": "9",
-          "name": "ESPINA SOTO, DAVID"
-        },
-        {
-          "playerId": "rfaf_4879768",
-          "number": "10",
-          "name": "MORALES SANCHEZ, OLIVER"
-        },
-        {
-          "playerId": "rfaf_10614723",
-          "number": "11",
-          "name": "MENDOZA MACIAS, PABLO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_8217659",
-          "number": "13",
-          "name": "ROSADO MORA, IVAN"
-        },
-        {
-          "playerId": "rfaf_4699617",
-          "number": "12",
-          "name": "VELEZ ARADILLAS, DANIEL"
-        },
-        {
-          "playerId": "rfaf_11705015",
-          "number": "14",
-          "name": "RIVERA JALDON, DAVID"
-        },
-        {
-          "playerId": "rfaf_7537516",
-          "number": "15",
-          "name": "JACINTO PEREZ, DARIO"
-        },
-        {
-          "playerId": "rfaf_7537048",
-          "number": "16",
-          "name": "CLEMENTE GOMEZ, AITOR"
-        },
-        {
-          "playerId": "rfaf_8309997",
-          "number": "17",
-          "name": "PERIAÑEZ BEJERANO, QUIQUE"
-        },
-        {
-          "playerId": "rfaf_32286206",
-          "number": "19",
-          "name": "MEJIAS SÁNCHEZ, JUAN JOSÉ"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_29978327",
-          "number": "13",
-          "name": "CASTRO CISNEROS, DANEL"
-        },
-        {
-          "playerId": "rfaf_44946501",
-          "number": "2",
-          "name": "MENDEZ QUINTANA, RAÚL"
-        },
-        {
-          "playerId": "rfaf_8281081",
-          "number": "5",
-          "name": "NAVARRO PEREZ, BELTRAN"
-        },
-        {
-          "playerId": "rfaf_11110317",
-          "number": "6",
-          "name": "FERNANDEZ MARTIN, BRUNO"
-        },
-        {
-          "playerId": "rfaf_11980226",
-          "number": "7",
-          "name": "PERALTA TORRES, JUAN"
-        },
-        {
-          "playerId": "rfaf_8102971",
-          "number": "8",
-          "name": "RODRIGUEZ CASTAÑO, JESUS"
-        },
-        {
-          "playerId": "rfaf_34991147",
-          "number": "9",
-          "name": "COULIBALY CAMARA, MAMADOU"
-        },
-        {
-          "playerId": "rfaf_22531827",
-          "number": "11",
-          "name": "POLO MARTINEZ, TIAGO"
-        },
-        {
-          "playerId": "rfaf_5069321",
-          "number": "16",
-          "name": "GRUESO LOPEZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_15502366",
-          "number": "20",
-          "name": "DIAZ VELASCO, MARIO"
-        },
-        {
-          "playerId": "rfaf_5605792",
-          "number": "21",
-          "name": "RAMOS PEREZ, MARCO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_15530491",
-          "number": "1",
-          "name": "NARANJO RODRIGUEZ, IKER"
-        },
-        {
-          "playerId": "rfaf_11046007",
-          "number": "14",
-          "name": "GARCIA USERO, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_9024848",
-          "number": "17",
-          "name": "MANCHEÑO VARGAS, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_8395190",
-          "number": "22",
-          "name": "SINA CALDERON, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_39641926",
-          "number": "23",
-          "name": "AMUNEKE ALONSO, JOSEPH"
-        },
-        {
-          "playerId": "rfaf_34995076",
-          "number": "24",
-          "name": "ASOWATA OSAGIE, RICHMOND ENTINOSA"
-        }
-      ],
-      "events": {
-        "rfaf_5605792": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "16"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8102971": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "18"
-          ],
-          "cardMins": []
-        },
-        "rfaf_7536252": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "31"
-          ],
-          "cardMins": []
-        },
-        "rfaf_22531827": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "80"
-          ],
-          "cardMins": []
-        },
-        "rfaf_4879768": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A31'"
-          ]
-        },
-        "rfaf_18363336": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_15502366": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A27'"
-          ]
-        },
-        "rfaf_8281081": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A58'"
-          ]
-        },
-        "rfaf_9024848": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -2886,286 +617,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j2-02",
+      "id": "dhc-unica-j2-2650188",
       "codActa": "2650188",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 2",
       "jornadaNum": 2,
       "date": "19-09-2026",
-      "time": "12:00",
-      "home": "CORDOBA C.F.",
-      "away": "SENECA C.F.",
+      "time": "11:00",
+      "home": "REAL BETIS BALOMPIE S.A.D.",
+      "away": "CORDOBA C.F.",
       "homeCrest": "",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650188&cod_acta=2650188",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j2-02.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_5547122",
-          "number": "1",
-          "name": "DOMINGUEZ MOYA, ALVARO"
-        },
-        {
-          "playerId": "rfaf_10808211",
-          "number": "2",
-          "name": "UREÑA ROSA, PABLO"
-        },
-        {
-          "playerId": "rfaf_17736545",
-          "number": "3",
-          "name": "JARABA JIMÉNEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_10921523",
-          "number": "4",
-          "name": "RAMIREZ ROLDAN, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_8570921",
-          "number": "5",
-          "name": "PEÑA LOPEZ, SERGIO"
-        },
-        {
-          "playerId": "rfaf_10808960",
-          "number": "6",
-          "name": "RUIZ SARRASIN, ANDRES"
-        },
-        {
-          "playerId": "rfaf_14521222",
-          "number": "7",
-          "name": "ESCUDERO REY, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_4215385",
-          "number": "8",
-          "name": "MORALES ROSAL, ANTONIO JESUS"
-        },
-        {
-          "playerId": "rfaf_8073682",
-          "number": "9",
-          "name": "CHAVES CONTINENTE, DAVID"
-        },
-        {
-          "playerId": "rfaf_8550024",
-          "number": "10",
-          "name": "PALACIOS VILCHES, AITOR"
-        },
-        {
-          "playerId": "rfaf_14689057",
-          "number": "11",
-          "name": "CASTELLANO MUÑOZ DE LEON, MANUEL"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_5151008",
-          "number": "13",
-          "name": "CASTILLO MARTINEZ, ARTURO"
-        },
-        {
-          "playerId": "rfaf_11495722",
-          "number": "14",
-          "name": "DOMINGUEZ SAEZ, RODRIGO"
-        },
-        {
-          "playerId": "rfaf_12186899",
-          "number": "15",
-          "name": "RUIZ DOMINGUEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_11143639",
-          "number": "16",
-          "name": "GUTIERREZ DE RAVE JURADO, JAVIER"
-        },
-        {
-          "playerId": "rfaf_15558591",
-          "number": "17",
-          "name": "MOLERO CAMPOS, ANTONIO JOSE"
-        },
-        {
-          "playerId": "rfaf_32690479",
-          "number": "18",
-          "name": "MORANTE, LORENZO"
-        },
-        {
-          "playerId": "rfaf_14510993",
-          "number": "19",
-          "name": "LOPEZ MORENO, JUAN"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_9776105",
-          "number": "1",
-          "name": "BECERRA RUBIO, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_10201381",
-          "number": "2",
-          "name": "QUINTANA BAENA, JUAN"
-        },
-        {
-          "playerId": "rfaf_14243557",
-          "number": "3",
-          "name": "DOMENECH FRANCES, DANIEL"
-        },
-        {
-          "playerId": "rfaf_8322519",
-          "number": "4",
-          "name": "ALONSO GONZALEZ, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_5602194",
-          "number": "5",
-          "name": "AGUILAR SILVA, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_9787390",
-          "number": "6",
-          "name": "GARRIDO RODRIGUEZ, ALVARO"
-        },
-        {
-          "playerId": "rfaf_34389262",
-          "number": "7",
-          "name": "AFAN GARCIA, HUGO"
-        },
-        {
-          "playerId": "rfaf_11133790",
-          "number": "8",
-          "name": "AGUAYO DE LA CUESTA, DAVID"
-        },
-        {
-          "playerId": "rfaf_23725579",
-          "number": "9",
-          "name": "CUBILLO TIENDA, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_4803724",
-          "number": "10",
-          "name": "CARO EL HASNAOUI, ADAM"
-        },
-        {
-          "playerId": "rfaf_4420270",
-          "number": "11",
-          "name": "VARGAS DIEZ, MIGUEL"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_8865424",
-          "number": "13",
-          "name": "RUIZ WELLINGTON, SERGIO"
-        },
-        {
-          "playerId": "rfaf_15555640",
-          "number": "12",
-          "name": "GONZALEZ GONZALEZ, LUCAS"
-        },
-        {
-          "playerId": "rfaf_5949659",
-          "number": "14",
-          "name": "SANCHEZ CABELLO, IKER"
-        },
-        {
-          "playerId": "rfaf_10807519",
-          "number": "15",
-          "name": "PORRAS SANTACRUZ, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_20506728",
-          "number": "16",
-          "name": "GUTIERREZ SANCHEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_5552642",
-          "number": "17",
-          "name": "MARQUEZ GONZALEZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_34663001",
-          "number": "18",
-          "name": "NEVADO COCA, ANGEL LUIS"
-        }
-      ],
-      "events": {
-        "rfaf_14510993": {
-          "goals": 2,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "48",
-            "67"
-          ],
-          "cardMins": [
-            "A44'"
-          ]
-        },
-        "rfaf_10921523": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A23'"
-          ]
-        },
-        "rfaf_17736545": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A44'"
-          ]
-        },
-        "rfaf_4803724": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A6'"
-          ]
-        },
-        "rfaf_5949659": {
-          "goals": 0,
-          "yellow": 2,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A53'",
-            "A89'"
-          ]
-        },
-        "rfaf_23725579": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A74'"
-          ]
-        },
-        "rfaf_5602194": {
-          "goals": 0,
-          "yellow": 0,
-          "red": 1,
-          "goalMins": [],
-          "cardMins": [
-            "R81'"
-          ]
-        },
-        "rfaf_34389262": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -3173,269 +643,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j2-03",
+      "id": "dhc-unica-j2-2650191",
       "codActa": "2650191",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 2",
       "jornadaNum": 2,
       "date": "19-09-2026",
       "time": "12:00",
-      "home": "C.F. FUTBOL TOURS C.F. ALHENDIN BALOMPIÉ INMOBILIARIA MARACENA",
-      "away": "U.D. LA MOSCA",
+      "home": "SENECA C.F.",
+      "away": "C.F. FUTBOL TOURS C.F. ALHENDIN BALOMPIÉ INMOBILIARIA MARACENA",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001880494_escudo.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650191&cod_acta=2650191",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j2-03.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_5029969",
-          "number": "1",
-          "name": "MOLINA PETRI, ERIC"
-        },
-        {
-          "playerId": "rfaf_11859635",
-          "number": "2",
-          "name": "MACIAS LUCENA, MANUEL"
-        },
-        {
-          "playerId": "rfaf_29902452",
-          "number": "3",
-          "name": "SAAVEDRA MORENO, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_16053566",
-          "number": "5",
-          "name": "MARTINEZ MARIN, ISMAEL"
-        },
-        {
-          "playerId": "rfaf_7707283",
-          "number": "6",
-          "name": "GARCIA ESPEJO, HECTOR"
-        },
-        {
-          "playerId": "rfaf_15158563",
-          "number": "7",
-          "name": "LOPEZ LASTRA, MIGUEL ANGEL"
-        },
-        {
-          "playerId": "rfaf_15546905",
-          "number": "9",
-          "name": "URBANO TERRONES, IVAN"
-        },
-        {
-          "playerId": "rfaf_17204258",
-          "number": "10",
-          "name": "HERVÁS JUSTICIA, JOSE ÁNGEL"
-        },
-        {
-          "playerId": "rfaf_11796193",
-          "number": "11",
-          "name": "FERNANDEZ SANCHEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_19335638",
-          "number": "14",
-          "name": "RODRIGUEZ MUÑOZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_11502823",
-          "number": "24",
-          "name": "RODRÍGUEZ CUADRADO, SAMUEL"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_11898339",
-          "number": "13",
-          "name": "BOLIVAR CARRETERO, ÁNGEL"
-        },
-        {
-          "playerId": "rfaf_17170392",
-          "number": "4",
-          "name": "FERNANDEZ ORTA, ALVARO"
-        },
-        {
-          "playerId": "rfaf_18743779",
-          "number": "15",
-          "name": "TRUJILLO FUENTES, DIEGO"
-        },
-        {
-          "playerId": "rfaf_19337326",
-          "number": "18",
-          "name": "ESPINOLA DE LA TORRE, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8307806",
-          "number": "20",
-          "name": "PORCEL FLORES, LUKA VALENTINO"
-        },
-        {
-          "playerId": "rfaf_11907094",
-          "number": "22",
-          "name": "SOLANO COLON, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_8495431",
-          "number": "66",
-          "name": "BARRANCO JIMENEZ, DANIEL"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_27623330",
-          "number": "1",
-          "name": "LOPEZ PARRILA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_8395772",
-          "number": "7",
-          "name": "TORRES LIROLA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_18754236",
-          "number": "8",
-          "name": "ROSALES MANNINEN, MIKA DAVID"
-        },
-        {
-          "playerId": "rfaf_8369645",
-          "number": "10",
-          "name": "OCAÑA MONTESINOS, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_48782880",
-          "number": "12",
-          "name": "BACO BUSTOS, JAVIER ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8408340",
-          "number": "16",
-          "name": "JIMENEZ FAJARDO, JOSE"
-        },
-        {
-          "playerId": "rfaf_19313274",
-          "number": "19",
-          "name": "ARRABAL JIMENEZ, JUAN ANTONIO"
-        },
-        {
-          "playerId": "rfaf_11784181",
-          "number": "20",
-          "name": "SILLERAS TEMES, CLAUDIO"
-        },
-        {
-          "playerId": "rfaf_8357849",
-          "number": "21",
-          "name": "GONZALEZ TRUJILLO, HECTOR"
-        },
-        {
-          "playerId": "rfaf_11799059",
-          "number": "23",
-          "name": "TRUJILLO HIJANO, RAUL"
-        },
-        {
-          "playerId": "rfaf_25424096",
-          "number": "66",
-          "name": "CUESTA MORENO, SEBASTIAN"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_8243502",
-          "number": "13",
-          "name": "HUESO CANO, IVAN"
-        },
-        {
-          "playerId": "rfaf_12451495",
-          "number": "2",
-          "name": "BURGOS ESPILDORA, JAVIER"
-        },
-        {
-          "playerId": "rfaf_15527483",
-          "number": "5",
-          "name": "MEDINA ABILES, MATIAS"
-        },
-        {
-          "playerId": "rfaf_4922320",
-          "number": "11",
-          "name": "CAMERO GOMEZ, MARIO"
-        },
-        {
-          "playerId": "rfaf_13898245",
-          "number": "22",
-          "name": "CRESPILLO SANCHEZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_38032631",
-          "number": "24",
-          "name": "ULLA, ELADIO JUAN"
-        }
-      ],
-      "events": {
-        "rfaf_11796193": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "85"
-          ],
-          "cardMins": []
-        },
-        "rfaf_17204258": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A84'"
-          ]
-        },
-        "rfaf_8408340": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A28'"
-          ]
-        },
-        "rfaf_25424096": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A30'"
-          ]
-        },
-        "rfaf_13898245": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A42'"
-          ]
-        },
-        "rfaf_12451495": {
-          "goals": 0,
-          "yellow": 2,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A74'",
-            "A78'"
-          ]
-        },
-        "rfaf_8369645": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A84'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -3443,291 +669,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j2-04",
+      "id": "dhc-unica-j2-2650192",
       "codActa": "2650192",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 2",
       "jornadaNum": 2,
       "date": "19-09-2026",
       "time": "12:00",
-      "home": "C.D. CULTURAL NUEVO MOLINO",
-      "away": "CADIZ C.F., S.A.D.",
+      "home": "U.D. LA MOSCA",
+      "away": "C.D. CULTURAL NUEVO MOLINO",
       "homeCrest": "",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650192&cod_acta=2650192",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j2-04.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_15536779",
-          "number": "23",
-          "name": "RAMIREZ CRUZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_45601332",
-          "number": "3",
-          "name": "CHEN, YANXUAN"
-        },
-        {
-          "playerId": "rfaf_8952153",
-          "number": "8",
-          "name": "ARIAS MARQUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8247267",
-          "number": "11",
-          "name": "DELGADO RODRIGUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_27137374",
-          "number": "15",
-          "name": "ROMERO ROMERO, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_8182771",
-          "number": "19",
-          "name": "VÁZQUEZ SÁNCHEZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_26938472",
-          "number": "20",
-          "name": "GÓMEZ GÓMEZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_7535512",
-          "number": "22",
-          "name": "ROMERO GOMEZ, JESUS"
-        },
-        {
-          "playerId": "rfaf_11069117",
-          "number": "27",
-          "name": "NEVADO RUANO, ALVARO"
-        },
-        {
-          "playerId": "rfaf_12120270",
-          "number": "28",
-          "name": "RADU RADU, ALEXIS"
-        },
-        {
-          "playerId": "rfaf_11650358",
-          "number": "30",
-          "name": "ARENAS CONTRERAS, JAVIER"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_15347853",
-          "number": "1",
-          "name": "PEREZ PEREZ, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_9036938",
-          "number": "2",
-          "name": "BARRERA MENA, RAÚL"
-        },
-        {
-          "playerId": "rfaf_7866508",
-          "number": "5",
-          "name": "TEIXEIRA MARTIN, RODRIGO"
-        },
-        {
-          "playerId": "rfaf_30899596",
-          "number": "7",
-          "name": "RUESGA GONZALEZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_12061033",
-          "number": "9",
-          "name": "VAZQUEZ VILLEGAS, JOSE ANGEL"
-        },
-        {
-          "playerId": "rfaf_10386574",
-          "number": "10",
-          "name": "CHAVES SANTANA, JERO"
-        },
-        {
-          "playerId": "rfaf_6462098",
-          "number": "17",
-          "name": "PEREZ CABACO, AITOR"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_12751599",
-          "number": "1",
-          "name": "CALA ORTEGA, IGNACIO"
-        },
-        {
-          "playerId": "rfaf_8714233",
-          "number": "2",
-          "name": "JIMENEZ MELGAR, HUGO"
-        },
-        {
-          "playerId": "rfaf_48630899",
-          "number": "3",
-          "name": "LOBATO MUÑOZ, MARIO"
-        },
-        {
-          "playerId": "rfaf_5380257",
-          "number": "4",
-          "name": "JIMÉNEZ NAVARRETE, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_14413885",
-          "number": "5",
-          "name": "NARANJO RAMIREZ, ADAY"
-        },
-        {
-          "playerId": "rfaf_4403466",
-          "number": "6",
-          "name": "BERLANGA MESCUA, MANUEL"
-        },
-        {
-          "playerId": "rfaf_6935217",
-          "number": "7",
-          "name": "GONZALEZ MORENO, JOSE"
-        },
-        {
-          "playerId": "rfaf_9511389",
-          "number": "8",
-          "name": "GARCIA RAMOS, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_9117149",
-          "number": "9",
-          "name": "GONZALEZ PEÑA, JOSE DAVID"
-        },
-        {
-          "playerId": "rfaf_10495530",
-          "number": "10",
-          "name": "GARCIA HERMOSIN, JUAN"
-        },
-        {
-          "playerId": "rfaf_8699907",
-          "number": "11",
-          "name": "VALDES SANTOS, RAUL"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_49617304",
-          "number": "13",
-          "name": "PAREDES ROSADO, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_11903839",
-          "number": "12",
-          "name": "ANDRADES GUERRERO, ABIEL"
-        },
-        {
-          "playerId": "rfaf_10655638",
-          "number": "14",
-          "name": "MORÓN MORALES, MANUEL"
-        },
-        {
-          "playerId": "rfaf_10214262",
-          "number": "15",
-          "name": "DE LA CERDA LOPEZ, ALVARO"
-        },
-        {
-          "playerId": "rfaf_8141425",
-          "number": "16",
-          "name": "VALDIVIA DUQUE, MARTIN"
-        },
-        {
-          "playerId": "rfaf_8919081",
-          "number": "17",
-          "name": "ROMAN TORRES, ANGEL"
-        },
-        {
-          "playerId": "rfaf_8346626",
-          "number": "18",
-          "name": "MARCHINI RUBIO, CARLO"
-        }
-      ],
-      "events": {
-        "rfaf_12120270": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "19"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8919081": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "89"
-          ],
-          "cardMins": []
-        },
-        "rfaf_7535512": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A33'"
-          ]
-        },
-        "rfaf_8952153": {
-          "goals": 0,
-          "yellow": 0,
-          "red": 1,
-          "goalMins": [],
-          "cardMins": [
-            "R66'"
-          ]
-        },
-        "rfaf_12061033": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A66'"
-          ]
-        },
-        "rfaf_30899596": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A86'"
-          ]
-        },
-        "rfaf_10386574": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_12751599": {
-          "goals": 0,
-          "yellow": 0,
-          "red": 1,
-          "goalMins": [],
-          "cardMins": [
-            "R5'"
-          ]
-        },
-        "rfaf_10655638": {
-          "goals": 0,
-          "yellow": 0,
-          "red": 1,
-          "goalMins": [],
-          "cardMins": [
-            "R68'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -3735,257 +695,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j2-05",
+      "id": "dhc-unica-j2-2650193",
       "codActa": "2650193",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 2",
       "jornadaNum": 2,
       "date": "19-09-2026",
-      "time": "12:30",
-      "home": "SAN ROQUE BALOMPIE",
-      "away": "C.D. ALTAIR",
+      "time": "12:00",
+      "home": "CADIZ C.F., S.A.D.",
+      "away": "SAN ROQUE BALOMPIE",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000632407_escudotwitter.jpg",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000178876_ESCUDO_OFICIAL_SRB.png",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650193&cod_acta=2650193",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j2-05.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_9120394",
-          "number": "13",
-          "name": "SANCHEZ VERVACKE, PABLO"
-        },
-        {
-          "playerId": "rfaf_9550181",
-          "number": "5",
-          "name": "MORENO LÓPEZ, JESÚS"
-        },
-        {
-          "playerId": "rfaf_10418093",
-          "number": "6",
-          "name": "SANCHEZ LUQUE, DAVID"
-        },
-        {
-          "playerId": "rfaf_9764004",
-          "number": "7",
-          "name": "VALVERDE SANCHEZ, SAMUEL"
-        },
-        {
-          "playerId": "rfaf_8200859",
-          "number": "9",
-          "name": "MARTIN ALVAREZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_45961321",
-          "number": "11",
-          "name": "PEREA MORALES, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8666174",
-          "number": "14",
-          "name": "JIMENEZ GARCIA, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_8051876",
-          "number": "17",
-          "name": "EXPOSITO COUCHEIRO, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_21606869",
-          "number": "18",
-          "name": "DURAN BIZCOCHO, DAVID"
-        },
-        {
-          "playerId": "rfaf_32916181",
-          "number": "21",
-          "name": "BENJUMEA ABAURREA, PELAYO"
-        },
-        {
-          "playerId": "rfaf_11131869",
-          "number": "24",
-          "name": "SOLER MARTINEZ, JESUS"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_15491878",
-          "number": "1",
-          "name": "ALBA ROMERO, RAUL"
-        },
-        {
-          "playerId": "rfaf_18952528",
-          "number": "2",
-          "name": "BARRAGAN BRENES, MANUEL"
-        },
-        {
-          "playerId": "rfaf_15269049",
-          "number": "4",
-          "name": "CABEZA ALONSO, SANTIAGO"
-        },
-        {
-          "playerId": "rfaf_11532010",
-          "number": "8",
-          "name": "MATIAS RAMOS, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_11371860",
-          "number": "10",
-          "name": "CANO DOMINGUEZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_14671278",
-          "number": "12",
-          "name": "MEDINA RUIZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_15520009",
-          "number": "16",
-          "name": "GOMEZ SANCHEZ, CRISTIAN"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_9571678",
-          "number": "13",
-          "name": "CADENAS MORENO, MARIO"
-        },
-        {
-          "playerId": "rfaf_18321775",
-          "number": "2",
-          "name": "MORENO CALDERON, RUBEN"
-        },
-        {
-          "playerId": "rfaf_15368223",
-          "number": "3",
-          "name": "RIVAS NUÑEZ, JOAQUIN"
-        },
-        {
-          "playerId": "rfaf_17696202",
-          "number": "4",
-          "name": "HERRERO LUNA, DARÍO"
-        },
-        {
-          "playerId": "rfaf_29306174",
-          "number": "5",
-          "name": "SEVILLANO JIMENEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_34490352",
-          "number": "6",
-          "name": "CAMARGO FERRE, CHRISTIAN"
-        },
-        {
-          "playerId": "rfaf_10418191",
-          "number": "7",
-          "name": "GARCIA FERNANDEZ, ALVARO"
-        },
-        {
-          "playerId": "rfaf_16994085",
-          "number": "8",
-          "name": "GARROTE LOZANO, JERONIMO"
-        },
-        {
-          "playerId": "rfaf_7994576",
-          "number": "9",
-          "name": "GORMAZ BAUTISTA, JESUS"
-        },
-        {
-          "playerId": "rfaf_11904172",
-          "number": "10",
-          "name": "GALLEGO COBANO, DIEGO"
-        },
-        {
-          "playerId": "rfaf_15315145",
-          "number": "11",
-          "name": "ANGULO MORENO, GERMAN"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_8141736",
-          "number": "1",
-          "name": "MORALES MARQUEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_15312501",
-          "number": "12",
-          "name": "REBOLLO MOLINA, RUBEN"
-        },
-        {
-          "playerId": "rfaf_19264708",
-          "number": "14",
-          "name": "MATEOS ALVAREZ, PABLO FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_12530260",
-          "number": "15",
-          "name": "ROMERO QUINTANA, ROMEO"
-        },
-        {
-          "playerId": "rfaf_18514937",
-          "number": "16",
-          "name": "MONTERO MEGIAS, ALONSO"
-        },
-        {
-          "playerId": "rfaf_10911139",
-          "number": "17",
-          "name": "BENITEZ CABALLERO, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_26694206",
-          "number": "18",
-          "name": "FERNANDEZ SANCHEZ, MANUEL"
-        }
-      ],
-      "events": {
-        "rfaf_8051876": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "76"
-          ],
-          "cardMins": [
-            "A23'"
-          ]
-        },
-        "rfaf_29306174": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A30'"
-          ]
-        },
-        "rfaf_10418191": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A75'"
-          ]
-        },
-        "rfaf_11904172": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A86'"
-          ]
-        },
-        "rfaf_7994576": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A90'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -3993,522 +721,51 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j2-06",
+      "id": "dhc-unica-j2-2650195",
       "codActa": "2650195",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
+      "jornada": "Jornada 2",
+      "jornadaNum": 2,
+      "date": "19-09-2026",
+      "time": "12:30",
+      "home": "C.D. ALTAIR",
+      "away": "A.D. MALAKA C.F.",
+      "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123043_admalaka-escudo.jpg",
+      "awayCrest": "",
+      "score": "0 - 2",
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650195&cod_acta=2650195",
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
+      "federacion": "RFAF",
+      "categoria": "Cadete",
+      "division": "División de Honor",
+      "grupo": "Grupo Único",
+      "compId": "dhc-unica"
+    },
+    {
+      "id": "dhc-unica-j2-2650190",
+      "codActa": "2650190",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 2",
       "jornadaNum": 2,
       "date": "19-09-2026",
       "time": "20:00",
-      "home": "A.D. MALAKA C.F.",
-      "away": "GRANADA C.F. S.A.D.",
-      "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123043_admalaka-escudo.jpg",
-      "awayCrest": "",
-      "score": "VS",
-      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650195&cod_acta=2650195",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j2-06.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_8349969",
-          "number": "13",
-          "name": "ROPERO GÓMEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_12920129",
-          "number": "3",
-          "name": "SANCHEZ NAVAS, RUBEN"
-        },
-        {
-          "playerId": "rfaf_13700799",
-          "number": "4",
-          "name": "JURADO GORDILLO, HUGO"
-        },
-        {
-          "playerId": "rfaf_8257814",
-          "number": "7",
-          "name": "GUTIERREZ GONZALEZ, OLIVER"
-        },
-        {
-          "playerId": "rfaf_4928733",
-          "number": "8",
-          "name": "RUZ GAMEZ, RUBEN"
-        },
-        {
-          "playerId": "rfaf_20709653",
-          "number": "9",
-          "name": "CARRASCO ARENAS, LEO"
-        },
-        {
-          "playerId": "rfaf_33725740",
-          "number": "10",
-          "name": "SUVIRI MARTIN, CRISTHYAN"
-        },
-        {
-          "playerId": "rfaf_11956732",
-          "number": "11",
-          "name": "GOMEZ CANTERO, ROMAN"
-        },
-        {
-          "playerId": "rfaf_11921521",
-          "number": "24",
-          "name": "RODRIGUEZ SANCHEZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_18985250",
-          "number": "32",
-          "name": "TORRES TRAICO, JESUS"
-        },
-        {
-          "playerId": "rfaf_9382330",
-          "number": "55",
-          "name": "MARTIN VIVAR, DAVID"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_12017123",
-          "number": "1",
-          "name": "VILCHEZ MUÑOZ, IVAN"
-        },
-        {
-          "playerId": "rfaf_14716540",
-          "number": "5",
-          "name": "SUAREZ PEREZ, ENRIQUE"
-        },
-        {
-          "playerId": "rfaf_38970557",
-          "number": "6",
-          "name": "MONTOZA MORENO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_12070668",
-          "number": "15",
-          "name": "POSTIGO ORTEGA, LEO"
-        },
-        {
-          "playerId": "rfaf_8570257",
-          "number": "17",
-          "name": "ZARAGOZA ROJAS, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_8353976",
-          "number": "19",
-          "name": "RAMOS FERNÁNDEZ, MARCOS"
-        },
-        {
-          "playerId": "rfaf_14748472",
-          "number": "22",
-          "name": "LARRUBIA ARANDA, ENRIQUE"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_17037240",
-          "number": "1",
-          "name": "GARRIDO MORENO, JOSE OSCAR"
-        },
-        {
-          "playerId": "rfaf_11408807",
-          "number": "2",
-          "name": "MORENO RAMIREZ, DIEGO"
-        },
-        {
-          "playerId": "rfaf_8488145",
-          "number": "3",
-          "name": "RUZ CIRRE, FRANCISCO MIGUEL"
-        },
-        {
-          "playerId": "rfaf_5030493",
-          "number": "4",
-          "name": "GARCIA MORENO, DAMIAN"
-        },
-        {
-          "playerId": "rfaf_25860642",
-          "number": "5",
-          "name": "PEREZ BELTRAN, LUIS"
-        },
-        {
-          "playerId": "rfaf_12036015",
-          "number": "6",
-          "name": "PAEZ GUILLEN, GONZALO"
-        },
-        {
-          "playerId": "rfaf_12093152",
-          "number": "7",
-          "name": "DIALLO SOUMAH, LANSANA MARQUIS"
-        },
-        {
-          "playerId": "rfaf_11654695",
-          "number": "8",
-          "name": "MECA GERVILLA, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_8263202",
-          "number": "9",
-          "name": "VALENZUELA DE LA TORRE, SERGIO"
-        },
-        {
-          "playerId": "rfaf_9430191",
-          "number": "10",
-          "name": "RUIZ AYBAR, MARCOS"
-        },
-        {
-          "playerId": "rfaf_26994527",
-          "number": "11",
-          "name": "GONZALEZ MORENO, IGNACIO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_15773602",
-          "number": "13",
-          "name": "MONTES MIRANDA, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_6145286",
-          "number": "12",
-          "name": "LOPEZ VALERO, ROBERTO"
-        },
-        {
-          "playerId": "rfaf_8893094",
-          "number": "14",
-          "name": "NOGUERAS QUESADA, GABRIEL"
-        },
-        {
-          "playerId": "rfaf_13352197",
-          "number": "15",
-          "name": "CAMPILLO JIMÉNEZ, DIEGO"
-        },
-        {
-          "playerId": "rfaf_11746134",
-          "number": "16",
-          "name": "CONDE RUEDAS, RAÚL"
-        },
-        {
-          "playerId": "rfaf_11669083",
-          "number": "17",
-          "name": "GARCÍA FERNANDEZ, ADRIÁN"
-        },
-        {
-          "playerId": "rfaf_22996878",
-          "number": "18",
-          "name": "GARCIA PICAZO, ALVARO"
-        }
-      ],
-      "events": {
-        "rfaf_12093152": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "50"
-          ],
-          "cardMins": [
-            "A25'"
-          ]
-        },
-        "rfaf_26994527": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "52"
-          ],
-          "cardMins": []
-        },
-        "rfaf_18985250": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A6'"
-          ]
-        },
-        "rfaf_38970557": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A66'"
-          ]
-        },
-        "rfaf_8263202": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A88'"
-          ]
-        }
-      },
-      "federacion": "RFAF",
-      "categoria": "Cadete",
-      "division": "División de Honor",
-      "grupo": "Grupo Único",
-      "compId": "dhc-unica"
-    },
-    {
-      "id": "dhc-j2-07",
-      "codActa": "2650190",
-      "competicion": "División de Honor Cadete",
-      "jornada": "Jornada 2",
-      "jornadaNum": 2,
-      "date": "20-09-2026",
-      "time": "12:00",
-      "home": "MALAGA C.F. S.A.D.",
-      "away": "U.D. ALMERIA S.A.D.",
+      "home": "GRANADA C.F. S.A.D.",
+      "away": "MALAGA C.F. S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000814686_Escudo_Granada_CF.jpg",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001570135_ESCUDO_MALAGA_CF_P__gina_1.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650190&cod_acta=2650190",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j2-07.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_4551536",
-          "number": "1",
-          "name": "CERETO ALBENDIN, ALVARO"
-        },
-        {
-          "playerId": "rfaf_18994092",
-          "number": "2",
-          "name": "ESPEJO RUIZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_15040001",
-          "number": "3",
-          "name": "SANCHEZ HIDALGO, LUCAS"
-        },
-        {
-          "playerId": "rfaf_11956674",
-          "number": "6",
-          "name": "AGUERA MUÑOZ, RAUL"
-        },
-        {
-          "playerId": "rfaf_15326477",
-          "number": "7",
-          "name": "MAMAN WVAME, AFEEZ OLAITAN"
-        },
-        {
-          "playerId": "rfaf_11827082",
-          "number": "8",
-          "name": "ANDRIN BRESTAVIZKTY, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_8869380",
-          "number": "9",
-          "name": "ESCALONA CAÑETE, AITOR"
-        },
-        {
-          "playerId": "rfaf_4804535",
-          "number": "11",
-          "name": "RODRIGUEZ RODRIGUEZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_19081315",
-          "number": "17",
-          "name": "MARTIN VILCHEZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_14300917",
-          "number": "22",
-          "name": "GONZALEZ RIOS, UNAI"
-        },
-        {
-          "playerId": "rfaf_8378950",
-          "number": "25",
-          "name": "RUANO CASTRO, ISMAEL"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_8820377",
-          "number": "13",
-          "name": "BARRIONUEVO SANCHEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_11627058",
-          "number": "4",
-          "name": "GOMEZ JIMENEZ, ADRIANO"
-        },
-        {
-          "playerId": "rfaf_8351614",
-          "number": "5",
-          "name": "MONTOYA GONZALEZ, UNAY"
-        },
-        {
-          "playerId": "rfaf_8244304",
-          "number": "10",
-          "name": "AMADOR FERNANDEZ, IGNACIO"
-        },
-        {
-          "playerId": "rfaf_8307249",
-          "number": "18",
-          "name": "ROMAN SEGOVIA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_3578649",
-          "number": "19",
-          "name": "BERNET IBAÑEZ, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_12234474",
-          "number": "20",
-          "name": "DE AQUINO ROPERO, MIGUEL"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_13084694",
-          "number": "13",
-          "name": "NUÑO RODRIGUEZ, SERGIO"
-        },
-        {
-          "playerId": "rfaf_13153872",
-          "number": "2",
-          "name": "JABALERA GARCIA, VICTOR"
-        },
-        {
-          "playerId": "rfaf_48605413",
-          "number": "3",
-          "name": "PONS MARTINEZ, ALEX"
-        },
-        {
-          "playerId": "rfaf_48593222",
-          "number": "4",
-          "name": "PEREZ MOLINA, ALEX"
-        },
-        {
-          "playerId": "rfaf_11583141",
-          "number": "7",
-          "name": "MORENO LARA, ALONSO"
-        },
-        {
-          "playerId": "rfaf_5929802",
-          "number": "8",
-          "name": "FERNANDEZ MURCIA, YERAI"
-        },
-        {
-          "playerId": "rfaf_8306828",
-          "number": "9",
-          "name": "FERNANDEZ SANCHEZ, JUAN MANUEL"
-        },
-        {
-          "playerId": "rfaf_48591841",
-          "number": "12",
-          "name": "GARCIA PALMA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_18262287",
-          "number": "14",
-          "name": "DOMINGUEZ ORTEGA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8607658",
-          "number": "17",
-          "name": "MONTAÑES PEREZ, IZAN"
-        },
-        {
-          "playerId": "rfaf_29152457",
-          "number": "21",
-          "name": "PERLAZA LOPEZ, GEYLER ANDRES"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_47833414",
-          "number": "1",
-          "name": "PAREDES MARTINEZ, RUBEN"
-        },
-        {
-          "playerId": "rfaf_18829312",
-          "number": "5",
-          "name": "ALVAREZ GARCIA, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_13095882",
-          "number": "10",
-          "name": "CANO GARCIA, RAUL"
-        },
-        {
-          "playerId": "rfaf_8547942",
-          "number": "11",
-          "name": "PICON LIMA, AFELLAY"
-        },
-        {
-          "playerId": "rfaf_11324293",
-          "number": "15",
-          "name": "SANCHEZ MARTINEZ, LUCAS"
-        },
-        {
-          "playerId": "rfaf_5813990",
-          "number": "19",
-          "name": "AMADO PEREZ, CARLOS"
-        },
-        {
-          "playerId": "rfaf_3040343",
-          "number": "20",
-          "name": "RODRIGUEZ IBORRA, HUGO"
-        }
-      ],
-      "events": {
-        "rfaf_8306828": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "22"
-          ],
-          "cardMins": []
-        },
-        "rfaf_3040343": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "80"
-          ],
-          "cardMins": []
-        },
-        "rfaf_29152457": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "80"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8869380": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "90"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8378950": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A87'"
-          ]
-        },
-        "rfaf_13153872": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A32'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -4516,255 +773,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j2-08",
+      "id": "dhc-unica-j2-2650194",
       "codActa": "2650194",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 2",
       "jornadaNum": 2,
       "date": "20-09-2026",
-      "time": "13:15",
-      "home": "SEVILLA F.C., S.A.D.",
-      "away": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
+      "time": "12:00",
+      "home": "U.D. ALMERIA S.A.D.",
+      "away": "SEVILLA F.C., S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175243_escudoudalmeria.JPG",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001136978_escudo_sfc_1_.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650194&cod_acta=2650194",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j2-08.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_18901288",
-          "number": "1",
-          "name": "RUIZ MUÑOZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_45102725",
-          "number": "2",
-          "name": "GARCIA RODRIGUEZ, LUIS"
-        },
-        {
-          "playerId": "rfaf_8127461",
-          "number": "3",
-          "name": "NAVARRO MONTERO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_11432368",
-          "number": "4",
-          "name": "ANTUNEZ CALERO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_12342036",
-          "number": "5",
-          "name": "SUAREZ SAMPEDRO, EDUARDO JAVIER"
-        },
-        {
-          "playerId": "rfaf_8331707",
-          "number": "6",
-          "name": "MARTIN CALLEJO, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_34685685",
-          "number": "7",
-          "name": "PEREZ RADULESCU, GABRIEL NICOLAS"
-        },
-        {
-          "playerId": "rfaf_16463493",
-          "number": "8",
-          "name": "SALAS GRANADO, VICTOR"
-        },
-        {
-          "playerId": "rfaf_8129327",
-          "number": "9",
-          "name": "GUTIERREZ CEADA, PABLO"
-        },
-        {
-          "playerId": "rfaf_15539412",
-          "number": "10",
-          "name": "CORONIL MEDINILLA, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_44978120",
-          "number": "11",
-          "name": "ALOS GORRIZ, CARLOS"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_11373111",
-          "number": "12",
-          "name": "DOMINGUEZ SALVAGO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_12394272",
-          "number": "13",
-          "name": "CARVAJAL GONZALEZ, JAVIER"
-        },
-        {
-          "playerId": "rfaf_48690472",
-          "number": "14",
-          "name": "DANSOKO TRAORE, DEMBA"
-        },
-        {
-          "playerId": "rfaf_33662288",
-          "number": "15",
-          "name": "DA SILVA FELIPE, GONZALO"
-        },
-        {
-          "playerId": "rfaf_33394239",
-          "number": "16",
-          "name": "JURADO RUIZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_11104482",
-          "number": "17",
-          "name": "DEQUE TOSCANO, JOAQUIN ANTONIO"
-        },
-        {
-          "playerId": "rfaf_44978380",
-          "number": "18",
-          "name": "REVES CORTADA, IGNASI"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_8436114",
-          "number": "1",
-          "name": "SUAREZ MENDOZA, IÑAKI MATIAS"
-        },
-        {
-          "playerId": "rfaf_11493220",
-          "number": "3",
-          "name": "LUCENA MONTERO, OSCAR"
-        },
-        {
-          "playerId": "rfaf_20952577",
-          "number": "5",
-          "name": "ARCOS PEREZ, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_44584443",
-          "number": "8",
-          "name": "PINETTA LARRA, MATIAS JOSÉ"
-        },
-        {
-          "playerId": "rfaf_8109251",
-          "number": "9",
-          "name": "FUNES DURAN, SERGIO"
-        },
-        {
-          "playerId": "rfaf_5107627",
-          "number": "10",
-          "name": "ROMERO BRAVO, AGUSTIN"
-        },
-        {
-          "playerId": "rfaf_4923263",
-          "number": "12",
-          "name": "LAGUNA GOMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_15235710",
-          "number": "14",
-          "name": "RUIZ ALVAREZ, JUAN"
-        },
-        {
-          "playerId": "rfaf_8352885",
-          "number": "20",
-          "name": "GONZÁLEZ GÓMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_14977613",
-          "number": "21",
-          "name": "ARANDA LOZANO, PABLO"
-        },
-        {
-          "playerId": "rfaf_18953003",
-          "number": "22",
-          "name": "MENDEZ CERVANTES, AITOR"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_7992571",
-          "number": "13",
-          "name": "FERNANDEZ MOYANO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_7992171",
-          "number": "2",
-          "name": "GONZALEZ NAVARRO, ERIK"
-        },
-        {
-          "playerId": "rfaf_44460957",
-          "number": "6",
-          "name": "CABA FERNANDEZ, DAVID"
-        },
-        {
-          "playerId": "rfaf_11799263",
-          "number": "7",
-          "name": "QUINTERO APONTE, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_14967453",
-          "number": "11",
-          "name": "LOPEZ TORRES, HUGO"
-        },
-        {
-          "playerId": "rfaf_44873412",
-          "number": "15",
-          "name": "SANCHEZ ARANDA, RUBEN"
-        },
-        {
-          "playerId": "rfaf_15943281",
-          "number": "19",
-          "name": "MARTINEZ ALONSO, MANUEL"
-        }
-      ],
-      "events": {
-        "rfaf_15539412": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "5"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8109251": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "44"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8129327": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "82"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8352885": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_7992171": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -4772,246 +799,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j3-01",
+      "id": "dhc-unica-j3-2650201",
       "codActa": "2650201",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 3",
       "jornadaNum": 3,
-      "date": "26-09-2026",
-      "time": "11:00",
-      "home": "C.D. ALTAIR",
-      "away": "SEVILLA F.C., S.A.D.",
+      "date": "Por confirmar",
+      "time": "",
+      "home": "Local 1",
+      "away": "Visitante 1",
       "homeCrest": "",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650201&cod_acta=2650201",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j3-01.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_8141736",
-          "number": "1",
-          "name": "MORALES MARQUEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_19264708",
-          "number": "2",
-          "name": "MATEOS ALVAREZ, PABLO FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_26694206",
-          "number": "3",
-          "name": "FERNANDEZ SANCHEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_29306174",
-          "number": "4",
-          "name": "SEVILLANO JIMENEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_15368223",
-          "number": "5",
-          "name": "RIVAS NUÑEZ, JOAQUIN"
-        },
-        {
-          "playerId": "rfaf_15312501",
-          "number": "6",
-          "name": "REBOLLO MOLINA, RUBEN"
-        },
-        {
-          "playerId": "rfaf_18321775",
-          "number": "7",
-          "name": "MORENO CALDERON, RUBEN"
-        },
-        {
-          "playerId": "rfaf_16994085",
-          "number": "8",
-          "name": "GARROTE LOZANO, JERONIMO"
-        },
-        {
-          "playerId": "rfaf_10418191",
-          "number": "9",
-          "name": "GARCIA FERNANDEZ, ALVARO"
-        },
-        {
-          "playerId": "rfaf_11904172",
-          "number": "10",
-          "name": "GALLEGO COBANO, DIEGO"
-        },
-        {
-          "playerId": "rfaf_7994576",
-          "number": "11",
-          "name": "GORMAZ BAUTISTA, JESUS"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_17696202",
-          "number": "12",
-          "name": "HERRERO LUNA, DARÍO"
-        },
-        {
-          "playerId": "rfaf_9571678",
-          "number": "13",
-          "name": "CADENAS MORENO, MARIO"
-        },
-        {
-          "playerId": "rfaf_10417403",
-          "number": "14",
-          "name": "GARCIA RODRIGUEZ, JOSE ANTONIO"
-        },
-        {
-          "playerId": "rfaf_15315145",
-          "number": "15",
-          "name": "ANGULO MORENO, GERMAN"
-        },
-        {
-          "playerId": "rfaf_45411387",
-          "number": "16",
-          "name": "VENEGAS LEPE, MARTIN"
-        },
-        {
-          "playerId": "rfaf_10911139",
-          "number": "17",
-          "name": "BENITEZ CABALLERO, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_47428368",
-          "number": "18",
-          "name": "PEREZ CALDERON, MANUEL"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_18901288",
-          "number": "1",
-          "name": "RUIZ MUÑOZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_45102725",
-          "number": "2",
-          "name": "GARCIA RODRIGUEZ, LUIS"
-        },
-        {
-          "playerId": "rfaf_8127461",
-          "number": "3",
-          "name": "NAVARRO MONTERO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_11432368",
-          "number": "4",
-          "name": "ANTUNEZ CALERO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_33662288",
-          "number": "5",
-          "name": "DA SILVA FELIPE, GONZALO"
-        },
-        {
-          "playerId": "rfaf_11664410",
-          "number": "6",
-          "name": "MEDINA TRIGO, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_9162721",
-          "number": "7",
-          "name": "GAMAZA MONTERIOR, DAVID"
-        },
-        {
-          "playerId": "rfaf_8331707",
-          "number": "8",
-          "name": "MARTIN CALLEJO, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_44978380",
-          "number": "9",
-          "name": "REVES CORTADA, IGNASI"
-        },
-        {
-          "playerId": "rfaf_15539412",
-          "number": "10",
-          "name": "CORONIL MEDINILLA, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_11104482",
-          "number": "11",
-          "name": "DEQUE TOSCANO, JOAQUIN ANTONIO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_48690472",
-          "number": "12",
-          "name": "DANSOKO TRAORE, DEMBA"
-        },
-        {
-          "playerId": "rfaf_12394272",
-          "number": "13",
-          "name": "CARVAJAL GONZALEZ, JAVIER"
-        },
-        {
-          "playerId": "rfaf_11373111",
-          "number": "14",
-          "name": "DOMINGUEZ SALVAGO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_33394239",
-          "number": "15",
-          "name": "JURADO RUIZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_34685685",
-          "number": "16",
-          "name": "PEREZ RADULESCU, GABRIEL NICOLAS"
-        },
-        {
-          "playerId": "rfaf_16463493",
-          "number": "17",
-          "name": "SALAS GRANADO, VICTOR"
-        },
-        {
-          "playerId": "rfaf_8129327",
-          "number": "18",
-          "name": "GUTIERREZ CEADA, PABLO"
-        }
-      ],
-      "events": {
-        "rfaf_11104482": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "21"
-          ],
-          "cardMins": []
-        },
-        "rfaf_9162721": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "53"
-          ],
-          "cardMins": []
-        },
-        "rfaf_44978380": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "89"
-          ],
-          "cardMins": []
-        },
-        "rfaf_17696202": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -5019,265 +825,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j3-02",
+      "id": "dhc-unica-j3-2650197",
       "codActa": "2650197",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 3",
       "jornadaNum": 3,
       "date": "26-09-2026",
-      "time": "11:30",
-      "home": "REAL BETIS BALOMPIE S.A.D.",
-      "away": "MALAGA C.F. S.A.D.",
+      "time": "11:00",
+      "home": "SEVILLA F.C., S.A.D.",
+      "away": "REAL BETIS BALOMPIE S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001136978_escudo_sfc_1_.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650197&cod_acta=2650197",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j3-02.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_15530491",
-          "number": "1",
-          "name": "NARANJO RODRIGUEZ, IKER"
-        },
-        {
-          "playerId": "rfaf_44946501",
-          "number": "2",
-          "name": "MENDEZ QUINTANA, RAÚL"
-        },
-        {
-          "playerId": "rfaf_14671771",
-          "number": "3",
-          "name": "SANCHEZ LEON, DARIO"
-        },
-        {
-          "playerId": "rfaf_8281081",
-          "number": "5",
-          "name": "NAVARRO PEREZ, BELTRAN"
-        },
-        {
-          "playerId": "rfaf_11110317",
-          "number": "6",
-          "name": "FERNANDEZ MARTIN, BRUNO"
-        },
-        {
-          "playerId": "rfaf_11980226",
-          "number": "7",
-          "name": "PERALTA TORRES, JUAN"
-        },
-        {
-          "playerId": "rfaf_8102971",
-          "number": "8",
-          "name": "RODRIGUEZ CASTAÑO, JESUS"
-        },
-        {
-          "playerId": "rfaf_34991147",
-          "number": "9",
-          "name": "COULIBALY CAMARA, MAMADOU"
-        },
-        {
-          "playerId": "rfaf_22531827",
-          "number": "11",
-          "name": "POLO MARTINEZ, TIAGO"
-        },
-        {
-          "playerId": "rfaf_15502366",
-          "number": "20",
-          "name": "DIAZ VELASCO, MARIO"
-        },
-        {
-          "playerId": "rfaf_5605792",
-          "number": "21",
-          "name": "RAMOS PEREZ, MARCO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_14808227",
-          "number": "13",
-          "name": "LUCENA LEON, BRUNO"
-        },
-        {
-          "playerId": "rfaf_11046007",
-          "number": "14",
-          "name": "GARCIA USERO, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_9024848",
-          "number": "17",
-          "name": "MANCHEÑO VARGAS, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_14520544",
-          "number": "19",
-          "name": "MATITO MONTAÑO, JUAN"
-        },
-        {
-          "playerId": "rfaf_8395190",
-          "number": "22",
-          "name": "SINA CALDERON, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_39641926",
-          "number": "23",
-          "name": "AMUNEKE ALONSO, JOSEPH"
-        },
-        {
-          "playerId": "rfaf_34995076",
-          "number": "24",
-          "name": "ASOWATA OSAGIE, RICHMOND ENTINOSA"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_8820377",
-          "number": "13",
-          "name": "BARRIONUEVO SANCHEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_18994092",
-          "number": "2",
-          "name": "ESPEJO RUIZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_15040001",
-          "number": "3",
-          "name": "SANCHEZ HIDALGO, LUCAS"
-        },
-        {
-          "playerId": "rfaf_8351614",
-          "number": "5",
-          "name": "MONTOYA GONZALEZ, UNAY"
-        },
-        {
-          "playerId": "rfaf_11956674",
-          "number": "6",
-          "name": "AGUERA MUÑOZ, RAUL"
-        },
-        {
-          "playerId": "rfaf_15326477",
-          "number": "7",
-          "name": "MAMAN WVAME, AFEEZ OLAITAN"
-        },
-        {
-          "playerId": "rfaf_19081315",
-          "number": "17",
-          "name": "MARTIN VILCHEZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_12234474",
-          "number": "20",
-          "name": "DE AQUINO ROPERO, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_18830278",
-          "number": "21",
-          "name": "VALLEJO SÁNCHEZ, JORGE"
-        },
-        {
-          "playerId": "rfaf_14300917",
-          "number": "22",
-          "name": "GONZALEZ RIOS, UNAI"
-        },
-        {
-          "playerId": "rfaf_8378950",
-          "number": "25",
-          "name": "RUANO CASTRO, ISMAEL"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_4551536",
-          "number": "1",
-          "name": "CERETO ALBENDIN, ALVARO"
-        },
-        {
-          "playerId": "rfaf_11627058",
-          "number": "4",
-          "name": "GOMEZ JIMENEZ, ADRIANO"
-        },
-        {
-          "playerId": "rfaf_11827082",
-          "number": "8",
-          "name": "ANDRIN BRESTAVIZKTY, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_8869380",
-          "number": "9",
-          "name": "ESCALONA CAÑETE, AITOR"
-        },
-        {
-          "playerId": "rfaf_4804535",
-          "number": "11",
-          "name": "RODRIGUEZ RODRIGUEZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_8307249",
-          "number": "18",
-          "name": "ROMAN SEGOVIA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_3578649",
-          "number": "19",
-          "name": "BERNET IBAÑEZ, CAYETANO"
-        }
-      ],
-      "events": {
-        "rfaf_22531827": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "3"
-          ],
-          "cardMins": []
-        },
-        "rfaf_34991147": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "10",
-            "41"
-          ],
-          "cardMins": []
-        },
-        "rfaf_5605792": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "38"
-          ],
-          "cardMins": []
-        },
-        "rfaf_39641926": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "60"
-          ],
-          "cardMins": []
-        },
-        "rfaf_14671771": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_14300917": {
-          "goals": 0,
-          "yellow": 0,
-          "red": 1,
-          "goalMins": [],
-          "cardMins": [
-            "R34'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -5285,258 +851,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j3-03",
+      "id": "dhc-unica-j3-2650203",
       "codActa": "2650203",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 3",
       "jornadaNum": 3,
       "date": "26-09-2026",
-      "time": "18:00",
-      "home": "SENECA C.F.",
-      "away": "GRANADA C.F. S.A.D.",
+      "time": "11:30",
+      "home": "MALAGA C.F. S.A.D.",
+      "away": "SENECA C.F.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001570135_ESCUDO_MALAGA_CF_P__gina_1.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650203&cod_acta=2650203",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j3-03.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_8865424",
-          "number": "1",
-          "name": "RUIZ WELLINGTON, SERGIO"
-        },
-        {
-          "playerId": "rfaf_10201381",
-          "number": "2",
-          "name": "QUINTANA BAENA, JUAN"
-        },
-        {
-          "playerId": "rfaf_14243557",
-          "number": "3",
-          "name": "DOMENECH FRANCES, DANIEL"
-        },
-        {
-          "playerId": "rfaf_18742062",
-          "number": "4",
-          "name": "FERNÁNDEZ GONZÁLEZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_15555640",
-          "number": "5",
-          "name": "GONZALEZ GONZALEZ, LUCAS"
-        },
-        {
-          "playerId": "rfaf_9787390",
-          "number": "6",
-          "name": "GARRIDO RODRIGUEZ, ALVARO"
-        },
-        {
-          "playerId": "rfaf_34663001",
-          "number": "7",
-          "name": "NEVADO COCA, ANGEL LUIS"
-        },
-        {
-          "playerId": "rfaf_20506728",
-          "number": "8",
-          "name": "GUTIERREZ SANCHEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_5552642",
-          "number": "9",
-          "name": "MARQUEZ GONZALEZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_4803724",
-          "number": "10",
-          "name": "CARO EL HASNAOUI, ADAM"
-        },
-        {
-          "playerId": "rfaf_34389262",
-          "number": "11",
-          "name": "AFAN GARCIA, HUGO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_9776105",
-          "number": "13",
-          "name": "BECERRA RUBIO, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_10930306",
-          "number": "12",
-          "name": "GOMEZ MUÑOZ, JORGE"
-        },
-        {
-          "playerId": "rfaf_11133790",
-          "number": "14",
-          "name": "AGUAYO DE LA CUESTA, DAVID"
-        },
-        {
-          "playerId": "rfaf_10807519",
-          "number": "15",
-          "name": "PORRAS SANTACRUZ, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_4420270",
-          "number": "16",
-          "name": "VARGAS DIEZ, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_23725579",
-          "number": "17",
-          "name": "CUBILLO TIENDA, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_10921012",
-          "number": "18",
-          "name": "GUTIERREZ MARQUEZ, ÓSCAR"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_17037240",
-          "number": "1",
-          "name": "GARRIDO MORENO, JOSE OSCAR"
-        },
-        {
-          "playerId": "rfaf_11408807",
-          "number": "2",
-          "name": "MORENO RAMIREZ, DIEGO"
-        },
-        {
-          "playerId": "rfaf_8488145",
-          "number": "3",
-          "name": "RUZ CIRRE, FRANCISCO MIGUEL"
-        },
-        {
-          "playerId": "rfaf_5030493",
-          "number": "4",
-          "name": "GARCIA MORENO, DAMIAN"
-        },
-        {
-          "playerId": "rfaf_25860642",
-          "number": "5",
-          "name": "PEREZ BELTRAN, LUIS"
-        },
-        {
-          "playerId": "rfaf_12036015",
-          "number": "6",
-          "name": "PAEZ GUILLEN, GONZALO"
-        },
-        {
-          "playerId": "rfaf_12093152",
-          "number": "7",
-          "name": "DIALLO SOUMAH, LANSANA MARQUIS"
-        },
-        {
-          "playerId": "rfaf_11654695",
-          "number": "8",
-          "name": "MECA GERVILLA, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_8263202",
-          "number": "9",
-          "name": "VALENZUELA DE LA TORRE, SERGIO"
-        },
-        {
-          "playerId": "rfaf_11746134",
-          "number": "10",
-          "name": "CONDE RUEDAS, RAÚL"
-        },
-        {
-          "playerId": "rfaf_26994527",
-          "number": "11",
-          "name": "GONZALEZ MORENO, IGNACIO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_19539478",
-          "number": "13",
-          "name": "DIAZ SEGURA, JUAN"
-        },
-        {
-          "playerId": "rfaf_6145286",
-          "number": "12",
-          "name": "LOPEZ VALERO, ROBERTO"
-        },
-        {
-          "playerId": "rfaf_13352197",
-          "number": "14",
-          "name": "CAMPILLO JIMÉNEZ, DIEGO"
-        },
-        {
-          "playerId": "rfaf_11462564",
-          "number": "15",
-          "name": "MARTIN GONZALEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_9430191",
-          "number": "16",
-          "name": "RUIZ AYBAR, MARCOS"
-        },
-        {
-          "playerId": "rfaf_22996878",
-          "number": "17",
-          "name": "GARCIA PICAZO, ALVARO"
-        },
-        {
-          "playerId": "rfaf_11669083",
-          "number": "18",
-          "name": "GARCÍA FERNANDEZ, ADRIÁN"
-        }
-      ],
-      "events": {
-        "rfaf_8263202": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "36",
-            "89"
-          ],
-          "cardMins": []
-        },
-        "rfaf_25860642": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "58"
-          ],
-          "cardMins": [
-            "A37'"
-          ]
-        },
-        "rfaf_11133790": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "65"
-          ],
-          "cardMins": []
-        },
-        "rfaf_5030493": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A65'"
-          ]
-        },
-        "rfaf_6145286": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -5544,326 +877,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j3-04",
+      "id": "dhc-unica-j3-2650202",
       "codActa": "2650202",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 3",
       "jornadaNum": 3,
-      "date": "27-09-2026",
-      "time": "12:15",
-      "home": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
-      "away": "A.D. MALAKA C.F.",
+      "date": "26-09-2026",
+      "time": "18:00",
+      "home": "GRANADA C.F. S.A.D.",
+      "away": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000814686_Escudo_Granada_CF.jpg",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000643486_ESCUDO_BUENO.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650202&cod_acta=2650202",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j3-04.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_16118987",
-          "number": "1",
-          "name": "ANGELOV LALEV, NIKOLAY"
-        },
-        {
-          "playerId": "rfaf_7992171",
-          "number": "2",
-          "name": "GONZALEZ NAVARRO, ERIK"
-        },
-        {
-          "playerId": "rfaf_11493220",
-          "number": "3",
-          "name": "LUCENA MONTERO, OSCAR"
-        },
-        {
-          "playerId": "rfaf_44460957",
-          "number": "6",
-          "name": "CABA FERNANDEZ, DAVID"
-        },
-        {
-          "playerId": "rfaf_11799263",
-          "number": "7",
-          "name": "QUINTERO APONTE, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_8109251",
-          "number": "9",
-          "name": "FUNES DURAN, SERGIO"
-        },
-        {
-          "playerId": "rfaf_5107627",
-          "number": "10",
-          "name": "ROMERO BRAVO, AGUSTIN"
-        },
-        {
-          "playerId": "rfaf_4923263",
-          "number": "12",
-          "name": "LAGUNA GOMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_15943281",
-          "number": "19",
-          "name": "MARTINEZ ALONSO, MANUEL"
-        },
-        {
-          "playerId": "rfaf_8352885",
-          "number": "20",
-          "name": "GONZÁLEZ GÓMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_14977613",
-          "number": "21",
-          "name": "ARANDA LOZANO, PABLO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_7992571",
-          "number": "13",
-          "name": "FERNANDEZ MOYANO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_15235710",
-          "number": "14",
-          "name": "RUIZ ALVAREZ, JUAN"
-        },
-        {
-          "playerId": "rfaf_44873412",
-          "number": "15",
-          "name": "SANCHEZ ARANDA, RUBEN"
-        },
-        {
-          "playerId": "rfaf_15519191",
-          "number": "17",
-          "name": "HUESCA PUENTE, GONZALO"
-        },
-        {
-          "playerId": "rfaf_18953003",
-          "number": "22",
-          "name": "MENDEZ CERVANTES, AITOR"
-        },
-        {
-          "playerId": "rfaf_14972282",
-          "number": "23",
-          "name": "GONZALEZ GARCIA, CRISTIANO"
-        },
-        {
-          "playerId": "rfaf_8192706",
-          "number": "89",
-          "name": "BENEDETTI BENEDETTI, GIANLUCA"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_12017123",
-          "number": "1",
-          "name": "VILCHEZ MUÑOZ, IVAN"
-        },
-        {
-          "playerId": "rfaf_14444229",
-          "number": "2",
-          "name": "CARVAJAL DE HARO, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_13700799",
-          "number": "4",
-          "name": "JURADO GORDILLO, HUGO"
-        },
-        {
-          "playerId": "rfaf_38970557",
-          "number": "6",
-          "name": "MONTOZA MORENO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_8257814",
-          "number": "7",
-          "name": "GUTIERREZ GONZALEZ, OLIVER"
-        },
-        {
-          "playerId": "rfaf_4928733",
-          "number": "8",
-          "name": "RUZ GAMEZ, RUBEN"
-        },
-        {
-          "playerId": "rfaf_20709653",
-          "number": "9",
-          "name": "CARRASCO ARENAS, LEO"
-        },
-        {
-          "playerId": "rfaf_33725740",
-          "number": "10",
-          "name": "SUVIRI MARTIN, CRISTHYAN"
-        },
-        {
-          "playerId": "rfaf_8353976",
-          "number": "19",
-          "name": "RAMOS FERNÁNDEZ, MARCOS"
-        },
-        {
-          "playerId": "rfaf_11921521",
-          "number": "24",
-          "name": "RODRIGUEZ SANCHEZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_9382330",
-          "number": "55",
-          "name": "MARTIN VIVAR, DAVID"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_8349969",
-          "number": "13",
-          "name": "ROPERO GÓMEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_12920129",
-          "number": "3",
-          "name": "SANCHEZ NAVAS, RUBEN"
-        },
-        {
-          "playerId": "rfaf_11956732",
-          "number": "11",
-          "name": "GOMEZ CANTERO, ROMAN"
-        },
-        {
-          "playerId": "rfaf_12070668",
-          "number": "15",
-          "name": "POSTIGO ORTEGA, LEO"
-        },
-        {
-          "playerId": "rfaf_8570257",
-          "number": "17",
-          "name": "ZARAGOZA ROJAS, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_14748472",
-          "number": "22",
-          "name": "LARRUBIA ARANDA, ENRIQUE"
-        }
-      ],
-      "events": {
-        "rfaf_8109251": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "6",
-            "77"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8352885": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "19",
-            "45"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11921521": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "35"
-          ],
-          "cardMins": [
-            "A15'"
-          ]
-        },
-        "rfaf_5107627": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "62"
-          ],
-          "cardMins": []
-        },
-        "rfaf_44873412": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "68"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11493220": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A34'"
-          ]
-        },
-        "rfaf_7992171": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A37'"
-          ]
-        },
-        "rfaf_15235710": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A52'"
-          ]
-        },
-        "rfaf_18953003": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A69'"
-          ]
-        },
-        "rfaf_8257814": {
-          "goals": 0,
-          "yellow": 0,
-          "red": 1,
-          "goalMins": [],
-          "cardMins": [
-            "R7'"
-          ]
-        },
-        "rfaf_11956732": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A37'"
-          ]
-        },
-        "rfaf_14748472": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A48'"
-          ]
-        },
-        "rfaf_13700799": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A60'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -5871,255 +903,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j3-05",
+      "id": "dhc-unica-j3-2650199",
       "codActa": "2650199",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 3",
       "jornadaNum": 3,
       "date": "27-09-2026",
-      "time": "12:30",
-      "home": "U.D. LA MOSCA",
-      "away": "C.D. CULTURAL NUEVO MOLINO",
+      "time": "12:15",
+      "home": "A.D. MALAKA C.F.",
+      "away": "U.D. LA MOSCA",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123043_admalaka-escudo.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650199&cod_acta=2650199",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j3-05.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_8243502",
-          "number": "13",
-          "name": "HUESO CANO, IVAN"
-        },
-        {
-          "playerId": "rfaf_8395772",
-          "number": "7",
-          "name": "TORRES LIROLA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_18754236",
-          "number": "8",
-          "name": "ROSALES MANNINEN, MIKA DAVID"
-        },
-        {
-          "playerId": "rfaf_8369645",
-          "number": "10",
-          "name": "OCAÑA MONTESINOS, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_4922320",
-          "number": "11",
-          "name": "CAMERO GOMEZ, MARIO"
-        },
-        {
-          "playerId": "rfaf_48782880",
-          "number": "12",
-          "name": "BACO BUSTOS, JAVIER ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8408340",
-          "number": "16",
-          "name": "JIMENEZ FAJARDO, JOSE"
-        },
-        {
-          "playerId": "rfaf_8357849",
-          "number": "21",
-          "name": "GONZALEZ TRUJILLO, HECTOR"
-        },
-        {
-          "playerId": "rfaf_13898245",
-          "number": "22",
-          "name": "CRESPILLO SANCHEZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_11799059",
-          "number": "23",
-          "name": "TRUJILLO HIJANO, RAUL"
-        },
-        {
-          "playerId": "rfaf_25424096",
-          "number": "66",
-          "name": "CUESTA MORENO, SEBASTIAN"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_27623330",
-          "number": "1",
-          "name": "LOPEZ PARRILA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_12451495",
-          "number": "2",
-          "name": "BURGOS ESPILDORA, JAVIER"
-        },
-        {
-          "playerId": "rfaf_15527483",
-          "number": "5",
-          "name": "MEDINA ABILES, MATIAS"
-        },
-        {
-          "playerId": "rfaf_11833242",
-          "number": "9",
-          "name": "RODRIGUEZ GARCIA, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_19313274",
-          "number": "19",
-          "name": "ARRABAL JIMENEZ, JUAN ANTONIO"
-        },
-        {
-          "playerId": "rfaf_11784181",
-          "number": "20",
-          "name": "SILLERAS TEMES, CLAUDIO"
-        },
-        {
-          "playerId": "rfaf_38032631",
-          "number": "24",
-          "name": "ULLA, ELADIO JUAN"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_15347853",
-          "number": "1",
-          "name": "PEREZ PEREZ, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_45601332",
-          "number": "3",
-          "name": "CHEN, YANXUAN"
-        },
-        {
-          "playerId": "rfaf_30899596",
-          "number": "7",
-          "name": "RUESGA GONZALEZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_10386574",
-          "number": "10",
-          "name": "CHAVES SANTANA, JERO"
-        },
-        {
-          "playerId": "rfaf_8247267",
-          "number": "11",
-          "name": "DELGADO RODRIGUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_27137374",
-          "number": "15",
-          "name": "ROMERO ROMERO, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_8182771",
-          "number": "19",
-          "name": "VÁZQUEZ SÁNCHEZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_26938472",
-          "number": "20",
-          "name": "GÓMEZ GÓMEZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_7535512",
-          "number": "22",
-          "name": "ROMERO GOMEZ, JESUS"
-        },
-        {
-          "playerId": "rfaf_11069117",
-          "number": "27",
-          "name": "NEVADO RUANO, ALVARO"
-        },
-        {
-          "playerId": "rfaf_12120270",
-          "number": "28",
-          "name": "RADU RADU, ALEXIS"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_9036938",
-          "number": "2",
-          "name": "BARRERA MENA, RAÚL"
-        },
-        {
-          "playerId": "rfaf_11737406",
-          "number": "4",
-          "name": "BERMUDEZ ORREGO, JUAN MANUEL"
-        },
-        {
-          "playerId": "rfaf_7866508",
-          "number": "5",
-          "name": "TEIXEIRA MARTIN, RODRIGO"
-        },
-        {
-          "playerId": "rfaf_12061033",
-          "number": "9",
-          "name": "VAZQUEZ VILLEGAS, JOSE ANGEL"
-        },
-        {
-          "playerId": "rfaf_6462098",
-          "number": "17",
-          "name": "PEREZ CABACO, AITOR"
-        },
-        {
-          "playerId": "rfaf_15347785",
-          "number": "18",
-          "name": "PEREZ PEREZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_15536779",
-          "number": "23",
-          "name": "RAMIREZ CRUZ, RAFAEL"
-        }
-      ],
-      "events": {
-        "rfaf_11833242": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "49"
-          ],
-          "cardMins": []
-        },
-        "rfaf_27137374": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "63"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11799059": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A11'"
-          ]
-        },
-        "rfaf_4922320": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A55'"
-          ]
-        },
-        "rfaf_26938472": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A85'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -6127,300 +929,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j3-06",
+      "id": "dhc-unica-j3-2650200",
       "codActa": "2650200",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 3",
       "jornadaNum": 3,
       "date": "27-09-2026",
-      "time": "17:00",
-      "home": "CADIZ C.F., S.A.D.",
-      "away": "SAN ROQUE BALOMPIE",
+      "time": "12:30",
+      "home": "C.D. CULTURAL NUEVO MOLINO",
+      "away": "CADIZ C.F., S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000632407_escudotwitter.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650200&cod_acta=2650200",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j3-06.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_49617304",
-          "number": "1",
-          "name": "PAREDES ROSADO, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_11903839",
-          "number": "2",
-          "name": "ANDRADES GUERRERO, ABIEL"
-        },
-        {
-          "playerId": "rfaf_48630899",
-          "number": "3",
-          "name": "LOBATO MUÑOZ, MARIO"
-        },
-        {
-          "playerId": "rfaf_5380257",
-          "number": "4",
-          "name": "JIMÉNEZ NAVARRETE, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_14413885",
-          "number": "5",
-          "name": "NARANJO RAMIREZ, ADAY"
-        },
-        {
-          "playerId": "rfaf_8141425",
-          "number": "6",
-          "name": "VALDIVIA DUQUE, MARTIN"
-        },
-        {
-          "playerId": "rfaf_8919081",
-          "number": "7",
-          "name": "ROMAN TORRES, ANGEL"
-        },
-        {
-          "playerId": "rfaf_4403466",
-          "number": "8",
-          "name": "BERLANGA MESCUA, MANUEL"
-        },
-        {
-          "playerId": "rfaf_9117149",
-          "number": "9",
-          "name": "GONZALEZ PEÑA, JOSE DAVID"
-        },
-        {
-          "playerId": "rfaf_10495530",
-          "number": "10",
-          "name": "GARCIA HERMOSIN, JUAN"
-        },
-        {
-          "playerId": "rfaf_6935217",
-          "number": "18",
-          "name": "GONZALEZ MORENO, JOSE"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_15854466",
-          "number": "13",
-          "name": "DE ALBA MONTERO, JAVIER"
-        },
-        {
-          "playerId": "rfaf_8699907",
-          "number": "11",
-          "name": "VALDES SANTOS, RAUL"
-        },
-        {
-          "playerId": "rfaf_8714233",
-          "number": "12",
-          "name": "JIMENEZ MELGAR, HUGO"
-        },
-        {
-          "playerId": "rfaf_15771065",
-          "number": "14",
-          "name": "CAMPOS SILES, BRUNO"
-        },
-        {
-          "playerId": "rfaf_18441060",
-          "number": "15",
-          "name": "BENITEZ FERNÁNDEZ DE LUZ, PEDRO"
-        },
-        {
-          "playerId": "rfaf_9511389",
-          "number": "16",
-          "name": "GARCIA RAMOS, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_15532394",
-          "number": "17",
-          "name": "ROMERO LOPEZ, RUBEN"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_15491878",
-          "number": "1",
-          "name": "ALBA ROMERO, RAUL"
-        },
-        {
-          "playerId": "rfaf_15269049",
-          "number": "4",
-          "name": "CABEZA ALONSO, SANTIAGO"
-        },
-        {
-          "playerId": "rfaf_9550181",
-          "number": "5",
-          "name": "MORENO LÓPEZ, JESÚS"
-        },
-        {
-          "playerId": "rfaf_9764004",
-          "number": "7",
-          "name": "VALVERDE SANCHEZ, SAMUEL"
-        },
-        {
-          "playerId": "rfaf_11371860",
-          "number": "10",
-          "name": "CANO DOMINGUEZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_45961321",
-          "number": "11",
-          "name": "PEREA MORALES, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_14671278",
-          "number": "12",
-          "name": "MEDINA RUIZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_8666174",
-          "number": "14",
-          "name": "JIMENEZ GARCIA, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_15520009",
-          "number": "16",
-          "name": "GOMEZ SANCHEZ, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_8051876",
-          "number": "17",
-          "name": "EXPOSITO COUCHEIRO, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_11131869",
-          "number": "24",
-          "name": "SOLER MARTINEZ, JESUS"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_9120394",
-          "number": "13",
-          "name": "SANCHEZ VERVACKE, PABLO"
-        },
-        {
-          "playerId": "rfaf_8034989",
-          "number": "3",
-          "name": "CANTALAPIEDRA ROMO, IVAN"
-        },
-        {
-          "playerId": "rfaf_10418093",
-          "number": "6",
-          "name": "SANCHEZ LUQUE, DAVID"
-        },
-        {
-          "playerId": "rfaf_8200859",
-          "number": "9",
-          "name": "MARTIN ALVAREZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_21606869",
-          "number": "18",
-          "name": "DURAN BIZCOCHO, DAVID"
-        },
-        {
-          "playerId": "rfaf_7761343",
-          "number": "20",
-          "name": "RAYA GONZALEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_32916181",
-          "number": "21",
-          "name": "BENJUMEA ABAURREA, PELAYO"
-        }
-      ],
-      "events": {
-        "rfaf_8666174": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "41"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8919081": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "61"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8141425": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "89"
-          ],
-          "cardMins": []
-        },
-        "rfaf_4403466": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A20'"
-          ]
-        },
-        "rfaf_48630899": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A68'"
-          ]
-        },
-        "rfaf_14413885": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A71'"
-          ]
-        },
-        "rfaf_6935217": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A83'"
-          ]
-        },
-        "rfaf_8051876": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A34'"
-          ]
-        },
-        "rfaf_14671278": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A54'"
-          ]
-        },
-        "rfaf_7761343": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A56'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -6428,282 +955,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j3-07",
+      "id": "dhc-unica-j3-2650198",
       "codActa": "2650198",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 3",
       "jornadaNum": 3,
       "date": "27-09-2026",
-      "time": "17:15",
-      "home": "U.D. ALMERIA S.A.D.",
-      "away": "C.F. FUTBOL TOURS C.F. ALHENDIN BALOMPIÉ INMOBILIARIA MARACENA",
+      "time": "17:00",
+      "home": "SAN ROQUE BALOMPIE",
+      "away": "U.D. ALMERIA S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000178876_ESCUDO_OFICIAL_SRB.png",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175243_escudoudalmeria.JPG",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650198&cod_acta=2650198",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j3-07.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_13084694",
-          "number": "13",
-          "name": "NUÑO RODRIGUEZ, SERGIO"
-        },
-        {
-          "playerId": "rfaf_13153872",
-          "number": "2",
-          "name": "JABALERA GARCIA, VICTOR"
-        },
-        {
-          "playerId": "rfaf_48593222",
-          "number": "4",
-          "name": "PEREZ MOLINA, ALEX"
-        },
-        {
-          "playerId": "rfaf_11583141",
-          "number": "7",
-          "name": "MORENO LARA, ALONSO"
-        },
-        {
-          "playerId": "rfaf_5929802",
-          "number": "8",
-          "name": "FERNANDEZ MURCIA, YERAI"
-        },
-        {
-          "playerId": "rfaf_8306828",
-          "number": "9",
-          "name": "FERNANDEZ SANCHEZ, JUAN MANUEL"
-        },
-        {
-          "playerId": "rfaf_8547942",
-          "number": "11",
-          "name": "PICON LIMA, AFELLAY"
-        },
-        {
-          "playerId": "rfaf_48591841",
-          "number": "12",
-          "name": "GARCIA PALMA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_18262287",
-          "number": "14",
-          "name": "DOMINGUEZ ORTEGA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8607658",
-          "number": "17",
-          "name": "MONTAÑES PEREZ, IZAN"
-        },
-        {
-          "playerId": "rfaf_3040343",
-          "number": "20",
-          "name": "RODRIGUEZ IBORRA, HUGO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_47833414",
-          "number": "1",
-          "name": "PAREDES MARTINEZ, RUBEN"
-        },
-        {
-          "playerId": "rfaf_48605413",
-          "number": "3",
-          "name": "PONS MARTINEZ, ALEX"
-        },
-        {
-          "playerId": "rfaf_18829312",
-          "number": "5",
-          "name": "ALVAREZ GARCIA, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_11423426",
-          "number": "6",
-          "name": "RODRIGUEZ BLANCO, FABIO"
-        },
-        {
-          "playerId": "rfaf_13095882",
-          "number": "10",
-          "name": "CANO GARCIA, RAUL"
-        },
-        {
-          "playerId": "rfaf_5813990",
-          "number": "19",
-          "name": "AMADO PEREZ, CARLOS"
-        },
-        {
-          "playerId": "rfaf_29152457",
-          "number": "21",
-          "name": "PERLAZA LOPEZ, GEYLER ANDRES"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_5029969",
-          "number": "1",
-          "name": "MOLINA PETRI, ERIC"
-        },
-        {
-          "playerId": "rfaf_11859635",
-          "number": "2",
-          "name": "MACIAS LUCENA, MANUEL"
-        },
-        {
-          "playerId": "rfaf_29902452",
-          "number": "3",
-          "name": "SAAVEDRA MORENO, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_17170392",
-          "number": "4",
-          "name": "FERNANDEZ ORTA, ALVARO"
-        },
-        {
-          "playerId": "rfaf_16053566",
-          "number": "5",
-          "name": "MARTINEZ MARIN, ISMAEL"
-        },
-        {
-          "playerId": "rfaf_15546905",
-          "number": "9",
-          "name": "URBANO TERRONES, IVAN"
-        },
-        {
-          "playerId": "rfaf_17204258",
-          "number": "10",
-          "name": "HERVÁS JUSTICIA, JOSE ÁNGEL"
-        },
-        {
-          "playerId": "rfaf_11796193",
-          "number": "11",
-          "name": "FERNANDEZ SANCHEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_19335638",
-          "number": "14",
-          "name": "RODRIGUEZ MUÑOZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_19337326",
-          "number": "18",
-          "name": "ESPINOLA DE LA TORRE, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_11502823",
-          "number": "24",
-          "name": "RODRÍGUEZ CUADRADO, SAMUEL"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_11898339",
-          "number": "13",
-          "name": "BOLIVAR CARRETERO, ÁNGEL"
-        },
-        {
-          "playerId": "rfaf_7707283",
-          "number": "6",
-          "name": "GARCIA ESPEJO, HECTOR"
-        },
-        {
-          "playerId": "rfaf_15158563",
-          "number": "7",
-          "name": "LOPEZ LASTRA, MIGUEL ANGEL"
-        },
-        {
-          "playerId": "rfaf_18743779",
-          "number": "15",
-          "name": "TRUJILLO FUENTES, DIEGO"
-        },
-        {
-          "playerId": "rfaf_8307806",
-          "number": "20",
-          "name": "PORCEL FLORES, LUKA VALENTINO"
-        },
-        {
-          "playerId": "rfaf_15360132",
-          "number": "21",
-          "name": "COBOS GOMEZ, JOSE IGNACIO"
-        },
-        {
-          "playerId": "rfaf_11654490",
-          "number": "23",
-          "name": "MUÑOZ DIAZ, FLORENT"
-        }
-      ],
-      "events": {
-        "rfaf_11796193": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "35"
-          ],
-          "cardMins": []
-        },
-        "rfaf_5929802": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "43"
-          ],
-          "cardMins": []
-        },
-        "rfaf_3040343": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "45"
-          ],
-          "cardMins": []
-        },
-        "rfaf_29152457": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "79"
-          ],
-          "cardMins": []
-        },
-        "rfaf_48593222": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A38'"
-          ]
-        },
-        "rfaf_13153872": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A74'"
-          ]
-        },
-        "rfaf_16053566": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A42'"
-          ]
-        },
-        "rfaf_8307806": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A70'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -6711,282 +981,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j3-08",
+      "id": "dhc-unica-j3-2650196",
       "codActa": "2650196",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 3",
       "jornadaNum": 3,
       "date": "27-09-2026",
-      "time": "17:30",
-      "home": "CORDOBA C.F.",
-      "away": "R.C.R. HUELVA, S.A.D.",
+      "time": "17:15",
+      "home": "C.F. FUTBOL TOURS C.F. ALHENDIN BALOMPIÉ INMOBILIARIA MARACENA",
+      "away": "CORDOBA C.F.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001880494_escudo.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650196&cod_acta=2650196",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j3-08.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_5547122",
-          "number": "1",
-          "name": "DOMINGUEZ MOYA, ALVARO"
-        },
-        {
-          "playerId": "rfaf_10808211",
-          "number": "2",
-          "name": "UREÑA ROSA, PABLO"
-        },
-        {
-          "playerId": "rfaf_15558591",
-          "number": "3",
-          "name": "MOLERO CAMPOS, ANTONIO JOSE"
-        },
-        {
-          "playerId": "rfaf_10921523",
-          "number": "4",
-          "name": "RAMIREZ ROLDAN, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_8570921",
-          "number": "5",
-          "name": "PEÑA LOPEZ, SERGIO"
-        },
-        {
-          "playerId": "rfaf_10808960",
-          "number": "6",
-          "name": "RUIZ SARRASIN, ANDRES"
-        },
-        {
-          "playerId": "rfaf_8550024",
-          "number": "7",
-          "name": "PALACIOS VILCHES, AITOR"
-        },
-        {
-          "playerId": "rfaf_4215385",
-          "number": "8",
-          "name": "MORALES ROSAL, ANTONIO JESUS"
-        },
-        {
-          "playerId": "rfaf_14510993",
-          "number": "9",
-          "name": "LOPEZ MORENO, JUAN"
-        },
-        {
-          "playerId": "rfaf_5184749",
-          "number": "10",
-          "name": "CRISTINO CASTRO, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_14689057",
-          "number": "11",
-          "name": "CASTELLANO MUÑOZ DE LEON, MANUEL"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_5151008",
-          "number": "13",
-          "name": "CASTILLO MARTINEZ, ARTURO"
-        },
-        {
-          "playerId": "rfaf_11495722",
-          "number": "14",
-          "name": "DOMINGUEZ SAEZ, RODRIGO"
-        },
-        {
-          "playerId": "rfaf_12186899",
-          "number": "15",
-          "name": "RUIZ DOMINGUEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_11143639",
-          "number": "16",
-          "name": "GUTIERREZ DE RAVE JURADO, JAVIER"
-        },
-        {
-          "playerId": "rfaf_17736545",
-          "number": "17",
-          "name": "JARABA JIMÉNEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_14521222",
-          "number": "18",
-          "name": "ESCUDERO REY, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_8073682",
-          "number": "19",
-          "name": "CHAVES CONTINENTE, DAVID"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_8217659",
-          "number": "1",
-          "name": "ROSADO MORA, IVAN"
-        },
-        {
-          "playerId": "rfaf_2928288",
-          "number": "2",
-          "name": "MARTIN GOMEZ, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_4699617",
-          "number": "3",
-          "name": "VELEZ ARADILLAS, DANIEL"
-        },
-        {
-          "playerId": "rfaf_9215130",
-          "number": "4",
-          "name": "GUERRERO REGIDOR, PABLO"
-        },
-        {
-          "playerId": "rfaf_8146597",
-          "number": "5",
-          "name": "MORENO GAMEZ, MARCOS"
-        },
-        {
-          "playerId": "rfaf_27108729",
-          "number": "6",
-          "name": "MARTINEZ SUAREZ, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_16004770",
-          "number": "7",
-          "name": "FRAMILIO HERNANDEZ, JOSÉ ANGEL"
-        },
-        {
-          "playerId": "rfaf_24832258",
-          "number": "8",
-          "name": "NAVARRO RODRÍGUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_7536252",
-          "number": "9",
-          "name": "ESPINA SOTO, DAVID"
-        },
-        {
-          "playerId": "rfaf_4879768",
-          "number": "10",
-          "name": "MORALES SANCHEZ, OLIVER"
-        },
-        {
-          "playerId": "rfaf_8309997",
-          "number": "11",
-          "name": "PERIAÑEZ BEJERANO, QUIQUE"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_15327404",
-          "number": "13",
-          "name": "SERRANO MARTÍN, JAVIER"
-        },
-        {
-          "playerId": "rfaf_9185488",
-          "number": "12",
-          "name": "LINERO SANCHEZ, JOSE RAMON"
-        },
-        {
-          "playerId": "rfaf_15892663",
-          "number": "14",
-          "name": "GUERRERO LEIVA, PABLO"
-        },
-        {
-          "playerId": "rfaf_7537516",
-          "number": "15",
-          "name": "JACINTO PEREZ, DARIO"
-        },
-        {
-          "playerId": "rfaf_10614723",
-          "number": "16",
-          "name": "MENDOZA MACIAS, PABLO"
-        },
-        {
-          "playerId": "rfaf_32286206",
-          "number": "17",
-          "name": "MEJIAS SÁNCHEZ, JUAN JOSÉ"
-        },
-        {
-          "playerId": "rfaf_11301458",
-          "number": "18",
-          "name": "ALONSO MARTIN, HUGO"
-        }
-      ],
-      "events": {
-        "rfaf_5184749": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "2"
-          ],
-          "cardMins": []
-        },
-        "rfaf_4215385": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A9'"
-          ]
-        },
-        "rfaf_10921523": {
-          "goals": 0,
-          "yellow": 0,
-          "red": 1,
-          "goalMins": [],
-          "cardMins": [
-            "R20'"
-          ]
-        },
-        "rfaf_5547122": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A70'"
-          ]
-        },
-        "rfaf_7536252": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A40'"
-          ]
-        },
-        "rfaf_27108729": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A44'"
-          ]
-        },
-        "rfaf_9215130": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A70'"
-          ]
-        },
-        "rfaf_9185488": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -6994,283 +1007,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j4-01",
+      "id": "dhc-unica-j4-2650204",
       "codActa": "2650204",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 4",
       "jornadaNum": 4,
-      "date": "03-10-2026",
-      "time": "12:30",
-      "home": "R.C.R. HUELVA, S.A.D.",
-      "away": "SENECA C.F.",
+      "date": "Por confirmar",
+      "time": "",
+      "home": "Local 1",
+      "away": "Visitante 1",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000685701_ESCUDO.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650204&cod_acta=2650204",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j4-01.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_15505782",
-          "number": "1",
-          "name": "CALERO VALENCIANO, JAIRO"
-        },
-        {
-          "playerId": "rfaf_9185488",
-          "number": "2",
-          "name": "LINERO SANCHEZ, JOSE RAMON"
-        },
-        {
-          "playerId": "rfaf_4879768",
-          "number": "3",
-          "name": "MORALES SANCHEZ, OLIVER"
-        },
-        {
-          "playerId": "rfaf_9215130",
-          "number": "4",
-          "name": "GUERRERO REGIDOR, PABLO"
-        },
-        {
-          "playerId": "rfaf_27108729",
-          "number": "5",
-          "name": "MARTINEZ SUAREZ, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_24832258",
-          "number": "6",
-          "name": "NAVARRO RODRÍGUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8309997",
-          "number": "7",
-          "name": "PERIAÑEZ BEJERANO, QUIQUE"
-        },
-        {
-          "playerId": "rfaf_7537516",
-          "number": "8",
-          "name": "JACINTO PEREZ, DARIO"
-        },
-        {
-          "playerId": "rfaf_7536252",
-          "number": "9",
-          "name": "ESPINA SOTO, DAVID"
-        },
-        {
-          "playerId": "rfaf_10614723",
-          "number": "10",
-          "name": "MENDOZA MACIAS, PABLO"
-        },
-        {
-          "playerId": "rfaf_16004770",
-          "number": "11",
-          "name": "FRAMILIO HERNANDEZ, JOSÉ ANGEL"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_8217659",
-          "number": "13",
-          "name": "ROSADO MORA, IVAN"
-        },
-        {
-          "playerId": "rfaf_4699617",
-          "number": "12",
-          "name": "VELEZ ARADILLAS, DANIEL"
-        },
-        {
-          "playerId": "rfaf_2928288",
-          "number": "14",
-          "name": "MARTIN GOMEZ, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_11705015",
-          "number": "15",
-          "name": "RIVERA JALDON, DAVID"
-        },
-        {
-          "playerId": "rfaf_7537048",
-          "number": "16",
-          "name": "CLEMENTE GOMEZ, AITOR"
-        },
-        {
-          "playerId": "rfaf_32286206",
-          "number": "17",
-          "name": "MEJIAS SÁNCHEZ, JUAN JOSÉ"
-        },
-        {
-          "playerId": "rfaf_11301458",
-          "number": "18",
-          "name": "ALONSO MARTIN, HUGO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_9776105",
-          "number": "1",
-          "name": "BECERRA RUBIO, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_10201381",
-          "number": "2",
-          "name": "QUINTANA BAENA, JUAN"
-        },
-        {
-          "playerId": "rfaf_15555640",
-          "number": "3",
-          "name": "GONZALEZ GONZALEZ, LUCAS"
-        },
-        {
-          "playerId": "rfaf_18742062",
-          "number": "4",
-          "name": "FERNÁNDEZ GONZÁLEZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_5602194",
-          "number": "5",
-          "name": "AGUILAR SILVA, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_20506728",
-          "number": "6",
-          "name": "GUTIERREZ SANCHEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_34389262",
-          "number": "7",
-          "name": "AFAN GARCIA, HUGO"
-        },
-        {
-          "playerId": "rfaf_11133790",
-          "number": "8",
-          "name": "AGUAYO DE LA CUESTA, DAVID"
-        },
-        {
-          "playerId": "rfaf_10921012",
-          "number": "9",
-          "name": "GUTIERREZ MARQUEZ, ÓSCAR"
-        },
-        {
-          "playerId": "rfaf_10807519",
-          "number": "10",
-          "name": "PORRAS SANTACRUZ, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_4803724",
-          "number": "11",
-          "name": "CARO EL HASNAOUI, ADAM"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_8865424",
-          "number": "13",
-          "name": "RUIZ WELLINGTON, SERGIO"
-        },
-        {
-          "playerId": "rfaf_5949659",
-          "number": "12",
-          "name": "SANCHEZ CABELLO, IKER"
-        },
-        {
-          "playerId": "rfaf_34663001",
-          "number": "14",
-          "name": "NEVADO COCA, ANGEL LUIS"
-        },
-        {
-          "playerId": "rfaf_10609798",
-          "number": "15",
-          "name": "CRUZ CRIADO, FERNANDO"
-        },
-        {
-          "playerId": "rfaf_9787390",
-          "number": "16",
-          "name": "GARRIDO RODRIGUEZ, ALVARO"
-        },
-        {
-          "playerId": "rfaf_4420270",
-          "number": "17",
-          "name": "VARGAS DIEZ, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_23725579",
-          "number": "18",
-          "name": "CUBILLO TIENDA, ALBERTO"
-        }
-      ],
-      "events": {
-        "rfaf_7536252": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "76"
-          ],
-          "cardMins": []
-        },
-        "rfaf_24832258": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A33'"
-          ]
-        },
-        "rfaf_27108729": {
-          "goals": 0,
-          "yellow": 2,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A59'",
-            "A89'"
-          ]
-        },
-        "rfaf_15555640": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A14'"
-          ]
-        },
-        "rfaf_5949659": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A52'"
-          ]
-        },
-        "rfaf_4420270": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A56'"
-          ]
-        },
-        "rfaf_34389262": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A70'"
-          ]
-        },
-        "rfaf_10201381": {
-          "goals": 0,
-          "yellow": 0,
-          "red": 1,
-          "goalMins": [],
-          "cardMins": [
-            "R71'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -7278,266 +1033,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j4-02",
+      "id": "dhc-unica-j4-2650208",
       "codActa": "2650208",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 4",
       "jornadaNum": 4,
       "date": "03-10-2026",
-      "time": "12:40",
-      "home": "SAN ROQUE BALOMPIE",
-      "away": "U.D. LA MOSCA",
+      "time": "12:30",
+      "home": "SENECA C.F.",
+      "away": "SAN ROQUE BALOMPIE",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000178876_ESCUDO_OFICIAL_SRB.png",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650208&cod_acta=2650208",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j4-02.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_9120394",
-          "number": "13",
-          "name": "SANCHEZ VERVACKE, PABLO"
-        },
-        {
-          "playerId": "rfaf_8034989",
-          "number": "3",
-          "name": "CANTALAPIEDRA ROMO, IVAN"
-        },
-        {
-          "playerId": "rfaf_9550181",
-          "number": "5",
-          "name": "MORENO LÓPEZ, JESÚS"
-        },
-        {
-          "playerId": "rfaf_9764004",
-          "number": "7",
-          "name": "VALVERDE SANCHEZ, SAMUEL"
-        },
-        {
-          "playerId": "rfaf_11371860",
-          "number": "10",
-          "name": "CANO DOMINGUEZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_8666174",
-          "number": "14",
-          "name": "JIMENEZ GARCIA, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_15520009",
-          "number": "16",
-          "name": "GOMEZ SANCHEZ, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_8051876",
-          "number": "17",
-          "name": "EXPOSITO COUCHEIRO, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_21606869",
-          "number": "18",
-          "name": "DURAN BIZCOCHO, DAVID"
-        },
-        {
-          "playerId": "rfaf_7761343",
-          "number": "20",
-          "name": "RAYA GONZALEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_32916181",
-          "number": "21",
-          "name": "BENJUMEA ABAURREA, PELAYO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_15491878",
-          "number": "1",
-          "name": "ALBA ROMERO, RAUL"
-        },
-        {
-          "playerId": "rfaf_18952528",
-          "number": "2",
-          "name": "BARRAGAN BRENES, MANUEL"
-        },
-        {
-          "playerId": "rfaf_10418093",
-          "number": "6",
-          "name": "SANCHEZ LUQUE, DAVID"
-        },
-        {
-          "playerId": "rfaf_11532010",
-          "number": "8",
-          "name": "MATIAS RAMOS, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_45961321",
-          "number": "11",
-          "name": "PEREA MORALES, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_14671278",
-          "number": "12",
-          "name": "MEDINA RUIZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_18867385",
-          "number": "15",
-          "name": "DUQUE LOPEZ, POL"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_27623330",
-          "number": "1",
-          "name": "LOPEZ PARRILA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_15527483",
-          "number": "5",
-          "name": "MEDINA ABILES, MATIAS"
-        },
-        {
-          "playerId": "rfaf_18754236",
-          "number": "8",
-          "name": "ROSALES MANNINEN, MIKA DAVID"
-        },
-        {
-          "playerId": "rfaf_11833242",
-          "number": "9",
-          "name": "RODRIGUEZ GARCIA, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_8369645",
-          "number": "10",
-          "name": "OCAÑA MONTESINOS, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_48782880",
-          "number": "12",
-          "name": "BACO BUSTOS, JAVIER ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8408340",
-          "number": "16",
-          "name": "JIMENEZ FAJARDO, JOSE"
-        },
-        {
-          "playerId": "rfaf_19313274",
-          "number": "19",
-          "name": "ARRABAL JIMENEZ, JUAN ANTONIO"
-        },
-        {
-          "playerId": "rfaf_8357849",
-          "number": "21",
-          "name": "GONZALEZ TRUJILLO, HECTOR"
-        },
-        {
-          "playerId": "rfaf_38032631",
-          "number": "24",
-          "name": "ULLA, ELADIO JUAN"
-        },
-        {
-          "playerId": "rfaf_25424096",
-          "number": "66",
-          "name": "CUESTA MORENO, SEBASTIAN"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_8243502",
-          "number": "13",
-          "name": "HUESO CANO, IVAN"
-        },
-        {
-          "playerId": "rfaf_12451495",
-          "number": "2",
-          "name": "BURGOS ESPILDORA, JAVIER"
-        },
-        {
-          "playerId": "rfaf_8395772",
-          "number": "7",
-          "name": "TORRES LIROLA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8361453",
-          "number": "17",
-          "name": "GOMEZ DE LA LINDE, JAIME"
-        },
-        {
-          "playerId": "rfaf_11784181",
-          "number": "20",
-          "name": "SILLERAS TEMES, CLAUDIO"
-        },
-        {
-          "playerId": "rfaf_13898245",
-          "number": "22",
-          "name": "CRESPILLO SANCHEZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_25277802",
-          "number": "23",
-          "name": "SERRANO MOYA, SALVADOR"
-        }
-      ],
-      "events": {
-        "rfaf_8051876": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "7"
-          ],
-          "cardMins": [
-            "A50'"
-          ]
-        },
-        "rfaf_11371860": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "14"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8369645": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "56"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8408340": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "78"
-          ],
-          "cardMins": []
-        },
-        "rfaf_27623330": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A29'"
-          ]
-        },
-        "rfaf_8395772": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A73'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -7545,300 +1059,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j4-03",
+      "id": "dhc-unica-j4-2650207",
       "codActa": "2650207",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 4",
       "jornadaNum": 4,
       "date": "03-10-2026",
-      "time": "14:00",
-      "home": "C.D. CULTURAL NUEVO MOLINO",
-      "away": "U.D. ALMERIA S.A.D.",
+      "time": "12:40",
+      "home": "U.D. LA MOSCA",
+      "away": "C.D. CULTURAL NUEVO MOLINO",
       "homeCrest": "",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650207&cod_acta=2650207",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j4-03.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_15536779",
-          "number": "23",
-          "name": "RAMIREZ CRUZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_45601332",
-          "number": "3",
-          "name": "CHEN, YANXUAN"
-        },
-        {
-          "playerId": "rfaf_12061033",
-          "number": "9",
-          "name": "VAZQUEZ VILLEGAS, JOSE ANGEL"
-        },
-        {
-          "playerId": "rfaf_10386574",
-          "number": "10",
-          "name": "CHAVES SANTANA, JERO"
-        },
-        {
-          "playerId": "rfaf_8247267",
-          "number": "11",
-          "name": "DELGADO RODRIGUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_27137374",
-          "number": "15",
-          "name": "ROMERO ROMERO, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_6462098",
-          "number": "17",
-          "name": "PEREZ CABACO, AITOR"
-        },
-        {
-          "playerId": "rfaf_26938472",
-          "number": "20",
-          "name": "GÓMEZ GÓMEZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_7535512",
-          "number": "22",
-          "name": "ROMERO GOMEZ, JESUS"
-        },
-        {
-          "playerId": "rfaf_11069117",
-          "number": "27",
-          "name": "NEVADO RUANO, ALVARO"
-        },
-        {
-          "playerId": "rfaf_12120270",
-          "number": "28",
-          "name": "RADU RADU, ALEXIS"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_15347853",
-          "number": "1",
-          "name": "PEREZ PEREZ, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_9036938",
-          "number": "2",
-          "name": "BARRERA MENA, RAÚL"
-        },
-        {
-          "playerId": "rfaf_7866508",
-          "number": "5",
-          "name": "TEIXEIRA MARTIN, RODRIGO"
-        },
-        {
-          "playerId": "rfaf_36098741",
-          "number": "6",
-          "name": "SOSA CRUZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_15347785",
-          "number": "18",
-          "name": "PEREZ PEREZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_8182771",
-          "number": "19",
-          "name": "VÁZQUEZ SÁNCHEZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_11650358",
-          "number": "30",
-          "name": "ARENAS CONTRERAS, JAVIER"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_47833414",
-          "number": "1",
-          "name": "PAREDES MARTINEZ, RUBEN"
-        },
-        {
-          "playerId": "rfaf_13153872",
-          "number": "2",
-          "name": "JABALERA GARCIA, VICTOR"
-        },
-        {
-          "playerId": "rfaf_48605413",
-          "number": "3",
-          "name": "PONS MARTINEZ, ALEX"
-        },
-        {
-          "playerId": "rfaf_48593222",
-          "number": "4",
-          "name": "PEREZ MOLINA, ALEX"
-        },
-        {
-          "playerId": "rfaf_11583141",
-          "number": "7",
-          "name": "MORENO LARA, ALONSO"
-        },
-        {
-          "playerId": "rfaf_5929802",
-          "number": "8",
-          "name": "FERNANDEZ MURCIA, YERAI"
-        },
-        {
-          "playerId": "rfaf_13095882",
-          "number": "10",
-          "name": "CANO GARCIA, RAUL"
-        },
-        {
-          "playerId": "rfaf_48591841",
-          "number": "12",
-          "name": "GARCIA PALMA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_18262287",
-          "number": "14",
-          "name": "DOMINGUEZ ORTEGA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_3040343",
-          "number": "20",
-          "name": "RODRIGUEZ IBORRA, HUGO"
-        },
-        {
-          "playerId": "rfaf_29152457",
-          "number": "21",
-          "name": "PERLAZA LOPEZ, GEYLER ANDRES"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_13084694",
-          "number": "13",
-          "name": "NUÑO RODRIGUEZ, SERGIO"
-        },
-        {
-          "playerId": "rfaf_18829312",
-          "number": "5",
-          "name": "ALVAREZ GARCIA, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_11423426",
-          "number": "6",
-          "name": "RODRIGUEZ BLANCO, FABIO"
-        },
-        {
-          "playerId": "rfaf_8306828",
-          "number": "9",
-          "name": "FERNANDEZ SANCHEZ, JUAN MANUEL"
-        },
-        {
-          "playerId": "rfaf_8547942",
-          "number": "11",
-          "name": "PICON LIMA, AFELLAY"
-        },
-        {
-          "playerId": "rfaf_8607658",
-          "number": "17",
-          "name": "MONTAÑES PEREZ, IZAN"
-        },
-        {
-          "playerId": "rfaf_5813990",
-          "number": "19",
-          "name": "AMADO PEREZ, CARLOS"
-        }
-      ],
-      "events": {
-        "rfaf_11583141": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "15"
-          ],
-          "cardMins": []
-        },
-        "rfaf_48591841": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "16"
-          ],
-          "cardMins": []
-        },
-        "rfaf_3040343": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "40"
-          ],
-          "cardMins": []
-        },
-        "rfaf_45601332": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "48"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8182771": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "56"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8306828": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "69"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8547942": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "78"
-          ],
-          "cardMins": []
-        },
-        "rfaf_7535512": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "80"
-          ],
-          "cardMins": []
-        },
-        "rfaf_26938472": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A59'"
-          ]
-        },
-        "rfaf_48593222": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A35'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -7846,295 +1085,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j4-04",
+      "id": "dhc-unica-j4-2650210",
       "codActa": "2650210",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 4",
       "jornadaNum": 4,
       "date": "03-10-2026",
-      "time": "18:00",
-      "home": "A.D. MALAKA C.F.",
-      "away": "C.D. ALTAIR",
+      "time": "14:00",
+      "home": "U.D. ALMERIA S.A.D.",
+      "away": "A.D. MALAKA C.F.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175243_escudoudalmeria.JPG",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123043_admalaka-escudo.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650210&cod_acta=2650210",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j4-04.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_8349969",
-          "number": "13",
-          "name": "ROPERO GÓMEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_14444229",
-          "number": "2",
-          "name": "CARVAJAL DE HARO, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_12920129",
-          "number": "3",
-          "name": "SANCHEZ NAVAS, RUBEN"
-        },
-        {
-          "playerId": "rfaf_13700799",
-          "number": "4",
-          "name": "JURADO GORDILLO, HUGO"
-        },
-        {
-          "playerId": "rfaf_11956732",
-          "number": "11",
-          "name": "GOMEZ CANTERO, ROMAN"
-        },
-        {
-          "playerId": "rfaf_12070668",
-          "number": "15",
-          "name": "POSTIGO ORTEGA, LEO"
-        },
-        {
-          "playerId": "rfaf_8570257",
-          "number": "17",
-          "name": "ZARAGOZA ROJAS, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_14748472",
-          "number": "22",
-          "name": "LARRUBIA ARANDA, ENRIQUE"
-        },
-        {
-          "playerId": "rfaf_18985250",
-          "number": "32",
-          "name": "TORRES TRAICO, JESUS"
-        },
-        {
-          "playerId": "rfaf_9382330",
-          "number": "55",
-          "name": "MARTIN VIVAR, DAVID"
-        },
-        {
-          "playerId": "rfaf_14716540",
-          "number": "82",
-          "name": "SUAREZ PEREZ, ENRIQUE"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_12017123",
-          "number": "1",
-          "name": "VILCHEZ MUÑOZ, IVAN"
-        },
-        {
-          "playerId": "rfaf_4926193",
-          "number": "5",
-          "name": "CASADO FERNANDEZ, LEO"
-        },
-        {
-          "playerId": "rfaf_38970557",
-          "number": "6",
-          "name": "MONTOZA MORENO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_4928733",
-          "number": "8",
-          "name": "RUZ GAMEZ, RUBEN"
-        },
-        {
-          "playerId": "rfaf_20709653",
-          "number": "9",
-          "name": "CARRASCO ARENAS, LEO"
-        },
-        {
-          "playerId": "rfaf_33725740",
-          "number": "10",
-          "name": "SUVIRI MARTIN, CRISTHYAN"
-        },
-        {
-          "playerId": "rfaf_11921521",
-          "number": "24",
-          "name": "RODRIGUEZ SANCHEZ, PABLO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_8141736",
-          "number": "1",
-          "name": "MORALES MARQUEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_10417403",
-          "number": "2",
-          "name": "GARCIA RODRIGUEZ, JOSE ANTONIO"
-        },
-        {
-          "playerId": "rfaf_15315145",
-          "number": "3",
-          "name": "ANGULO MORENO, GERMAN"
-        },
-        {
-          "playerId": "rfaf_18321775",
-          "number": "4",
-          "name": "MORENO CALDERON, RUBEN"
-        },
-        {
-          "playerId": "rfaf_15368223",
-          "number": "5",
-          "name": "RIVAS NUÑEZ, JOAQUIN"
-        },
-        {
-          "playerId": "rfaf_17696202",
-          "number": "6",
-          "name": "HERRERO LUNA, DARÍO"
-        },
-        {
-          "playerId": "rfaf_16994085",
-          "number": "7",
-          "name": "GARROTE LOZANO, JERONIMO"
-        },
-        {
-          "playerId": "rfaf_11904172",
-          "number": "8",
-          "name": "GALLEGO COBANO, DIEGO"
-        },
-        {
-          "playerId": "rfaf_7994576",
-          "number": "9",
-          "name": "GORMAZ BAUTISTA, JESUS"
-        },
-        {
-          "playerId": "rfaf_10911139",
-          "number": "10",
-          "name": "BENITEZ CABALLERO, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_10418191",
-          "number": "11",
-          "name": "GARCIA FERNANDEZ, ALVARO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_9571678",
-          "number": "13",
-          "name": "CADENAS MORENO, MARIO"
-        },
-        {
-          "playerId": "rfaf_15312501",
-          "number": "12",
-          "name": "REBOLLO MOLINA, RUBEN"
-        },
-        {
-          "playerId": "rfaf_19264708",
-          "number": "14",
-          "name": "MATEOS ALVAREZ, PABLO FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_12530260",
-          "number": "15",
-          "name": "ROMERO QUINTANA, ROMEO"
-        },
-        {
-          "playerId": "rfaf_26694206",
-          "number": "16",
-          "name": "FERNANDEZ SANCHEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_18514937",
-          "number": "17",
-          "name": "MONTERO MEGIAS, ALONSO"
-        },
-        {
-          "playerId": "rfaf_47428368",
-          "number": "18",
-          "name": "PEREZ CALDERON, MANUEL"
-        }
-      ],
-      "events": {
-        "rfaf_7994576": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "20"
-          ],
-          "cardMins": [
-            "A81'"
-          ]
-        },
-        "rfaf_9382330": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "20"
-          ],
-          "cardMins": [
-            "A86'"
-          ]
-        },
-        "rfaf_14748472": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "62"
-          ],
-          "cardMins": []
-        },
-        "rfaf_13700799": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A31'"
-          ]
-        },
-        "rfaf_4926193": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A90'"
-          ]
-        },
-        "rfaf_9571678": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A19'"
-          ]
-        },
-        "rfaf_47428368": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A61'"
-          ]
-        },
-        "rfaf_19264708": {
-          "goals": 0,
-          "yellow": 0,
-          "red": 1,
-          "goalMins": [],
-          "cardMins": [
-            "R84'"
-          ]
-        },
-        "rfaf_10911139": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A86'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -8142,257 +1111,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j4-05",
+      "id": "dhc-unica-j4-2650211",
       "codActa": "2650211",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 4",
       "jornadaNum": 4,
       "date": "03-10-2026",
       "time": "18:00",
-      "home": "GRANADA C.F. S.A.D.",
-      "away": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
+      "home": "C.D. ALTAIR",
+      "away": "GRANADA C.F. S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000814686_Escudo_Granada_CF.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650211&cod_acta=2650211",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j4-05.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_17037240",
-          "number": "1",
-          "name": "GARRIDO MORENO, JOSE OSCAR"
-        },
-        {
-          "playerId": "rfaf_11408807",
-          "number": "2",
-          "name": "MORENO RAMIREZ, DIEGO"
-        },
-        {
-          "playerId": "rfaf_8488145",
-          "number": "3",
-          "name": "RUZ CIRRE, FRANCISCO MIGUEL"
-        },
-        {
-          "playerId": "rfaf_5030493",
-          "number": "4",
-          "name": "GARCIA MORENO, DAMIAN"
-        },
-        {
-          "playerId": "rfaf_25860642",
-          "number": "5",
-          "name": "PEREZ BELTRAN, LUIS"
-        },
-        {
-          "playerId": "rfaf_11654695",
-          "number": "6",
-          "name": "MECA GERVILLA, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_12093152",
-          "number": "7",
-          "name": "DIALLO SOUMAH, LANSANA MARQUIS"
-        },
-        {
-          "playerId": "rfaf_22996878",
-          "number": "8",
-          "name": "GARCIA PICAZO, ALVARO"
-        },
-        {
-          "playerId": "rfaf_8263202",
-          "number": "9",
-          "name": "VALENZUELA DE LA TORRE, SERGIO"
-        },
-        {
-          "playerId": "rfaf_11669083",
-          "number": "10",
-          "name": "GARCÍA FERNANDEZ, ADRIÁN"
-        },
-        {
-          "playerId": "rfaf_26994527",
-          "number": "11",
-          "name": "GONZALEZ MORENO, IGNACIO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_12395780",
-          "number": "13",
-          "name": "CASADO ALMANSA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_6145286",
-          "number": "12",
-          "name": "LOPEZ VALERO, ROBERTO"
-        },
-        {
-          "playerId": "rfaf_13352197",
-          "number": "14",
-          "name": "CAMPILLO JIMÉNEZ, DIEGO"
-        },
-        {
-          "playerId": "rfaf_11462564",
-          "number": "15",
-          "name": "MARTIN GONZALEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_11746134",
-          "number": "16",
-          "name": "CONDE RUEDAS, RAÚL"
-        },
-        {
-          "playerId": "rfaf_26731251",
-          "number": "17",
-          "name": "MURIANA MUÑOZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_12036015",
-          "number": "18",
-          "name": "PAEZ GUILLEN, GONZALO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_16118987",
-          "number": "1",
-          "name": "ANGELOV LALEV, NIKOLAY"
-        },
-        {
-          "playerId": "rfaf_11493220",
-          "number": "3",
-          "name": "LUCENA MONTERO, OSCAR"
-        },
-        {
-          "playerId": "rfaf_44460957",
-          "number": "6",
-          "name": "CABA FERNANDEZ, DAVID"
-        },
-        {
-          "playerId": "rfaf_8109251",
-          "number": "9",
-          "name": "FUNES DURAN, SERGIO"
-        },
-        {
-          "playerId": "rfaf_5107627",
-          "number": "10",
-          "name": "ROMERO BRAVO, AGUSTIN"
-        },
-        {
-          "playerId": "rfaf_4923263",
-          "number": "12",
-          "name": "LAGUNA GOMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_44873412",
-          "number": "15",
-          "name": "SANCHEZ ARANDA, RUBEN"
-        },
-        {
-          "playerId": "rfaf_15943281",
-          "number": "19",
-          "name": "MARTINEZ ALONSO, MANUEL"
-        },
-        {
-          "playerId": "rfaf_8352885",
-          "number": "20",
-          "name": "GONZÁLEZ GÓMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_18953003",
-          "number": "22",
-          "name": "MENDEZ CERVANTES, AITOR"
-        },
-        {
-          "playerId": "rfaf_14972282",
-          "number": "23",
-          "name": "GONZALEZ GARCIA, CRISTIANO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_7992571",
-          "number": "13",
-          "name": "FERNANDEZ MOYANO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_7992171",
-          "number": "2",
-          "name": "GONZALEZ NAVARRO, ERIK"
-        },
-        {
-          "playerId": "rfaf_11799263",
-          "number": "7",
-          "name": "QUINTERO APONTE, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_14967453",
-          "number": "11",
-          "name": "LOPEZ TORRES, HUGO"
-        },
-        {
-          "playerId": "rfaf_15235710",
-          "number": "14",
-          "name": "RUIZ ALVAREZ, JUAN"
-        },
-        {
-          "playerId": "rfaf_15519191",
-          "number": "17",
-          "name": "HUESCA PUENTE, GONZALO"
-        },
-        {
-          "playerId": "rfaf_14977613",
-          "number": "21",
-          "name": "ARANDA LOZANO, PABLO"
-        }
-      ],
-      "events": {
-        "rfaf_8352885": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "84"
-          ],
-          "cardMins": [
-            "A84'"
-          ]
-        },
-        "rfaf_11462564": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "87"
-          ],
-          "cardMins": []
-        },
-        "rfaf_17037240": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A64'"
-          ]
-        },
-        "rfaf_16118987": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A46'"
-          ]
-        },
-        "rfaf_15235710": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A91'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -8400,248 +1137,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j4-06",
+      "id": "dhc-unica-j4-2650209",
       "codActa": "2650209",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 4",
       "jornadaNum": 4,
-      "date": "04-10-2026",
-      "time": "12:30",
-      "home": "SEVILLA F.C., S.A.D.",
-      "away": "CADIZ C.F., S.A.D.",
+      "date": "03-10-2026",
+      "time": "18:00",
+      "home": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
+      "away": "SEVILLA F.C., S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000643486_ESCUDO_BUENO.jpg",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001136978_escudo_sfc_1_.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650209&cod_acta=2650209",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j4-06.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_12394272",
-          "number": "13",
-          "name": "CARVAJAL GONZALEZ, JAVIER"
-        },
-        {
-          "playerId": "rfaf_45102725",
-          "number": "2",
-          "name": "GARCIA RODRIGUEZ, LUIS"
-        },
-        {
-          "playerId": "rfaf_8127461",
-          "number": "3",
-          "name": "NAVARRO MONTERO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_11432368",
-          "number": "4",
-          "name": "ANTUNEZ CALERO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_33662288",
-          "number": "5",
-          "name": "DA SILVA FELIPE, GONZALO"
-        },
-        {
-          "playerId": "rfaf_8331707",
-          "number": "6",
-          "name": "MARTIN CALLEJO, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_34685685",
-          "number": "7",
-          "name": "PEREZ RADULESCU, GABRIEL NICOLAS"
-        },
-        {
-          "playerId": "rfaf_33394239",
-          "number": "8",
-          "name": "JURADO RUIZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_44978380",
-          "number": "9",
-          "name": "REVES CORTADA, IGNASI"
-        },
-        {
-          "playerId": "rfaf_15539412",
-          "number": "10",
-          "name": "CORONIL MEDINILLA, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_9162721",
-          "number": "11",
-          "name": "GAMAZA MONTERIOR, DAVID"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_18901288",
-          "number": "1",
-          "name": "RUIZ MUÑOZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_48690472",
-          "number": "12",
-          "name": "DANSOKO TRAORE, DEMBA"
-        },
-        {
-          "playerId": "rfaf_12342036",
-          "number": "14",
-          "name": "SUAREZ SAMPEDRO, EDUARDO JAVIER"
-        },
-        {
-          "playerId": "rfaf_11373111",
-          "number": "15",
-          "name": "DOMINGUEZ SALVAGO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_11664410",
-          "number": "16",
-          "name": "MEDINA TRIGO, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_10417585",
-          "number": "17",
-          "name": "GONZALEZ NUÑEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_44978120",
-          "number": "18",
-          "name": "ALOS GORRIZ, CARLOS"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_12751599",
-          "number": "1",
-          "name": "CALA ORTEGA, IGNACIO"
-        },
-        {
-          "playerId": "rfaf_11903839",
-          "number": "2",
-          "name": "ANDRADES GUERRERO, ABIEL"
-        },
-        {
-          "playerId": "rfaf_48630899",
-          "number": "3",
-          "name": "LOBATO MUÑOZ, MARIO"
-        },
-        {
-          "playerId": "rfaf_5380257",
-          "number": "4",
-          "name": "JIMÉNEZ NAVARRETE, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_14413885",
-          "number": "5",
-          "name": "NARANJO RAMIREZ, ADAY"
-        },
-        {
-          "playerId": "rfaf_8141425",
-          "number": "6",
-          "name": "VALDIVIA DUQUE, MARTIN"
-        },
-        {
-          "playerId": "rfaf_8919081",
-          "number": "7",
-          "name": "ROMAN TORRES, ANGEL"
-        },
-        {
-          "playerId": "rfaf_4403466",
-          "number": "8",
-          "name": "BERLANGA MESCUA, MANUEL"
-        },
-        {
-          "playerId": "rfaf_9117149",
-          "number": "9",
-          "name": "GONZALEZ PEÑA, JOSE DAVID"
-        },
-        {
-          "playerId": "rfaf_10495530",
-          "number": "10",
-          "name": "GARCIA HERMOSIN, JUAN"
-        },
-        {
-          "playerId": "rfaf_6935217",
-          "number": "11",
-          "name": "GONZALEZ MORENO, JOSE"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_15854466",
-          "number": "13",
-          "name": "DE ALBA MONTERO, JAVIER"
-        },
-        {
-          "playerId": "rfaf_8714233",
-          "number": "12",
-          "name": "JIMENEZ MELGAR, HUGO"
-        },
-        {
-          "playerId": "rfaf_12607852",
-          "number": "14",
-          "name": "GARCIA NIMO, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_9511389",
-          "number": "15",
-          "name": "GARCIA RAMOS, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_18441060",
-          "number": "16",
-          "name": "BENITEZ FERNÁNDEZ DE LUZ, PEDRO"
-        },
-        {
-          "playerId": "rfaf_8699907",
-          "number": "17",
-          "name": "VALDES SANTOS, RAUL"
-        },
-        {
-          "playerId": "rfaf_15532394",
-          "number": "18",
-          "name": "ROMERO LOPEZ, RUBEN"
-        }
-      ],
-      "events": {
-        "rfaf_6935217": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "76"
-          ],
-          "cardMins": [
-            "A76'"
-          ]
-        },
-        "rfaf_33662288": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A88'"
-          ]
-        },
-        "rfaf_48630899": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A61'"
-          ]
-        },
-        "rfaf_15532394": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A83'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -8649,262 +1163,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j4-07",
+      "id": "dhc-unica-j4-2650205",
       "codActa": "2650205",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 4",
       "jornadaNum": 4,
       "date": "04-10-2026",
-      "time": "16:00",
-      "home": "MALAGA C.F. S.A.D.",
-      "away": "CORDOBA C.F.",
+      "time": "12:30",
+      "home": "CADIZ C.F., S.A.D.",
+      "away": "MALAGA C.F. S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000632407_escudotwitter.jpg",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001570135_ESCUDO_MALAGA_CF_P__gina_1.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650205&cod_acta=2650205",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j4-07.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_4551536",
-          "number": "1",
-          "name": "CERETO ALBENDIN, ALVARO"
-        },
-        {
-          "playerId": "rfaf_18994092",
-          "number": "2",
-          "name": "ESPEJO RUIZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_15040001",
-          "number": "3",
-          "name": "SANCHEZ HIDALGO, LUCAS"
-        },
-        {
-          "playerId": "rfaf_8351614",
-          "number": "5",
-          "name": "MONTOYA GONZALEZ, UNAY"
-        },
-        {
-          "playerId": "rfaf_11956674",
-          "number": "6",
-          "name": "AGUERA MUÑOZ, RAUL"
-        },
-        {
-          "playerId": "rfaf_15326477",
-          "number": "7",
-          "name": "MAMAN WVAME, AFEEZ OLAITAN"
-        },
-        {
-          "playerId": "rfaf_4804535",
-          "number": "11",
-          "name": "RODRIGUEZ RODRIGUEZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_19081315",
-          "number": "17",
-          "name": "MARTIN VILCHEZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_8307249",
-          "number": "18",
-          "name": "ROMAN SEGOVIA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_12234474",
-          "number": "20",
-          "name": "DE AQUINO ROPERO, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_18830278",
-          "number": "21",
-          "name": "VALLEJO SÁNCHEZ, JORGE"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_8820377",
-          "number": "13",
-          "name": "BARRIONUEVO SANCHEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_11627058",
-          "number": "4",
-          "name": "GOMEZ JIMENEZ, ADRIANO"
-        },
-        {
-          "playerId": "rfaf_11827082",
-          "number": "8",
-          "name": "ANDRIN BRESTAVIZKTY, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_8869380",
-          "number": "9",
-          "name": "ESCALONA CAÑETE, AITOR"
-        },
-        {
-          "playerId": "rfaf_8244304",
-          "number": "10",
-          "name": "AMADOR FERNANDEZ, IGNACIO"
-        },
-        {
-          "playerId": "rfaf_11720970",
-          "number": "12",
-          "name": "PARRA GARCIA, JESUS"
-        },
-        {
-          "playerId": "rfaf_3578649",
-          "number": "19",
-          "name": "BERNET IBAÑEZ, CAYETANO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_5151008",
-          "number": "1",
-          "name": "CASTILLO MARTINEZ, ARTURO"
-        },
-        {
-          "playerId": "rfaf_10808211",
-          "number": "2",
-          "name": "UREÑA ROSA, PABLO"
-        },
-        {
-          "playerId": "rfaf_17736545",
-          "number": "3",
-          "name": "JARABA JIMÉNEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_15558591",
-          "number": "4",
-          "name": "MOLERO CAMPOS, ANTONIO JOSE"
-        },
-        {
-          "playerId": "rfaf_8570921",
-          "number": "5",
-          "name": "PEÑA LOPEZ, SERGIO"
-        },
-        {
-          "playerId": "rfaf_10808960",
-          "number": "6",
-          "name": "RUIZ SARRASIN, ANDRES"
-        },
-        {
-          "playerId": "rfaf_8550024",
-          "number": "7",
-          "name": "PALACIOS VILCHES, AITOR"
-        },
-        {
-          "playerId": "rfaf_4215385",
-          "number": "8",
-          "name": "MORALES ROSAL, ANTONIO JESUS"
-        },
-        {
-          "playerId": "rfaf_8073682",
-          "number": "9",
-          "name": "CHAVES CONTINENTE, DAVID"
-        },
-        {
-          "playerId": "rfaf_5184749",
-          "number": "10",
-          "name": "CRISTINO CASTRO, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_14521222",
-          "number": "11",
-          "name": "ESCUDERO REY, FRANCISCO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_5547122",
-          "number": "13",
-          "name": "DOMINGUEZ MOYA, ALVARO"
-        },
-        {
-          "playerId": "rfaf_11495722",
-          "number": "14",
-          "name": "DOMINGUEZ SAEZ, RODRIGO"
-        },
-        {
-          "playerId": "rfaf_12186899",
-          "number": "15",
-          "name": "RUIZ DOMINGUEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_14689057",
-          "number": "17",
-          "name": "CASTELLANO MUÑOZ DE LEON, MANUEL"
-        },
-        {
-          "playerId": "rfaf_14510993",
-          "number": "18",
-          "name": "LOPEZ MORENO, JUAN"
-        },
-        {
-          "playerId": "rfaf_32690479",
-          "number": "19",
-          "name": "MORANTE, LORENZO"
-        }
-      ],
-      "events": {
-        "rfaf_15326477": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "22"
-          ],
-          "cardMins": []
-        },
-        "rfaf_4804535": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "42",
-            "51"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8570921": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "63"
-          ],
-          "cardMins": [
-            "A54'"
-          ]
-        },
-        "rfaf_19081315": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A73'"
-          ]
-        },
-        "rfaf_4215385": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A21'"
-          ]
-        },
-        "rfaf_8550024": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A33'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -8912,265 +1189,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j4-08",
+      "id": "dhc-unica-j4-2650206",
       "codActa": "2650206",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 4",
       "jornadaNum": 4,
       "date": "04-10-2026",
-      "time": "18:00",
-      "home": "C.F. FUTBOL TOURS C.F. ALHENDIN BALOMPIÉ INMOBILIARIA MARACENA",
-      "away": "REAL BETIS BALOMPIE S.A.D.",
+      "time": "16:00",
+      "home": "CORDOBA C.F.",
+      "away": "C.F. FUTBOL TOURS C.F. ALHENDIN BALOMPIÉ INMOBILIARIA MARACENA",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001880494_escudo.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650206&cod_acta=2650206",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j4-08.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_11898339",
-          "number": "13",
-          "name": "BOLIVAR CARRETERO, ÁNGEL"
-        },
-        {
-          "playerId": "rfaf_11859635",
-          "number": "2",
-          "name": "MACIAS LUCENA, MANUEL"
-        },
-        {
-          "playerId": "rfaf_29902452",
-          "number": "3",
-          "name": "SAAVEDRA MORENO, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_16053566",
-          "number": "5",
-          "name": "MARTINEZ MARIN, ISMAEL"
-        },
-        {
-          "playerId": "rfaf_7707283",
-          "number": "6",
-          "name": "GARCIA ESPEJO, HECTOR"
-        },
-        {
-          "playerId": "rfaf_15158563",
-          "number": "7",
-          "name": "LOPEZ LASTRA, MIGUEL ANGEL"
-        },
-        {
-          "playerId": "rfaf_17204258",
-          "number": "10",
-          "name": "HERVÁS JUSTICIA, JOSE ÁNGEL"
-        },
-        {
-          "playerId": "rfaf_19335638",
-          "number": "14",
-          "name": "RODRIGUEZ MUÑOZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_18743779",
-          "number": "15",
-          "name": "TRUJILLO FUENTES, DIEGO"
-        },
-        {
-          "playerId": "rfaf_11907094",
-          "number": "22",
-          "name": "SOLANO COLON, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_11502823",
-          "number": "24",
-          "name": "RODRÍGUEZ CUADRADO, SAMUEL"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_5029969",
-          "number": "1",
-          "name": "MOLINA PETRI, ERIC"
-        },
-        {
-          "playerId": "rfaf_11232931",
-          "number": "8",
-          "name": "JIMENEZ TORRES, ÁLVARO"
-        },
-        {
-          "playerId": "rfaf_15546905",
-          "number": "9",
-          "name": "URBANO TERRONES, IVAN"
-        },
-        {
-          "playerId": "rfaf_11796193",
-          "number": "11",
-          "name": "FERNANDEZ SANCHEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_8307806",
-          "number": "20",
-          "name": "PORCEL FLORES, LUKA VALENTINO"
-        },
-        {
-          "playerId": "rfaf_15360132",
-          "number": "21",
-          "name": "COBOS GOMEZ, JOSE IGNACIO"
-        },
-        {
-          "playerId": "rfaf_8495431",
-          "number": "66",
-          "name": "BARRANCO JIMENEZ, DANIEL"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_15530491",
-          "number": "1",
-          "name": "NARANJO RODRIGUEZ, IKER"
-        },
-        {
-          "playerId": "rfaf_14671771",
-          "number": "3",
-          "name": "SANCHEZ LEON, DARIO"
-        },
-        {
-          "playerId": "rfaf_9191540",
-          "number": "4",
-          "name": "ARTILLO GELO, JAVIER"
-        },
-        {
-          "playerId": "rfaf_8281081",
-          "number": "5",
-          "name": "NAVARRO PEREZ, BELTRAN"
-        },
-        {
-          "playerId": "rfaf_11110317",
-          "number": "6",
-          "name": "FERNANDEZ MARTIN, BRUNO"
-        },
-        {
-          "playerId": "rfaf_11980226",
-          "number": "7",
-          "name": "PERALTA TORRES, JUAN"
-        },
-        {
-          "playerId": "rfaf_8102971",
-          "number": "8",
-          "name": "RODRIGUEZ CASTAÑO, JESUS"
-        },
-        {
-          "playerId": "rfaf_34991147",
-          "number": "9",
-          "name": "COULIBALY CAMARA, MAMADOU"
-        },
-        {
-          "playerId": "rfaf_22531827",
-          "number": "11",
-          "name": "POLO MARTINEZ, TIAGO"
-        },
-        {
-          "playerId": "rfaf_5605792",
-          "number": "21",
-          "name": "RAMOS PEREZ, MARCO"
-        },
-        {
-          "playerId": "rfaf_34995076",
-          "number": "24",
-          "name": "ASOWATA OSAGIE, RICHMOND ENTINOSA"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_14808227",
-          "number": "13",
-          "name": "LUCENA LEON, BRUNO"
-        },
-        {
-          "playerId": "rfaf_44946501",
-          "number": "2",
-          "name": "MENDEZ QUINTANA, RAÚL"
-        },
-        {
-          "playerId": "rfaf_14596352",
-          "number": "10",
-          "name": "GONZÁLEZ CRUZ, EDUARDO"
-        },
-        {
-          "playerId": "rfaf_11046007",
-          "number": "14",
-          "name": "GARCIA USERO, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_5069321",
-          "number": "16",
-          "name": "GRUESO LOPEZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_14520544",
-          "number": "19",
-          "name": "MATITO MONTAÑO, JUAN"
-        },
-        {
-          "playerId": "rfaf_39641926",
-          "number": "23",
-          "name": "AMUNEKE ALONSO, JOSEPH"
-        }
-      ],
-      "events": {
-        "rfaf_5605792": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "21"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11110317": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "52",
-            "61"
-          ],
-          "cardMins": []
-        },
-        "rfaf_17204258": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "66"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11046007": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "80"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8102971": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "89"
-          ],
-          "cardMins": []
-        },
-        "rfaf_7707283": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A58'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -9178,263 +1215,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j5-01",
+      "id": "dhc-unica-j5-2650213",
       "codActa": "2650213",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 5",
       "jornadaNum": 5,
-      "date": "10-10-2026",
-      "time": "12:00",
-      "home": "CORDOBA C.F.",
-      "away": "C.F. FUTBOL TOURS C.F. ALHENDIN BALOMPIÉ INMOBILIARIA MARACENA",
+      "date": "Por confirmar",
+      "time": "",
+      "home": "Local 1",
+      "away": "Visitante 1",
       "homeCrest": "",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650213&cod_acta=2650213",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j5-01.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_5547122",
-          "number": "1",
-          "name": "DOMINGUEZ MOYA, ALVARO"
-        },
-        {
-          "playerId": "rfaf_10808211",
-          "number": "2",
-          "name": "UREÑA ROSA, PABLO"
-        },
-        {
-          "playerId": "rfaf_17736545",
-          "number": "3",
-          "name": "JARABA JIMÉNEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_15558591",
-          "number": "4",
-          "name": "MOLERO CAMPOS, ANTONIO JOSE"
-        },
-        {
-          "playerId": "rfaf_8570921",
-          "number": "5",
-          "name": "PEÑA LOPEZ, SERGIO"
-        },
-        {
-          "playerId": "rfaf_10808960",
-          "number": "6",
-          "name": "RUIZ SARRASIN, ANDRES"
-        },
-        {
-          "playerId": "rfaf_8550024",
-          "number": "7",
-          "name": "PALACIOS VILCHES, AITOR"
-        },
-        {
-          "playerId": "rfaf_32690479",
-          "number": "8",
-          "name": "MORANTE, LORENZO"
-        },
-        {
-          "playerId": "rfaf_8073682",
-          "number": "9",
-          "name": "CHAVES CONTINENTE, DAVID"
-        },
-        {
-          "playerId": "rfaf_5184749",
-          "number": "10",
-          "name": "CRISTINO CASTRO, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_14689057",
-          "number": "11",
-          "name": "CASTELLANO MUÑOZ DE LEON, MANUEL"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_5151008",
-          "number": "13",
-          "name": "CASTILLO MARTINEZ, ARTURO"
-        },
-        {
-          "playerId": "rfaf_10454670",
-          "number": "14",
-          "name": "LOPEZ MIMBRERA, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_12186899",
-          "number": "15",
-          "name": "RUIZ DOMINGUEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_11495722",
-          "number": "16",
-          "name": "DOMINGUEZ SAEZ, RODRIGO"
-        },
-        {
-          "playerId": "rfaf_14521222",
-          "number": "17",
-          "name": "ESCUDERO REY, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_14510993",
-          "number": "18",
-          "name": "LOPEZ MORENO, JUAN"
-        },
-        {
-          "playerId": "rfaf_4215385",
-          "number": "19",
-          "name": "MORALES ROSAL, ANTONIO JESUS"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_5029969",
-          "number": "1",
-          "name": "MOLINA PETRI, ERIC"
-        },
-        {
-          "playerId": "rfaf_11859635",
-          "number": "2",
-          "name": "MACIAS LUCENA, MANUEL"
-        },
-        {
-          "playerId": "rfaf_29902452",
-          "number": "3",
-          "name": "SAAVEDRA MORENO, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_16053566",
-          "number": "5",
-          "name": "MARTINEZ MARIN, ISMAEL"
-        },
-        {
-          "playerId": "rfaf_7707283",
-          "number": "6",
-          "name": "GARCIA ESPEJO, HECTOR"
-        },
-        {
-          "playerId": "rfaf_15158563",
-          "number": "7",
-          "name": "LOPEZ LASTRA, MIGUEL ANGEL"
-        },
-        {
-          "playerId": "rfaf_15546905",
-          "number": "9",
-          "name": "URBANO TERRONES, IVAN"
-        },
-        {
-          "playerId": "rfaf_17204258",
-          "number": "10",
-          "name": "HERVÁS JUSTICIA, JOSE ÁNGEL"
-        },
-        {
-          "playerId": "rfaf_11796193",
-          "number": "11",
-          "name": "FERNANDEZ SANCHEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_19335638",
-          "number": "14",
-          "name": "RODRIGUEZ MUÑOZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_11502823",
-          "number": "24",
-          "name": "RODRÍGUEZ CUADRADO, SAMUEL"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_11898339",
-          "number": "13",
-          "name": "BOLIVAR CARRETERO, ÁNGEL"
-        },
-        {
-          "playerId": "rfaf_17170392",
-          "number": "4",
-          "name": "FERNANDEZ ORTA, ALVARO"
-        },
-        {
-          "playerId": "rfaf_47907079",
-          "number": "16",
-          "name": "MANTILLA TORRES, JOSE SAMUEL"
-        },
-        {
-          "playerId": "rfaf_19337326",
-          "number": "18",
-          "name": "ESPINOLA DE LA TORRE, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_15360132",
-          "number": "21",
-          "name": "COBOS GOMEZ, JOSE IGNACIO"
-        },
-        {
-          "playerId": "rfaf_8495431",
-          "number": "66",
-          "name": "BARRANCO JIMENEZ, DANIEL"
-        }
-      ],
-      "events": {
-        "rfaf_14689057": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "16"
-          ],
-          "cardMins": [
-            "A74'"
-          ]
-        },
-        "rfaf_15158563": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "62"
-          ],
-          "cardMins": [
-            "A56'"
-          ]
-        },
-        "rfaf_14510993": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_11502823": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A32'"
-          ]
-        },
-        "rfaf_16053566": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A73'"
-          ]
-        },
-        "rfaf_7707283": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A79'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -9442,293 +1241,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j5-02",
+      "id": "dhc-unica-j5-2650212",
       "codActa": "2650212",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 5",
       "jornadaNum": 5,
       "date": "10-10-2026",
-      "time": "12:30",
-      "home": "R.C.R. HUELVA, S.A.D.",
-      "away": "MALAGA C.F. S.A.D.",
+      "time": "12:00",
+      "home": "C.F. FUTBOL TOURS C.F. ALHENDIN BALOMPIÉ INMOBILIARIA MARACENA",
+      "away": "R.C.R. HUELVA, S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001880494_escudo.jpg",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000685701_ESCUDO.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650212&cod_acta=2650212",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j5-02.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_8217659",
-          "number": "13",
-          "name": "ROSADO MORA, IVAN"
-        },
-        {
-          "playerId": "rfaf_9185488",
-          "number": "2",
-          "name": "LINERO SANCHEZ, JOSE RAMON"
-        },
-        {
-          "playerId": "rfaf_4879768",
-          "number": "3",
-          "name": "MORALES SANCHEZ, OLIVER"
-        },
-        {
-          "playerId": "rfaf_9215130",
-          "number": "4",
-          "name": "GUERRERO REGIDOR, PABLO"
-        },
-        {
-          "playerId": "rfaf_4699617",
-          "number": "5",
-          "name": "VELEZ ARADILLAS, DANIEL"
-        },
-        {
-          "playerId": "rfaf_24832258",
-          "number": "6",
-          "name": "NAVARRO RODRÍGUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_16004770",
-          "number": "7",
-          "name": "FRAMILIO HERNANDEZ, JOSÉ ANGEL"
-        },
-        {
-          "playerId": "rfaf_7537516",
-          "number": "8",
-          "name": "JACINTO PEREZ, DARIO"
-        },
-        {
-          "playerId": "rfaf_7536252",
-          "number": "9",
-          "name": "ESPINA SOTO, DAVID"
-        },
-        {
-          "playerId": "rfaf_10614723",
-          "number": "10",
-          "name": "MENDOZA MACIAS, PABLO"
-        },
-        {
-          "playerId": "rfaf_8309997",
-          "number": "11",
-          "name": "PERIAÑEZ BEJERANO, QUIQUE"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_15505782",
-          "number": "1",
-          "name": "CALERO VALENCIANO, JAIRO"
-        },
-        {
-          "playerId": "rfaf_22924486",
-          "number": "12",
-          "name": "DAZA SEGURA, AMADEO"
-        },
-        {
-          "playerId": "rfaf_15892663",
-          "number": "14",
-          "name": "GUERRERO LEIVA, PABLO"
-        },
-        {
-          "playerId": "rfaf_8146597",
-          "number": "15",
-          "name": "MORENO GAMEZ, MARCOS"
-        },
-        {
-          "playerId": "rfaf_7537048",
-          "number": "16",
-          "name": "CLEMENTE GOMEZ, AITOR"
-        },
-        {
-          "playerId": "rfaf_32286206",
-          "number": "17",
-          "name": "MEJIAS SÁNCHEZ, JUAN JOSÉ"
-        },
-        {
-          "playerId": "rfaf_11301458",
-          "number": "18",
-          "name": "ALONSO MARTIN, HUGO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_4551536",
-          "number": "1",
-          "name": "CERETO ALBENDIN, ALVARO"
-        },
-        {
-          "playerId": "rfaf_18994092",
-          "number": "2",
-          "name": "ESPEJO RUIZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_15040001",
-          "number": "3",
-          "name": "SANCHEZ HIDALGO, LUCAS"
-        },
-        {
-          "playerId": "rfaf_11627058",
-          "number": "4",
-          "name": "GOMEZ JIMENEZ, ADRIANO"
-        },
-        {
-          "playerId": "rfaf_8351614",
-          "number": "5",
-          "name": "MONTOYA GONZALEZ, UNAY"
-        },
-        {
-          "playerId": "rfaf_15326477",
-          "number": "7",
-          "name": "MAMAN WVAME, AFEEZ OLAITAN"
-        },
-        {
-          "playerId": "rfaf_4804535",
-          "number": "11",
-          "name": "RODRIGUEZ RODRIGUEZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_19081315",
-          "number": "17",
-          "name": "MARTIN VILCHEZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_8307249",
-          "number": "18",
-          "name": "ROMAN SEGOVIA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_12234474",
-          "number": "20",
-          "name": "DE AQUINO ROPERO, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_14300917",
-          "number": "22",
-          "name": "GONZALEZ RIOS, UNAI"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_8820377",
-          "number": "13",
-          "name": "BARRIONUEVO SANCHEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_11956674",
-          "number": "6",
-          "name": "AGUERA MUÑOZ, RAUL"
-        },
-        {
-          "playerId": "rfaf_11827082",
-          "number": "8",
-          "name": "ANDRIN BRESTAVIZKTY, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_8869380",
-          "number": "9",
-          "name": "ESCALONA CAÑETE, AITOR"
-        },
-        {
-          "playerId": "rfaf_11876175",
-          "number": "15",
-          "name": "GUZMAN FERNANDEZ, VICTOR"
-        },
-        {
-          "playerId": "rfaf_3578649",
-          "number": "19",
-          "name": "BERNET IBAÑEZ, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_18830278",
-          "number": "21",
-          "name": "VALLEJO SÁNCHEZ, JORGE"
-        }
-      ],
-      "events": {
-        "rfaf_7537516": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "21"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11301458": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "51"
-          ],
-          "cardMins": []
-        },
-        "rfaf_7537048": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "89"
-          ],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_16004770": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A38'"
-          ]
-        },
-        "rfaf_4879768": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A74'"
-          ]
-        },
-        "rfaf_8146597": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A81'"
-          ]
-        },
-        "rfaf_22924486": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_15040001": {
-          "goals": 0,
-          "yellow": 0,
-          "red": 1,
-          "goalMins": [],
-          "cardMins": [
-            "R78'"
-          ]
-        },
-        "rfaf_8869380": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -9736,292 +1267,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j5-03",
+      "id": "dhc-unica-j5-2650218",
       "codActa": "2650218",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 5",
       "jornadaNum": 5,
       "date": "10-10-2026",
-      "time": "13:30",
-      "home": "C.D. ALTAIR",
-      "away": "GRANADA C.F. S.A.D.",
+      "time": "12:30",
+      "home": "MALAGA C.F. S.A.D.",
+      "away": "C.D. ALTAIR",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001570135_ESCUDO_MALAGA_CF_P__gina_1.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650218&cod_acta=2650218",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j5-03.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_8141736",
-          "number": "1",
-          "name": "MORALES MARQUEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_10417403",
-          "number": "2",
-          "name": "GARCIA RODRIGUEZ, JOSE ANTONIO"
-        },
-        {
-          "playerId": "rfaf_15315145",
-          "number": "3",
-          "name": "ANGULO MORENO, GERMAN"
-        },
-        {
-          "playerId": "rfaf_18321775",
-          "number": "4",
-          "name": "MORENO CALDERON, RUBEN"
-        },
-        {
-          "playerId": "rfaf_17696202",
-          "number": "5",
-          "name": "HERRERO LUNA, DARÍO"
-        },
-        {
-          "playerId": "rfaf_16994085",
-          "number": "6",
-          "name": "GARROTE LOZANO, JERONIMO"
-        },
-        {
-          "playerId": "rfaf_10418191",
-          "number": "7",
-          "name": "GARCIA FERNANDEZ, ALVARO"
-        },
-        {
-          "playerId": "rfaf_45411387",
-          "number": "8",
-          "name": "VENEGAS LEPE, MARTIN"
-        },
-        {
-          "playerId": "rfaf_11904172",
-          "number": "9",
-          "name": "GALLEGO COBANO, DIEGO"
-        },
-        {
-          "playerId": "rfaf_34490352",
-          "number": "10",
-          "name": "CAMARGO FERRE, CHRISTIAN"
-        },
-        {
-          "playerId": "rfaf_7994576",
-          "number": "11",
-          "name": "GORMAZ BAUTISTA, JESUS"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_9571678",
-          "number": "13",
-          "name": "CADENAS MORENO, MARIO"
-        },
-        {
-          "playerId": "rfaf_15368223",
-          "number": "12",
-          "name": "RIVAS NUÑEZ, JOAQUIN"
-        },
-        {
-          "playerId": "rfaf_29306174",
-          "number": "14",
-          "name": "SEVILLANO JIMENEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_12530260",
-          "number": "15",
-          "name": "ROMERO QUINTANA, ROMEO"
-        },
-        {
-          "playerId": "rfaf_10911139",
-          "number": "16",
-          "name": "BENITEZ CABALLERO, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_18514937",
-          "number": "17",
-          "name": "MONTERO MEGIAS, ALONSO"
-        },
-        {
-          "playerId": "rfaf_47428368",
-          "number": "18",
-          "name": "PEREZ CALDERON, MANUEL"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_17037240",
-          "number": "1",
-          "name": "GARRIDO MORENO, JOSE OSCAR"
-        },
-        {
-          "playerId": "rfaf_11408807",
-          "number": "2",
-          "name": "MORENO RAMIREZ, DIEGO"
-        },
-        {
-          "playerId": "rfaf_8488145",
-          "number": "3",
-          "name": "RUZ CIRRE, FRANCISCO MIGUEL"
-        },
-        {
-          "playerId": "rfaf_5030493",
-          "number": "4",
-          "name": "GARCIA MORENO, DAMIAN"
-        },
-        {
-          "playerId": "rfaf_25860642",
-          "number": "5",
-          "name": "PEREZ BELTRAN, LUIS"
-        },
-        {
-          "playerId": "rfaf_12036015",
-          "number": "6",
-          "name": "PAEZ GUILLEN, GONZALO"
-        },
-        {
-          "playerId": "rfaf_11462564",
-          "number": "7",
-          "name": "MARTIN GONZALEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_11654695",
-          "number": "8",
-          "name": "MECA GERVILLA, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_8263202",
-          "number": "9",
-          "name": "VALENZUELA DE LA TORRE, SERGIO"
-        },
-        {
-          "playerId": "rfaf_11669083",
-          "number": "10",
-          "name": "GARCÍA FERNANDEZ, ADRIÁN"
-        },
-        {
-          "playerId": "rfaf_26994527",
-          "number": "11",
-          "name": "GONZALEZ MORENO, IGNACIO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_12395780",
-          "number": "13",
-          "name": "CASADO ALMANSA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_6145286",
-          "number": "12",
-          "name": "LOPEZ VALERO, ROBERTO"
-        },
-        {
-          "playerId": "rfaf_13352197",
-          "number": "14",
-          "name": "CAMPILLO JIMÉNEZ, DIEGO"
-        },
-        {
-          "playerId": "rfaf_12093152",
-          "number": "15",
-          "name": "DIALLO SOUMAH, LANSANA MARQUIS"
-        },
-        {
-          "playerId": "rfaf_11746134",
-          "number": "16",
-          "name": "CONDE RUEDAS, RAÚL"
-        },
-        {
-          "playerId": "rfaf_8241854",
-          "number": "17",
-          "name": "HUERTAS TENORIO, FRANCISCO JAVIER"
-        },
-        {
-          "playerId": "rfaf_8893094",
-          "number": "18",
-          "name": "NOGUERAS QUESADA, GABRIEL"
-        }
-      ],
-      "events": {
-        "rfaf_8263202": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "12",
-            "26"
-          ],
-          "cardMins": []
-        },
-        "rfaf_10911139": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "52"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11669083": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "54"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11746134": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "72"
-          ],
-          "cardMins": []
-        },
-        "rfaf_18514937": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "83"
-          ],
-          "cardMins": []
-        },
-        "rfaf_7994576": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A80'"
-          ]
-        },
-        "rfaf_5030493": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A43'"
-          ]
-        },
-        "rfaf_8488145": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A67'"
-          ]
-        },
-        "rfaf_8893094": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A80'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -10029,237 +1293,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j5-04",
+      "id": "dhc-unica-j5-2650215",
       "codActa": "2650215",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 5",
       "jornadaNum": 5,
       "date": "10-10-2026",
-      "time": "16:00",
-      "home": "U.D. ALMERIA S.A.D.",
-      "away": "SAN ROQUE BALOMPIE",
+      "time": "13:30",
+      "home": "GRANADA C.F. S.A.D.",
+      "away": "U.D. ALMERIA S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000814686_Escudo_Granada_CF.jpg",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175243_escudoudalmeria.JPG",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650215&cod_acta=2650215",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j5-04.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_47833414",
-          "number": "1",
-          "name": "PAREDES MARTINEZ, RUBEN"
-        },
-        {
-          "playerId": "rfaf_48593222",
-          "number": "4",
-          "name": "PEREZ MOLINA, ALEX"
-        },
-        {
-          "playerId": "rfaf_18829312",
-          "number": "5",
-          "name": "ALVAREZ GARCIA, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_5929802",
-          "number": "8",
-          "name": "FERNANDEZ MURCIA, YERAI"
-        },
-        {
-          "playerId": "rfaf_8306828",
-          "number": "9",
-          "name": "FERNANDEZ SANCHEZ, JUAN MANUEL"
-        },
-        {
-          "playerId": "rfaf_13095882",
-          "number": "10",
-          "name": "CANO GARCIA, RAUL"
-        },
-        {
-          "playerId": "rfaf_48591841",
-          "number": "12",
-          "name": "GARCIA PALMA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_18262287",
-          "number": "14",
-          "name": "DOMINGUEZ ORTEGA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8607658",
-          "number": "17",
-          "name": "MONTAÑES PEREZ, IZAN"
-        },
-        {
-          "playerId": "rfaf_3040343",
-          "number": "20",
-          "name": "RODRIGUEZ IBORRA, HUGO"
-        },
-        {
-          "playerId": "rfaf_29152457",
-          "number": "21",
-          "name": "PERLAZA LOPEZ, GEYLER ANDRES"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_13084694",
-          "number": "13",
-          "name": "NUÑO RODRIGUEZ, SERGIO"
-        },
-        {
-          "playerId": "rfaf_13153872",
-          "number": "2",
-          "name": "JABALERA GARCIA, VICTOR"
-        },
-        {
-          "playerId": "rfaf_11423426",
-          "number": "6",
-          "name": "RODRIGUEZ BLANCO, FABIO"
-        },
-        {
-          "playerId": "rfaf_8547942",
-          "number": "11",
-          "name": "PICON LIMA, AFELLAY"
-        },
-        {
-          "playerId": "rfaf_5813990",
-          "number": "19",
-          "name": "AMADO PEREZ, CARLOS"
-        },
-        {
-          "playerId": "rfaf_18188038",
-          "number": "27",
-          "name": "CARRILLO CARA, JOSE MIGUEL"
-        },
-        {
-          "playerId": "rfaf_29546506",
-          "number": "28",
-          "name": "GOMEZ ILLANA, DANIEL"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_15491878",
-          "number": "1",
-          "name": "ALBA ROMERO, RAUL"
-        },
-        {
-          "playerId": "rfaf_8034989",
-          "number": "3",
-          "name": "CANTALAPIEDRA ROMO, IVAN"
-        },
-        {
-          "playerId": "rfaf_10418093",
-          "number": "6",
-          "name": "SANCHEZ LUQUE, DAVID"
-        },
-        {
-          "playerId": "rfaf_9764004",
-          "number": "7",
-          "name": "VALVERDE SANCHEZ, SAMUEL"
-        },
-        {
-          "playerId": "rfaf_11371860",
-          "number": "10",
-          "name": "CANO DOMINGUEZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_45961321",
-          "number": "11",
-          "name": "PEREA MORALES, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_14671278",
-          "number": "12",
-          "name": "MEDINA RUIZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_8666174",
-          "number": "14",
-          "name": "JIMENEZ GARCIA, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_15520009",
-          "number": "16",
-          "name": "GOMEZ SANCHEZ, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_8051876",
-          "number": "17",
-          "name": "EXPOSITO COUCHEIRO, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_11131869",
-          "number": "24",
-          "name": "SOLER MARTINEZ, JESUS"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_9120394",
-          "number": "13",
-          "name": "SANCHEZ VERVACKE, PABLO"
-        },
-        {
-          "playerId": "rfaf_18952528",
-          "number": "2",
-          "name": "BARRAGAN BRENES, MANUEL"
-        },
-        {
-          "playerId": "rfaf_15269049",
-          "number": "4",
-          "name": "CABEZA ALONSO, SANTIAGO"
-        },
-        {
-          "playerId": "rfaf_9550181",
-          "number": "5",
-          "name": "MORENO LÓPEZ, JESÚS"
-        },
-        {
-          "playerId": "rfaf_11532010",
-          "number": "8",
-          "name": "MATIAS RAMOS, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8200859",
-          "number": "9",
-          "name": "MARTIN ALVAREZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_18867385",
-          "number": "15",
-          "name": "DUQUE LOPEZ, POL"
-        }
-      ],
-      "events": {
-        "rfaf_3040343": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "26"
-          ],
-          "cardMins": []
-        },
-        "rfaf_29152457": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A51'"
-          ]
-        },
-        "rfaf_5929802": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A55'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -10267,247 +1319,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j5-05",
+      "id": "dhc-unica-j5-2650217",
       "codActa": "2650217",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 5",
       "jornadaNum": 5,
       "date": "10-10-2026",
-      "time": "17:00",
-      "home": "CADIZ C.F., S.A.D.",
-      "away": "A.D. MALAKA C.F.",
+      "time": "16:00",
+      "home": "SAN ROQUE BALOMPIE",
+      "away": "CADIZ C.F., S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000178876_ESCUDO_OFICIAL_SRB.png",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000632407_escudotwitter.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650217&cod_acta=2650217",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j5-05.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_12751599",
-          "number": "1",
-          "name": "CALA ORTEGA, IGNACIO"
-        },
-        {
-          "playerId": "rfaf_8714233",
-          "number": "2",
-          "name": "JIMENEZ MELGAR, HUGO"
-        },
-        {
-          "playerId": "rfaf_48630899",
-          "number": "3",
-          "name": "LOBATO MUÑOZ, MARIO"
-        },
-        {
-          "playerId": "rfaf_5380257",
-          "number": "4",
-          "name": "JIMÉNEZ NAVARRETE, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_14413885",
-          "number": "5",
-          "name": "NARANJO RAMIREZ, ADAY"
-        },
-        {
-          "playerId": "rfaf_8141425",
-          "number": "6",
-          "name": "VALDIVIA DUQUE, MARTIN"
-        },
-        {
-          "playerId": "rfaf_6935217",
-          "number": "7",
-          "name": "GONZALEZ MORENO, JOSE"
-        },
-        {
-          "playerId": "rfaf_10214262",
-          "number": "8",
-          "name": "DE LA CERDA LOPEZ, ALVARO"
-        },
-        {
-          "playerId": "rfaf_9117149",
-          "number": "9",
-          "name": "GONZALEZ PEÑA, JOSE DAVID"
-        },
-        {
-          "playerId": "rfaf_10495530",
-          "number": "10",
-          "name": "GARCIA HERMOSIN, JUAN"
-        },
-        {
-          "playerId": "rfaf_8699907",
-          "number": "11",
-          "name": "VALDES SANTOS, RAUL"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_49617304",
-          "number": "13",
-          "name": "PAREDES ROSADO, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_10655638",
-          "number": "12",
-          "name": "MORÓN MORALES, MANUEL"
-        },
-        {
-          "playerId": "rfaf_12607852",
-          "number": "14",
-          "name": "GARCIA NIMO, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_15378830",
-          "number": "15",
-          "name": "LOPEZ-MONTERO GALAN, DARIO"
-        },
-        {
-          "playerId": "rfaf_8919081",
-          "number": "16",
-          "name": "ROMAN TORRES, ANGEL"
-        },
-        {
-          "playerId": "rfaf_39934833",
-          "number": "17",
-          "name": "GONZALEZ GALAN, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_15532394",
-          "number": "18",
-          "name": "ROMERO LOPEZ, RUBEN"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_12017123",
-          "number": "1",
-          "name": "VILCHEZ MUÑOZ, IVAN"
-        },
-        {
-          "playerId": "rfaf_14444229",
-          "number": "2",
-          "name": "CARVAJAL DE HARO, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_12920129",
-          "number": "3",
-          "name": "SANCHEZ NAVAS, RUBEN"
-        },
-        {
-          "playerId": "rfaf_13700799",
-          "number": "4",
-          "name": "JURADO GORDILLO, HUGO"
-        },
-        {
-          "playerId": "rfaf_4928733",
-          "number": "8",
-          "name": "RUZ GAMEZ, RUBEN"
-        },
-        {
-          "playerId": "rfaf_11956732",
-          "number": "11",
-          "name": "GOMEZ CANTERO, ROMAN"
-        },
-        {
-          "playerId": "rfaf_12070668",
-          "number": "15",
-          "name": "POSTIGO ORTEGA, LEO"
-        },
-        {
-          "playerId": "rfaf_8570257",
-          "number": "17",
-          "name": "ZARAGOZA ROJAS, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_14748472",
-          "number": "22",
-          "name": "LARRUBIA ARANDA, ENRIQUE"
-        },
-        {
-          "playerId": "rfaf_18985250",
-          "number": "32",
-          "name": "TORRES TRAICO, JESUS"
-        },
-        {
-          "playerId": "rfaf_9382330",
-          "number": "55",
-          "name": "MARTIN VIVAR, DAVID"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_8349969",
-          "number": "13",
-          "name": "ROPERO GÓMEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_4926193",
-          "number": "5",
-          "name": "CASADO FERNANDEZ, LEO"
-        },
-        {
-          "playerId": "rfaf_8257814",
-          "number": "7",
-          "name": "GUTIERREZ GONZALEZ, OLIVER"
-        },
-        {
-          "playerId": "rfaf_20709653",
-          "number": "9",
-          "name": "CARRASCO ARENAS, LEO"
-        },
-        {
-          "playerId": "rfaf_33725740",
-          "number": "10",
-          "name": "SUVIRI MARTIN, CRISTHYAN"
-        },
-        {
-          "playerId": "rfaf_8353976",
-          "number": "19",
-          "name": "RAMOS FERNÁNDEZ, MARCOS"
-        },
-        {
-          "playerId": "rfaf_11921521",
-          "number": "24",
-          "name": "RODRIGUEZ SANCHEZ, PABLO"
-        }
-      ],
-      "events": {
-        "rfaf_5380257": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "6",
-            "39"
-          ],
-          "cardMins": []
-        },
-        "rfaf_9117149": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "22"
-          ],
-          "cardMins": []
-        },
-        "rfaf_10655638": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A87'"
-          ]
-        },
-        "rfaf_11921521": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A61'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -10515,246 +1345,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j5-06",
+      "id": "dhc-unica-j5-2650219",
       "codActa": "2650219",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 5",
       "jornadaNum": 5,
       "date": "10-10-2026",
-      "time": "17:15",
-      "home": "SENECA C.F.",
-      "away": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
+      "time": "17:00",
+      "home": "A.D. MALAKA C.F.",
+      "away": "SENECA C.F.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123043_admalaka-escudo.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650219&cod_acta=2650219",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j5-06.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_8865424",
-          "number": "1",
-          "name": "RUIZ WELLINGTON, SERGIO"
-        },
-        {
-          "playerId": "rfaf_5949659",
-          "number": "2",
-          "name": "SANCHEZ CABELLO, IKER"
-        },
-        {
-          "playerId": "rfaf_14243557",
-          "number": "3",
-          "name": "DOMENECH FRANCES, DANIEL"
-        },
-        {
-          "playerId": "rfaf_18742062",
-          "number": "4",
-          "name": "FERNÁNDEZ GONZÁLEZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_5602194",
-          "number": "5",
-          "name": "AGUILAR SILVA, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_9787390",
-          "number": "6",
-          "name": "GARRIDO RODRIGUEZ, ALVARO"
-        },
-        {
-          "playerId": "rfaf_20506728",
-          "number": "7",
-          "name": "GUTIERREZ SANCHEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_11133790",
-          "number": "8",
-          "name": "AGUAYO DE LA CUESTA, DAVID"
-        },
-        {
-          "playerId": "rfaf_4803724",
-          "number": "9",
-          "name": "CARO EL HASNAOUI, ADAM"
-        },
-        {
-          "playerId": "rfaf_10921012",
-          "number": "10",
-          "name": "GUTIERREZ MARQUEZ, ÓSCAR"
-        },
-        {
-          "playerId": "rfaf_34663001",
-          "number": "11",
-          "name": "NEVADO COCA, ANGEL LUIS"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_9776105",
-          "number": "13",
-          "name": "BECERRA RUBIO, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_15555640",
-          "number": "12",
-          "name": "GONZALEZ GONZALEZ, LUCAS"
-        },
-        {
-          "playerId": "rfaf_12504865",
-          "number": "14",
-          "name": "GALLARDO MORILLA, GONZALO"
-        },
-        {
-          "playerId": "rfaf_4420270",
-          "number": "15",
-          "name": "VARGAS DIEZ, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_34389262",
-          "number": "16",
-          "name": "AFAN GARCIA, HUGO"
-        },
-        {
-          "playerId": "rfaf_23725579",
-          "number": "17",
-          "name": "CUBILLO TIENDA, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_5552642",
-          "number": "18",
-          "name": "MARQUEZ GONZALEZ, PABLO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_16118987",
-          "number": "1",
-          "name": "ANGELOV LALEV, NIKOLAY"
-        },
-        {
-          "playerId": "rfaf_11493220",
-          "number": "3",
-          "name": "LUCENA MONTERO, OSCAR"
-        },
-        {
-          "playerId": "rfaf_44460957",
-          "number": "6",
-          "name": "CABA FERNANDEZ, DAVID"
-        },
-        {
-          "playerId": "rfaf_11799263",
-          "number": "7",
-          "name": "QUINTERO APONTE, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_8109251",
-          "number": "9",
-          "name": "FUNES DURAN, SERGIO"
-        },
-        {
-          "playerId": "rfaf_5107627",
-          "number": "10",
-          "name": "ROMERO BRAVO, AGUSTIN"
-        },
-        {
-          "playerId": "rfaf_4923263",
-          "number": "12",
-          "name": "LAGUNA GOMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_15235710",
-          "number": "14",
-          "name": "RUIZ ALVAREZ, JUAN"
-        },
-        {
-          "playerId": "rfaf_15519191",
-          "number": "17",
-          "name": "HUESCA PUENTE, GONZALO"
-        },
-        {
-          "playerId": "rfaf_8352885",
-          "number": "20",
-          "name": "GONZÁLEZ GÓMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_18953003",
-          "number": "22",
-          "name": "MENDEZ CERVANTES, AITOR"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_7992571",
-          "number": "13",
-          "name": "FERNANDEZ MOYANO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_20952577",
-          "number": "5",
-          "name": "ARCOS PEREZ, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_14967453",
-          "number": "11",
-          "name": "LOPEZ TORRES, HUGO"
-        },
-        {
-          "playerId": "rfaf_44873412",
-          "number": "15",
-          "name": "SANCHEZ ARANDA, RUBEN"
-        },
-        {
-          "playerId": "rfaf_15943281",
-          "number": "19",
-          "name": "MARTINEZ ALONSO, MANUEL"
-        },
-        {
-          "playerId": "rfaf_14972282",
-          "number": "23",
-          "name": "GONZALEZ GARCIA, CRISTIANO"
-        },
-        {
-          "playerId": "rfaf_8346626",
-          "number": "30",
-          "name": "MARCHINI RUBIO, CARLO"
-        }
-      ],
-      "events": {
-        "rfaf_8109251": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "17"
-          ],
-          "cardMins": []
-        },
-        "rfaf_15943281": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "32"
-          ],
-          "cardMins": []
-        },
-        "rfaf_4803724": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A90'"
-          ]
-        },
-        "rfaf_4923263": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A86'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -10762,284 +1371,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j5-07",
+      "id": "dhc-unica-j5-2650214",
       "codActa": "2650214",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 5",
       "jornadaNum": 5,
-      "date": "11-10-2026",
-      "time": "11:30",
-      "home": "REAL BETIS BALOMPIE S.A.D.",
-      "away": "C.D. CULTURAL NUEVO MOLINO",
+      "date": "10-10-2026",
+      "time": "17:15",
+      "home": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
+      "away": "REAL BETIS BALOMPIE S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000643486_ESCUDO_BUENO.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650214&cod_acta=2650214",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j5-07.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_29978327",
-          "number": "13",
-          "name": "CASTRO CISNEROS, DANEL"
-        },
-        {
-          "playerId": "rfaf_9191540",
-          "number": "4",
-          "name": "ARTILLO GELO, JAVIER"
-        },
-        {
-          "playerId": "rfaf_8281081",
-          "number": "5",
-          "name": "NAVARRO PEREZ, BELTRAN"
-        },
-        {
-          "playerId": "rfaf_11110317",
-          "number": "6",
-          "name": "FERNANDEZ MARTIN, BRUNO"
-        },
-        {
-          "playerId": "rfaf_8102971",
-          "number": "8",
-          "name": "RODRIGUEZ CASTAÑO, JESUS"
-        },
-        {
-          "playerId": "rfaf_22531827",
-          "number": "11",
-          "name": "POLO MARTINEZ, TIAGO"
-        },
-        {
-          "playerId": "rfaf_5069321",
-          "number": "16",
-          "name": "GRUESO LOPEZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_9024848",
-          "number": "17",
-          "name": "MANCHEÑO VARGAS, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_5605792",
-          "number": "21",
-          "name": "RAMOS PEREZ, MARCO"
-        },
-        {
-          "playerId": "rfaf_39641926",
-          "number": "23",
-          "name": "AMUNEKE ALONSO, JOSEPH"
-        },
-        {
-          "playerId": "rfaf_34995076",
-          "number": "24",
-          "name": "ASOWATA OSAGIE, RICHMOND ENTINOSA"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_14808227",
-          "number": "1",
-          "name": "LUCENA LEON, BRUNO"
-        },
-        {
-          "playerId": "rfaf_14671771",
-          "number": "3",
-          "name": "SANCHEZ LEON, DARIO"
-        },
-        {
-          "playerId": "rfaf_34991147",
-          "number": "9",
-          "name": "COULIBALY CAMARA, MAMADOU"
-        },
-        {
-          "playerId": "rfaf_14596352",
-          "number": "10",
-          "name": "GONZÁLEZ CRUZ, EDUARDO"
-        },
-        {
-          "playerId": "rfaf_14520544",
-          "number": "19",
-          "name": "MATITO MONTAÑO, JUAN"
-        },
-        {
-          "playerId": "rfaf_15502366",
-          "number": "20",
-          "name": "DIAZ VELASCO, MARIO"
-        },
-        {
-          "playerId": "rfaf_8395190",
-          "number": "22",
-          "name": "SINA CALDERON, ADRIAN"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_15536779",
-          "number": "23",
-          "name": "RAMIREZ CRUZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_9036938",
-          "number": "2",
-          "name": "BARRERA MENA, RAÚL"
-        },
-        {
-          "playerId": "rfaf_45601332",
-          "number": "3",
-          "name": "CHEN, YANXUAN"
-        },
-        {
-          "playerId": "rfaf_30899596",
-          "number": "7",
-          "name": "RUESGA GONZALEZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_8952153",
-          "number": "8",
-          "name": "ARIAS MARQUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_10386574",
-          "number": "10",
-          "name": "CHAVES SANTANA, JERO"
-        },
-        {
-          "playerId": "rfaf_27137374",
-          "number": "15",
-          "name": "ROMERO ROMERO, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_15347785",
-          "number": "18",
-          "name": "PEREZ PEREZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_7535512",
-          "number": "22",
-          "name": "ROMERO GOMEZ, JESUS"
-        },
-        {
-          "playerId": "rfaf_12120270",
-          "number": "28",
-          "name": "RADU RADU, ALEXIS"
-        },
-        {
-          "playerId": "rfaf_11650358",
-          "number": "30",
-          "name": "ARENAS CONTRERAS, JAVIER"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_11737406",
-          "number": "4",
-          "name": "BERMUDEZ ORREGO, JUAN MANUEL"
-        },
-        {
-          "playerId": "rfaf_7866508",
-          "number": "5",
-          "name": "TEIXEIRA MARTIN, RODRIGO"
-        },
-        {
-          "playerId": "rfaf_36098741",
-          "number": "6",
-          "name": "SOSA CRUZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_12061033",
-          "number": "9",
-          "name": "VAZQUEZ VILLEGAS, JOSE ANGEL"
-        },
-        {
-          "playerId": "rfaf_8247267",
-          "number": "11",
-          "name": "DELGADO RODRIGUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_6462098",
-          "number": "17",
-          "name": "PEREZ CABACO, AITOR"
-        },
-        {
-          "playerId": "rfaf_8182771",
-          "number": "19",
-          "name": "VÁZQUEZ SÁNCHEZ, ANTONIO"
-        }
-      ],
-      "events": {
-        "rfaf_9191540": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "5"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8102971": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "29",
-            "74"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8182771": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "34"
-          ],
-          "cardMins": []
-        },
-        "rfaf_14520544": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "56",
-            "67"
-          ],
-          "cardMins": []
-        },
-        "rfaf_22531827": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "65"
-          ],
-          "cardMins": []
-        },
-        "rfaf_14671771": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "77"
-          ],
-          "cardMins": []
-        },
-        "rfaf_34991147": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "79"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11110317": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A58'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -11047,247 +1397,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j5-08",
+      "id": "dhc-unica-j5-2650216",
       "codActa": "2650216",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 5",
       "jornadaNum": 5,
       "date": "11-10-2026",
-      "time": "16:30",
-      "home": "U.D. LA MOSCA",
-      "away": "SEVILLA F.C., S.A.D.",
+      "time": "11:30",
+      "home": "C.D. CULTURAL NUEVO MOLINO",
+      "away": "U.D. LA MOSCA",
       "homeCrest": "",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650216&cod_acta=2650216",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j5-08.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_27623330",
-          "number": "1",
-          "name": "LOPEZ PARRILA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_12451495",
-          "number": "2",
-          "name": "BURGOS ESPILDORA, JAVIER"
-        },
-        {
-          "playerId": "rfaf_8395772",
-          "number": "7",
-          "name": "TORRES LIROLA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_11833242",
-          "number": "9",
-          "name": "RODRIGUEZ GARCIA, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_8369645",
-          "number": "10",
-          "name": "OCAÑA MONTESINOS, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_48782880",
-          "number": "12",
-          "name": "BACO BUSTOS, JAVIER ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_11784181",
-          "number": "20",
-          "name": "SILLERAS TEMES, CLAUDIO"
-        },
-        {
-          "playerId": "rfaf_8357849",
-          "number": "21",
-          "name": "GONZALEZ TRUJILLO, HECTOR"
-        },
-        {
-          "playerId": "rfaf_11799059",
-          "number": "23",
-          "name": "TRUJILLO HIJANO, RAUL"
-        },
-        {
-          "playerId": "rfaf_38032631",
-          "number": "24",
-          "name": "ULLA, ELADIO JUAN"
-        },
-        {
-          "playerId": "rfaf_25424096",
-          "number": "66",
-          "name": "CUESTA MORENO, SEBASTIAN"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_8243502",
-          "number": "13",
-          "name": "HUESO CANO, IVAN"
-        },
-        {
-          "playerId": "rfaf_15527483",
-          "number": "5",
-          "name": "MEDINA ABILES, MATIAS"
-        },
-        {
-          "playerId": "rfaf_18754236",
-          "number": "8",
-          "name": "ROSALES MANNINEN, MIKA DAVID"
-        },
-        {
-          "playerId": "rfaf_4922320",
-          "number": "11",
-          "name": "CAMERO GOMEZ, MARIO"
-        },
-        {
-          "playerId": "rfaf_8408340",
-          "number": "16",
-          "name": "JIMENEZ FAJARDO, JOSE"
-        },
-        {
-          "playerId": "rfaf_19313274",
-          "number": "19",
-          "name": "ARRABAL JIMENEZ, JUAN ANTONIO"
-        },
-        {
-          "playerId": "rfaf_13898245",
-          "number": "22",
-          "name": "CRESPILLO SANCHEZ, FRANCISCO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_18901288",
-          "number": "1",
-          "name": "RUIZ MUÑOZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_11373111",
-          "number": "2",
-          "name": "DOMINGUEZ SALVAGO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_12342036",
-          "number": "3",
-          "name": "SUAREZ SAMPEDRO, EDUARDO JAVIER"
-        },
-        {
-          "playerId": "rfaf_11432368",
-          "number": "4",
-          "name": "ANTUNEZ CALERO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_33662288",
-          "number": "5",
-          "name": "DA SILVA FELIPE, GONZALO"
-        },
-        {
-          "playerId": "rfaf_11664410",
-          "number": "6",
-          "name": "MEDINA TRIGO, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_9162721",
-          "number": "7",
-          "name": "GAMAZA MONTERIOR, DAVID"
-        },
-        {
-          "playerId": "rfaf_8331707",
-          "number": "8",
-          "name": "MARTIN CALLEJO, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_8129327",
-          "number": "9",
-          "name": "GUTIERREZ CEADA, PABLO"
-        },
-        {
-          "playerId": "rfaf_15539412",
-          "number": "10",
-          "name": "CORONIL MEDINILLA, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_45102725",
-          "number": "11",
-          "name": "GARCIA RODRIGUEZ, LUIS"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_12394272",
-          "number": "13",
-          "name": "CARVAJAL GONZALEZ, JAVIER"
-        },
-        {
-          "playerId": "rfaf_8127461",
-          "number": "12",
-          "name": "NAVARRO MONTERO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_16463493",
-          "number": "14",
-          "name": "SALAS GRANADO, VICTOR"
-        },
-        {
-          "playerId": "rfaf_11104482",
-          "number": "15",
-          "name": "DEQUE TOSCANO, JOAQUIN ANTONIO"
-        },
-        {
-          "playerId": "rfaf_33394239",
-          "number": "16",
-          "name": "JURADO RUIZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_34685685",
-          "number": "17",
-          "name": "PEREZ RADULESCU, GABRIEL NICOLAS"
-        },
-        {
-          "playerId": "rfaf_44978380",
-          "number": "18",
-          "name": "REVES CORTADA, IGNASI"
-        }
-      ],
-      "events": {
-        "rfaf_11799059": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "5"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8331707": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "65",
-            "77"
-          ],
-          "cardMins": []
-        },
-        "rfaf_15539412": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A23'"
-          ]
-        },
-        "rfaf_33394239": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A81'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -11295,302 +1423,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j6-01",
+      "id": "dhc-unica-j6-2650225",
       "codActa": "2650225",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 6",
       "jornadaNum": 6,
-      "date": "16-10-2026",
-      "time": "20:10",
-      "home": "A.D. MALAKA C.F.",
-      "away": "U.D. LA MOSCA",
+      "date": "Por confirmar",
+      "time": "",
+      "home": "Local 1",
+      "away": "Visitante 1",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123043_admalaka-escudo.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650225&cod_acta=2650225",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j6-01.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_8349969",
-          "number": "13",
-          "name": "ROPERO GÓMEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_14444229",
-          "number": "2",
-          "name": "CARVAJAL DE HARO, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_13700799",
-          "number": "4",
-          "name": "JURADO GORDILLO, HUGO"
-        },
-        {
-          "playerId": "rfaf_4926193",
-          "number": "5",
-          "name": "CASADO FERNANDEZ, LEO"
-        },
-        {
-          "playerId": "rfaf_8257814",
-          "number": "7",
-          "name": "GUTIERREZ GONZALEZ, OLIVER"
-        },
-        {
-          "playerId": "rfaf_4928733",
-          "number": "8",
-          "name": "RUZ GAMEZ, RUBEN"
-        },
-        {
-          "playerId": "rfaf_33725740",
-          "number": "10",
-          "name": "SUVIRI MARTIN, CRISTHYAN"
-        },
-        {
-          "playerId": "rfaf_8570257",
-          "number": "17",
-          "name": "ZARAGOZA ROJAS, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_14748472",
-          "number": "22",
-          "name": "LARRUBIA ARANDA, ENRIQUE"
-        },
-        {
-          "playerId": "rfaf_11921521",
-          "number": "24",
-          "name": "RODRIGUEZ SANCHEZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_9382330",
-          "number": "55",
-          "name": "MARTIN VIVAR, DAVID"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_12017123",
-          "number": "1",
-          "name": "VILCHEZ MUÑOZ, IVAN"
-        },
-        {
-          "playerId": "rfaf_12920129",
-          "number": "3",
-          "name": "SANCHEZ NAVAS, RUBEN"
-        },
-        {
-          "playerId": "rfaf_38970557",
-          "number": "6",
-          "name": "MONTOZA MORENO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_20709653",
-          "number": "9",
-          "name": "CARRASCO ARENAS, LEO"
-        },
-        {
-          "playerId": "rfaf_8353976",
-          "number": "19",
-          "name": "RAMOS FERNÁNDEZ, MARCOS"
-        },
-        {
-          "playerId": "rfaf_18985250",
-          "number": "32",
-          "name": "TORRES TRAICO, JESUS"
-        },
-        {
-          "playerId": "rfaf_14716540",
-          "number": "82",
-          "name": "SUAREZ PEREZ, ENRIQUE"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_8243502",
-          "number": "13",
-          "name": "HUESO CANO, IVAN"
-        },
-        {
-          "playerId": "rfaf_18754236",
-          "number": "8",
-          "name": "ROSALES MANNINEN, MIKA DAVID"
-        },
-        {
-          "playerId": "rfaf_11833242",
-          "number": "9",
-          "name": "RODRIGUEZ GARCIA, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_8369645",
-          "number": "10",
-          "name": "OCAÑA MONTESINOS, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_4922320",
-          "number": "11",
-          "name": "CAMERO GOMEZ, MARIO"
-        },
-        {
-          "playerId": "rfaf_48782880",
-          "number": "12",
-          "name": "BACO BUSTOS, JAVIER ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_11784181",
-          "number": "20",
-          "name": "SILLERAS TEMES, CLAUDIO"
-        },
-        {
-          "playerId": "rfaf_8357849",
-          "number": "21",
-          "name": "GONZALEZ TRUJILLO, HECTOR"
-        },
-        {
-          "playerId": "rfaf_13898245",
-          "number": "22",
-          "name": "CRESPILLO SANCHEZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_11799059",
-          "number": "23",
-          "name": "TRUJILLO HIJANO, RAUL"
-        },
-        {
-          "playerId": "rfaf_25424096",
-          "number": "66",
-          "name": "CUESTA MORENO, SEBASTIAN"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_27623330",
-          "number": "1",
-          "name": "LOPEZ PARRILA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_12451495",
-          "number": "2",
-          "name": "BURGOS ESPILDORA, JAVIER"
-        },
-        {
-          "playerId": "rfaf_15527483",
-          "number": "5",
-          "name": "MEDINA ABILES, MATIAS"
-        },
-        {
-          "playerId": "rfaf_8395772",
-          "number": "7",
-          "name": "TORRES LIROLA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8408340",
-          "number": "16",
-          "name": "JIMENEZ FAJARDO, JOSE"
-        },
-        {
-          "playerId": "rfaf_8361453",
-          "number": "17",
-          "name": "GOMEZ DE LA LINDE, JAIME"
-        },
-        {
-          "playerId": "rfaf_38032631",
-          "number": "24",
-          "name": "ULLA, ELADIO JUAN"
-        }
-      ],
-      "events": {
-        "rfaf_33725740": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "5"
-          ],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_15527483": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "69"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11921521": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "89"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8570257": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A9'"
-          ]
-        },
-        "rfaf_14748472": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A44'"
-          ]
-        },
-        "rfaf_8349969": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A69'"
-          ]
-        },
-        "rfaf_4928733": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_12451495": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A64'"
-          ]
-        },
-        "rfaf_25424096": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A69'"
-          ]
-        },
-        "rfaf_11799059": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -11598,300 +1449,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j6-02",
+      "id": "dhc-unica-j6-2650223",
       "codActa": "2650223",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 6",
       "jornadaNum": 6,
       "date": "16-10-2026",
-      "time": "21:00",
-      "home": "SAN ROQUE BALOMPIE",
-      "away": "REAL BETIS BALOMPIE S.A.D.",
+      "time": "20:10",
+      "home": "U.D. LA MOSCA",
+      "away": "SAN ROQUE BALOMPIE",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000178876_ESCUDO_OFICIAL_SRB.png",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650223&cod_acta=2650223",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j6-02.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_15491878",
-          "number": "1",
-          "name": "ALBA ROMERO, RAUL"
-        },
-        {
-          "playerId": "rfaf_15269049",
-          "number": "4",
-          "name": "CABEZA ALONSO, SANTIAGO"
-        },
-        {
-          "playerId": "rfaf_9550181",
-          "number": "5",
-          "name": "MORENO LÓPEZ, JESÚS"
-        },
-        {
-          "playerId": "rfaf_9764004",
-          "number": "7",
-          "name": "VALVERDE SANCHEZ, SAMUEL"
-        },
-        {
-          "playerId": "rfaf_8200859",
-          "number": "9",
-          "name": "MARTIN ALVAREZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_11371860",
-          "number": "10",
-          "name": "CANO DOMINGUEZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_45961321",
-          "number": "11",
-          "name": "PEREA MORALES, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8666174",
-          "number": "14",
-          "name": "JIMENEZ GARCIA, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_21606869",
-          "number": "18",
-          "name": "DURAN BIZCOCHO, DAVID"
-        },
-        {
-          "playerId": "rfaf_32916181",
-          "number": "21",
-          "name": "BENJUMEA ABAURREA, PELAYO"
-        },
-        {
-          "playerId": "rfaf_11131869",
-          "number": "24",
-          "name": "SOLER MARTINEZ, JESUS"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_9120394",
-          "number": "13",
-          "name": "SANCHEZ VERVACKE, PABLO"
-        },
-        {
-          "playerId": "rfaf_10418093",
-          "number": "6",
-          "name": "SANCHEZ LUQUE, DAVID"
-        },
-        {
-          "playerId": "rfaf_11532010",
-          "number": "8",
-          "name": "MATIAS RAMOS, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_14671278",
-          "number": "12",
-          "name": "MEDINA RUIZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_18867385",
-          "number": "15",
-          "name": "DUQUE LOPEZ, POL"
-        },
-        {
-          "playerId": "rfaf_8051876",
-          "number": "17",
-          "name": "EXPOSITO COUCHEIRO, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_7761343",
-          "number": "20",
-          "name": "RAYA GONZALEZ, ALEJANDRO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_14808227",
-          "number": "1",
-          "name": "LUCENA LEON, BRUNO"
-        },
-        {
-          "playerId": "rfaf_14671771",
-          "number": "3",
-          "name": "SANCHEZ LEON, DARIO"
-        },
-        {
-          "playerId": "rfaf_9191540",
-          "number": "4",
-          "name": "ARTILLO GELO, JAVIER"
-        },
-        {
-          "playerId": "rfaf_8281081",
-          "number": "5",
-          "name": "NAVARRO PEREZ, BELTRAN"
-        },
-        {
-          "playerId": "rfaf_11110317",
-          "number": "6",
-          "name": "FERNANDEZ MARTIN, BRUNO"
-        },
-        {
-          "playerId": "rfaf_11980226",
-          "number": "7",
-          "name": "PERALTA TORRES, JUAN"
-        },
-        {
-          "playerId": "rfaf_8102971",
-          "number": "8",
-          "name": "RODRIGUEZ CASTAÑO, JESUS"
-        },
-        {
-          "playerId": "rfaf_22531827",
-          "number": "11",
-          "name": "POLO MARTINEZ, TIAGO"
-        },
-        {
-          "playerId": "rfaf_14520544",
-          "number": "19",
-          "name": "MATITO MONTAÑO, JUAN"
-        },
-        {
-          "playerId": "rfaf_15502366",
-          "number": "20",
-          "name": "DIAZ VELASCO, MARIO"
-        },
-        {
-          "playerId": "rfaf_5605792",
-          "number": "21",
-          "name": "RAMOS PEREZ, MARCO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_15530491",
-          "number": "13",
-          "name": "NARANJO RODRIGUEZ, IKER"
-        },
-        {
-          "playerId": "rfaf_44946501",
-          "number": "2",
-          "name": "MENDEZ QUINTANA, RAÚL"
-        },
-        {
-          "playerId": "rfaf_14596352",
-          "number": "10",
-          "name": "GONZÁLEZ CRUZ, EDUARDO"
-        },
-        {
-          "playerId": "rfaf_5069321",
-          "number": "16",
-          "name": "GRUESO LOPEZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_9024848",
-          "number": "17",
-          "name": "MANCHEÑO VARGAS, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_8395190",
-          "number": "22",
-          "name": "SINA CALDERON, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_39641926",
-          "number": "23",
-          "name": "AMUNEKE ALONSO, JOSEPH"
-        }
-      ],
-      "events": {
-        "rfaf_11371860": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "5"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8102971": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "32"
-          ],
-          "cardMins": []
-        },
-        "rfaf_7761343": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "44"
-          ],
-          "cardMins": []
-        },
-        "rfaf_9024848": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "89"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8666174": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A63'"
-          ]
-        },
-        "rfaf_10418093": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A80'"
-          ]
-        },
-        "rfaf_45961321": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A86'"
-          ]
-        },
-        "rfaf_21606869": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A87'"
-          ]
-        },
-        "rfaf_9120394": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_5069321": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -11899,289 +1475,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j6-03",
+      "id": "dhc-unica-j6-2650227",
       "codActa": "2650227",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 6",
       "jornadaNum": 6,
-      "date": "17-10-2026",
-      "time": "17:45",
-      "home": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
-      "away": "C.D. ALTAIR",
+      "date": "16-10-2026",
+      "time": "21:00",
+      "home": "REAL BETIS BALOMPIE S.A.D.",
+      "away": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000643486_ESCUDO_BUENO.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650227&cod_acta=2650227",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j6-03.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_16118987",
-          "number": "1",
-          "name": "ANGELOV LALEV, NIKOLAY"
-        },
-        {
-          "playerId": "rfaf_7992171",
-          "number": "2",
-          "name": "GONZALEZ NAVARRO, ERIK"
-        },
-        {
-          "playerId": "rfaf_11493220",
-          "number": "3",
-          "name": "LUCENA MONTERO, OSCAR"
-        },
-        {
-          "playerId": "rfaf_44460957",
-          "number": "6",
-          "name": "CABA FERNANDEZ, DAVID"
-        },
-        {
-          "playerId": "rfaf_11799263",
-          "number": "7",
-          "name": "QUINTERO APONTE, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_8109251",
-          "number": "9",
-          "name": "FUNES DURAN, SERGIO"
-        },
-        {
-          "playerId": "rfaf_5107627",
-          "number": "10",
-          "name": "ROMERO BRAVO, AGUSTIN"
-        },
-        {
-          "playerId": "rfaf_4923263",
-          "number": "12",
-          "name": "LAGUNA GOMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_15943281",
-          "number": "19",
-          "name": "MARTINEZ ALONSO, MANUEL"
-        },
-        {
-          "playerId": "rfaf_8352885",
-          "number": "20",
-          "name": "GONZÁLEZ GÓMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_14977613",
-          "number": "21",
-          "name": "ARANDA LOZANO, PABLO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_7992571",
-          "number": "13",
-          "name": "FERNANDEZ MOYANO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_20952577",
-          "number": "5",
-          "name": "ARCOS PEREZ, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_14967453",
-          "number": "11",
-          "name": "LOPEZ TORRES, HUGO"
-        },
-        {
-          "playerId": "rfaf_44873412",
-          "number": "15",
-          "name": "SANCHEZ ARANDA, RUBEN"
-        },
-        {
-          "playerId": "rfaf_15519191",
-          "number": "17",
-          "name": "HUESCA PUENTE, GONZALO"
-        },
-        {
-          "playerId": "rfaf_14972282",
-          "number": "23",
-          "name": "GONZALEZ GARCIA, CRISTIANO"
-        },
-        {
-          "playerId": "rfaf_8346626",
-          "number": "30",
-          "name": "MARCHINI RUBIO, CARLO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_9571678",
-          "number": "13",
-          "name": "CADENAS MORENO, MARIO"
-        },
-        {
-          "playerId": "rfaf_10417403",
-          "number": "2",
-          "name": "GARCIA RODRIGUEZ, JOSE ANTONIO"
-        },
-        {
-          "playerId": "rfaf_15315145",
-          "number": "3",
-          "name": "ANGULO MORENO, GERMAN"
-        },
-        {
-          "playerId": "rfaf_29306174",
-          "number": "4",
-          "name": "SEVILLANO JIMENEZ, HUGO"
-        },
-        {
-          "playerId": "rfaf_15368223",
-          "number": "5",
-          "name": "RIVAS NUÑEZ, JOAQUIN"
-        },
-        {
-          "playerId": "rfaf_34490352",
-          "number": "6",
-          "name": "CAMARGO FERRE, CHRISTIAN"
-        },
-        {
-          "playerId": "rfaf_10911139",
-          "number": "7",
-          "name": "BENITEZ CABALLERO, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_16994085",
-          "number": "8",
-          "name": "GARROTE LOZANO, JERONIMO"
-        },
-        {
-          "playerId": "rfaf_7994576",
-          "number": "9",
-          "name": "GORMAZ BAUTISTA, JESUS"
-        },
-        {
-          "playerId": "rfaf_11904172",
-          "number": "10",
-          "name": "GALLEGO COBANO, DIEGO"
-        },
-        {
-          "playerId": "rfaf_10418191",
-          "number": "11",
-          "name": "GARCIA FERNANDEZ, ALVARO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_8141736",
-          "number": "1",
-          "name": "MORALES MARQUEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_12530260",
-          "number": "12",
-          "name": "ROMERO QUINTANA, ROMEO"
-        },
-        {
-          "playerId": "rfaf_15312501",
-          "number": "14",
-          "name": "REBOLLO MOLINA, RUBEN"
-        },
-        {
-          "playerId": "rfaf_45411387",
-          "number": "15",
-          "name": "VENEGAS LEPE, MARTIN"
-        },
-        {
-          "playerId": "rfaf_18514937",
-          "number": "16",
-          "name": "MONTERO MEGIAS, ALONSO"
-        },
-        {
-          "playerId": "rfaf_47428368",
-          "number": "18",
-          "name": "PEREZ CALDERON, MANUEL"
-        }
-      ],
-      "events": {
-        "rfaf_10417403": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "32"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11799263": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "38",
-            "43"
-          ],
-          "cardMins": []
-        },
-        "rfaf_10911139": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "41"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11904172": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "44"
-          ],
-          "cardMins": [
-            "A86'"
-          ]
-        },
-        "rfaf_34490352": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "69"
-          ],
-          "cardMins": []
-        },
-        "rfaf_44460957": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A39'"
-          ]
-        },
-        "rfaf_4923263": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A62'"
-          ]
-        },
-        "rfaf_15519191": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A78'"
-          ]
-        },
-        "rfaf_47428368": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A78'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -12189,284 +1501,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j6-04",
+      "id": "dhc-unica-j6-2650221",
       "codActa": "2650221",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 6",
       "jornadaNum": 6,
       "date": "17-10-2026",
-      "time": "18:00",
-      "home": "C.F. FUTBOL TOURS C.F. ALHENDIN BALOMPIÉ INMOBILIARIA MARACENA",
-      "away": "R.C.R. HUELVA, S.A.D.",
+      "time": "17:45",
+      "home": "C.D. ALTAIR",
+      "away": "C.F. FUTBOL TOURS C.F. ALHENDIN BALOMPIÉ INMOBILIARIA MARACENA",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001880494_escudo.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650221&cod_acta=2650221",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j6-04.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_5029969",
-          "number": "1",
-          "name": "MOLINA PETRI, ERIC"
-        },
-        {
-          "playerId": "rfaf_29902452",
-          "number": "3",
-          "name": "SAAVEDRA MORENO, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_17170392",
-          "number": "4",
-          "name": "FERNANDEZ ORTA, ALVARO"
-        },
-        {
-          "playerId": "rfaf_16053566",
-          "number": "5",
-          "name": "MARTINEZ MARIN, ISMAEL"
-        },
-        {
-          "playerId": "rfaf_7707283",
-          "number": "6",
-          "name": "GARCIA ESPEJO, HECTOR"
-        },
-        {
-          "playerId": "rfaf_15546905",
-          "number": "9",
-          "name": "URBANO TERRONES, IVAN"
-        },
-        {
-          "playerId": "rfaf_17204258",
-          "number": "10",
-          "name": "HERVÁS JUSTICIA, JOSE ÁNGEL"
-        },
-        {
-          "playerId": "rfaf_11796193",
-          "number": "11",
-          "name": "FERNANDEZ SANCHEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_19335638",
-          "number": "14",
-          "name": "RODRIGUEZ MUÑOZ, GONZALO"
-        },
-        {
-          "playerId": "rfaf_11502823",
-          "number": "24",
-          "name": "RODRÍGUEZ CUADRADO, SAMUEL"
-        },
-        {
-          "playerId": "rfaf_8495431",
-          "number": "66",
-          "name": "BARRANCO JIMENEZ, DANIEL"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_11898339",
-          "number": "13",
-          "name": "BOLIVAR CARRETERO, ÁNGEL"
-        },
-        {
-          "playerId": "rfaf_11859635",
-          "number": "2",
-          "name": "MACIAS LUCENA, MANUEL"
-        },
-        {
-          "playerId": "rfaf_18743779",
-          "number": "15",
-          "name": "TRUJILLO FUENTES, DIEGO"
-        },
-        {
-          "playerId": "rfaf_19337326",
-          "number": "18",
-          "name": "ESPINOLA DE LA TORRE, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8307806",
-          "number": "20",
-          "name": "PORCEL FLORES, LUKA VALENTINO"
-        },
-        {
-          "playerId": "rfaf_15360132",
-          "number": "21",
-          "name": "COBOS GOMEZ, JOSE IGNACIO"
-        },
-        {
-          "playerId": "rfaf_11907094",
-          "number": "22",
-          "name": "SOLANO COLON, ANTONIO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_15505782",
-          "number": "13",
-          "name": "CALERO VALENCIANO, JAIRO"
-        },
-        {
-          "playerId": "rfaf_9185488",
-          "number": "2",
-          "name": "LINERO SANCHEZ, JOSE RAMON"
-        },
-        {
-          "playerId": "rfaf_15892663",
-          "number": "3",
-          "name": "GUERRERO LEIVA, PABLO"
-        },
-        {
-          "playerId": "rfaf_9215130",
-          "number": "4",
-          "name": "GUERRERO REGIDOR, PABLO"
-        },
-        {
-          "playerId": "rfaf_4699617",
-          "number": "5",
-          "name": "VELEZ ARADILLAS, DANIEL"
-        },
-        {
-          "playerId": "rfaf_27108729",
-          "number": "6",
-          "name": "MARTINEZ SUAREZ, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_16004770",
-          "number": "7",
-          "name": "FRAMILIO HERNANDEZ, JOSÉ ANGEL"
-        },
-        {
-          "playerId": "rfaf_7537516",
-          "number": "8",
-          "name": "JACINTO PEREZ, DARIO"
-        },
-        {
-          "playerId": "rfaf_7536252",
-          "number": "9",
-          "name": "ESPINA SOTO, DAVID"
-        },
-        {
-          "playerId": "rfaf_10614723",
-          "number": "10",
-          "name": "MENDOZA MACIAS, PABLO"
-        },
-        {
-          "playerId": "rfaf_24832258",
-          "number": "11",
-          "name": "NAVARRO RODRÍGUEZ, ALEJANDRO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_15327404",
-          "number": "1",
-          "name": "SERRANO MARTÍN, JAVIER"
-        },
-        {
-          "playerId": "rfaf_19251917",
-          "number": "14",
-          "name": "STINGACIU, DAVID IONUT"
-        },
-        {
-          "playerId": "rfaf_7537048",
-          "number": "15",
-          "name": "CLEMENTE GOMEZ, AITOR"
-        },
-        {
-          "playerId": "rfaf_2928288",
-          "number": "16",
-          "name": "MARTIN GOMEZ, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_11301458",
-          "number": "17",
-          "name": "ALONSO MARTIN, HUGO"
-        },
-        {
-          "playerId": "rfaf_8309997",
-          "number": "18",
-          "name": "PERIAÑEZ BEJERANO, QUIQUE"
-        },
-        {
-          "playerId": "rfaf_8146597",
-          "number": "19",
-          "name": "MORENO GAMEZ, MARCOS"
-        }
-      ],
-      "events": {
-        "rfaf_18743779": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "39"
-          ],
-          "cardMins": []
-        },
-        "rfaf_24832258": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "58"
-          ],
-          "cardMins": [
-            "A49'"
-          ]
-        },
-        "rfaf_11907094": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "75"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11859635": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A48'"
-          ]
-        },
-        "rfaf_11796193": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A57'"
-          ]
-        },
-        "rfaf_15360132": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_10614723": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_7536252": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A999'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -12474,257 +1527,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j6-05",
+      "id": "dhc-unica-j6-2650226",
       "codActa": "2650226",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 6",
       "jornadaNum": 6,
       "date": "17-10-2026",
       "time": "18:00",
-      "home": "GRANADA C.F. S.A.D.",
-      "away": "CADIZ C.F., S.A.D.",
+      "home": "R.C.R. HUELVA, S.A.D.",
+      "away": "GRANADA C.F. S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000685701_ESCUDO.jpg",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000814686_Escudo_Granada_CF.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650226&cod_acta=2650226",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j6-05.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_17037240",
-          "number": "1",
-          "name": "GARRIDO MORENO, JOSE OSCAR"
-        },
-        {
-          "playerId": "rfaf_11408807",
-          "number": "2",
-          "name": "MORENO RAMIREZ, DIEGO"
-        },
-        {
-          "playerId": "rfaf_8488145",
-          "number": "3",
-          "name": "RUZ CIRRE, FRANCISCO MIGUEL"
-        },
-        {
-          "playerId": "rfaf_5030493",
-          "number": "4",
-          "name": "GARCIA MORENO, DAMIAN"
-        },
-        {
-          "playerId": "rfaf_25860642",
-          "number": "5",
-          "name": "PEREZ BELTRAN, LUIS"
-        },
-        {
-          "playerId": "rfaf_12036015",
-          "number": "6",
-          "name": "PAEZ GUILLEN, GONZALO"
-        },
-        {
-          "playerId": "rfaf_11462564",
-          "number": "7",
-          "name": "MARTIN GONZALEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_11654695",
-          "number": "8",
-          "name": "MECA GERVILLA, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_8263202",
-          "number": "9",
-          "name": "VALENZUELA DE LA TORRE, SERGIO"
-        },
-        {
-          "playerId": "rfaf_11669083",
-          "number": "10",
-          "name": "GARCÍA FERNANDEZ, ADRIÁN"
-        },
-        {
-          "playerId": "rfaf_26994527",
-          "number": "11",
-          "name": "GONZALEZ MORENO, IGNACIO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_12395780",
-          "number": "13",
-          "name": "CASADO ALMANSA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_6145286",
-          "number": "12",
-          "name": "LOPEZ VALERO, ROBERTO"
-        },
-        {
-          "playerId": "rfaf_13352197",
-          "number": "14",
-          "name": "CAMPILLO JIMÉNEZ, DIEGO"
-        },
-        {
-          "playerId": "rfaf_8893094",
-          "number": "15",
-          "name": "NOGUERAS QUESADA, GABRIEL"
-        },
-        {
-          "playerId": "rfaf_9430191",
-          "number": "16",
-          "name": "RUIZ AYBAR, MARCOS"
-        },
-        {
-          "playerId": "rfaf_8241854",
-          "number": "17",
-          "name": "HUERTAS TENORIO, FRANCISCO JAVIER"
-        },
-        {
-          "playerId": "rfaf_22996878",
-          "number": "18",
-          "name": "GARCIA PICAZO, ALVARO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_12751599",
-          "number": "1",
-          "name": "CALA ORTEGA, IGNACIO"
-        },
-        {
-          "playerId": "rfaf_10655638",
-          "number": "2",
-          "name": "MORÓN MORALES, MANUEL"
-        },
-        {
-          "playerId": "rfaf_48630899",
-          "number": "3",
-          "name": "LOBATO MUÑOZ, MARIO"
-        },
-        {
-          "playerId": "rfaf_5380257",
-          "number": "4",
-          "name": "JIMÉNEZ NAVARRETE, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_14413885",
-          "number": "5",
-          "name": "NARANJO RAMIREZ, ADAY"
-        },
-        {
-          "playerId": "rfaf_8141425",
-          "number": "6",
-          "name": "VALDIVIA DUQUE, MARTIN"
-        },
-        {
-          "playerId": "rfaf_6935217",
-          "number": "7",
-          "name": "GONZALEZ MORENO, JOSE"
-        },
-        {
-          "playerId": "rfaf_4403466",
-          "number": "8",
-          "name": "BERLANGA MESCUA, MANUEL"
-        },
-        {
-          "playerId": "rfaf_9117149",
-          "number": "9",
-          "name": "GONZALEZ PEÑA, JOSE DAVID"
-        },
-        {
-          "playerId": "rfaf_10495530",
-          "number": "10",
-          "name": "GARCIA HERMOSIN, JUAN"
-        },
-        {
-          "playerId": "rfaf_8919081",
-          "number": "11",
-          "name": "ROMAN TORRES, ANGEL"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_12989690",
-          "number": "13",
-          "name": "DELGADO LOPEZ, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_8714233",
-          "number": "12",
-          "name": "JIMENEZ MELGAR, HUGO"
-        },
-        {
-          "playerId": "rfaf_12607852",
-          "number": "14",
-          "name": "GARCIA NIMO, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_9511389",
-          "number": "15",
-          "name": "GARCIA RAMOS, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_11903839",
-          "number": "16",
-          "name": "ANDRADES GUERRERO, ABIEL"
-        },
-        {
-          "playerId": "rfaf_8699907",
-          "number": "17",
-          "name": "VALDES SANTOS, RAUL"
-        },
-        {
-          "playerId": "rfaf_15532394",
-          "number": "18",
-          "name": "ROMERO LOPEZ, RUBEN"
-        }
-      ],
-      "events": {
-        "rfaf_10655638": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "35"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8893094": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "71"
-          ],
-          "cardMins": [
-            "A81'"
-          ]
-        },
-        "rfaf_9430191": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "79"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8141425": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A18'"
-          ]
-        },
-        "rfaf_14413885": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A74'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -12732,259 +1553,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j6-06",
+      "id": "dhc-unica-j6-2650220",
       "codActa": "2650220",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 6",
       "jornadaNum": 6,
-      "date": "18-10-2026",
-      "time": "12:00",
-      "home": "MALAGA C.F. S.A.D.",
-      "away": "SENECA C.F.",
+      "date": "17-10-2026",
+      "time": "18:00",
+      "home": "CADIZ C.F., S.A.D.",
+      "away": "MALAGA C.F. S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000632407_escudotwitter.jpg",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001570135_ESCUDO_MALAGA_CF_P__gina_1.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650220&cod_acta=2650220",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j6-06.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_8820377",
-          "number": "13",
-          "name": "BARRIONUEVO SANCHEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_18994092",
-          "number": "2",
-          "name": "ESPEJO RUIZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_16141000",
-          "number": "3",
-          "name": "TORÉ PÉREZ-LANZAC, JORGE"
-        },
-        {
-          "playerId": "rfaf_11627058",
-          "number": "4",
-          "name": "GOMEZ JIMENEZ, ADRIANO"
-        },
-        {
-          "playerId": "rfaf_11956674",
-          "number": "6",
-          "name": "AGUERA MUÑOZ, RAUL"
-        },
-        {
-          "playerId": "rfaf_15326477",
-          "number": "7",
-          "name": "MAMAN WVAME, AFEEZ OLAITAN"
-        },
-        {
-          "playerId": "rfaf_8869380",
-          "number": "9",
-          "name": "ESCALONA CAÑETE, AITOR"
-        },
-        {
-          "playerId": "rfaf_3578649",
-          "number": "19",
-          "name": "BERNET IBAÑEZ, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_12234474",
-          "number": "20",
-          "name": "DE AQUINO ROPERO, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_18830278",
-          "number": "21",
-          "name": "VALLEJO SÁNCHEZ, JORGE"
-        },
-        {
-          "playerId": "rfaf_14300917",
-          "number": "22",
-          "name": "GONZALEZ RIOS, UNAI"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_4551536",
-          "number": "1",
-          "name": "CERETO ALBENDIN, ALVARO"
-        },
-        {
-          "playerId": "rfaf_8351614",
-          "number": "5",
-          "name": "MONTOYA GONZALEZ, UNAY"
-        },
-        {
-          "playerId": "rfaf_11827082",
-          "number": "8",
-          "name": "ANDRIN BRESTAVIZKTY, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_8378889",
-          "number": "12",
-          "name": "MALDONADO GOMEZ, JONATHAN"
-        },
-        {
-          "playerId": "rfaf_11726285",
-          "number": "14",
-          "name": "SANCHEZ HUEDO, PABLO"
-        },
-        {
-          "playerId": "rfaf_11876175",
-          "number": "15",
-          "name": "GUZMAN FERNANDEZ, VICTOR"
-        },
-        {
-          "playerId": "rfaf_8378950",
-          "number": "25",
-          "name": "RUANO CASTRO, ISMAEL"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_9776105",
-          "number": "1",
-          "name": "BECERRA RUBIO, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_10609798",
-          "number": "2",
-          "name": "CRUZ CRIADO, FERNANDO"
-        },
-        {
-          "playerId": "rfaf_14243557",
-          "number": "3",
-          "name": "DOMENECH FRANCES, DANIEL"
-        },
-        {
-          "playerId": "rfaf_18742062",
-          "number": "4",
-          "name": "FERNÁNDEZ GONZÁLEZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_5602194",
-          "number": "5",
-          "name": "AGUILAR SILVA, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_9787390",
-          "number": "6",
-          "name": "GARRIDO RODRIGUEZ, ALVARO"
-        },
-        {
-          "playerId": "rfaf_34389262",
-          "number": "7",
-          "name": "AFAN GARCIA, HUGO"
-        },
-        {
-          "playerId": "rfaf_11133790",
-          "number": "8",
-          "name": "AGUAYO DE LA CUESTA, DAVID"
-        },
-        {
-          "playerId": "rfaf_5552642",
-          "number": "9",
-          "name": "MARQUEZ GONZALEZ, PABLO"
-        },
-        {
-          "playerId": "rfaf_4803724",
-          "number": "10",
-          "name": "CARO EL HASNAOUI, ADAM"
-        },
-        {
-          "playerId": "rfaf_4420270",
-          "number": "11",
-          "name": "VARGAS DIEZ, MIGUEL"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_8865424",
-          "number": "13",
-          "name": "RUIZ WELLINGTON, SERGIO"
-        },
-        {
-          "playerId": "rfaf_5949659",
-          "number": "12",
-          "name": "SANCHEZ CABELLO, IKER"
-        },
-        {
-          "playerId": "rfaf_10201381",
-          "number": "14",
-          "name": "QUINTANA BAENA, JUAN"
-        },
-        {
-          "playerId": "rfaf_20506728",
-          "number": "15",
-          "name": "GUTIERREZ SANCHEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_15555640",
-          "number": "16",
-          "name": "GONZALEZ GONZALEZ, LUCAS"
-        },
-        {
-          "playerId": "rfaf_23725579",
-          "number": "17",
-          "name": "CUBILLO TIENDA, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_10807519",
-          "number": "18",
-          "name": "PORRAS SANTACRUZ, MIGUEL"
-        }
-      ],
-      "events": {
-        "rfaf_15326477": {
-          "goals": 2,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "10",
-            "71"
-          ],
-          "cardMins": [
-            "A30'"
-          ]
-        },
-        "rfaf_8869380": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "39"
-          ],
-          "cardMins": []
-        },
-        "rfaf_18830278": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "41",
-            "48"
-          ],
-          "cardMins": []
-        },
-        "rfaf_3578649": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "51"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11876175": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "82"
-          ],
-          "cardMins": []
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -12992,285 +1579,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j6-07",
+      "id": "dhc-unica-j6-2650222",
       "codActa": "2650222",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 6",
       "jornadaNum": 6,
       "date": "18-10-2026",
       "time": "12:00",
-      "home": "C.D. CULTURAL NUEVO MOLINO",
-      "away": "CORDOBA C.F.",
+      "home": "SENECA C.F.",
+      "away": "C.D. CULTURAL NUEVO MOLINO",
       "homeCrest": "",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650222&cod_acta=2650222",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j6-07.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_15536779",
-          "number": "23",
-          "name": "RAMIREZ CRUZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_45601332",
-          "number": "3",
-          "name": "CHEN, YANXUAN"
-        },
-        {
-          "playerId": "rfaf_8952153",
-          "number": "8",
-          "name": "ARIAS MARQUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8247267",
-          "number": "11",
-          "name": "DELGADO RODRIGUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_27137374",
-          "number": "15",
-          "name": "ROMERO ROMERO, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_8182771",
-          "number": "18",
-          "name": "VÁZQUEZ SÁNCHEZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_26938472",
-          "number": "20",
-          "name": "GÓMEZ GÓMEZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_7535512",
-          "number": "22",
-          "name": "ROMERO GOMEZ, JESUS"
-        },
-        {
-          "playerId": "rfaf_11069117",
-          "number": "27",
-          "name": "NEVADO RUANO, ALVARO"
-        },
-        {
-          "playerId": "rfaf_12120270",
-          "number": "28",
-          "name": "RADU RADU, ALEXIS"
-        },
-        {
-          "playerId": "rfaf_11650358",
-          "number": "30",
-          "name": "ARENAS CONTRERAS, JAVIER"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_15347853",
-          "number": "1",
-          "name": "PEREZ PEREZ, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_9036938",
-          "number": "2",
-          "name": "BARRERA MENA, RAÚL"
-        },
-        {
-          "playerId": "rfaf_11737406",
-          "number": "4",
-          "name": "BERMUDEZ ORREGO, JUAN MANUEL"
-        },
-        {
-          "playerId": "rfaf_30899596",
-          "number": "7",
-          "name": "RUESGA GONZALEZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_12061033",
-          "number": "9",
-          "name": "VAZQUEZ VILLEGAS, JOSE ANGEL"
-        },
-        {
-          "playerId": "rfaf_10386574",
-          "number": "10",
-          "name": "CHAVES SANTANA, JERO"
-        },
-        {
-          "playerId": "rfaf_6462098",
-          "number": "17",
-          "name": "PEREZ CABACO, AITOR"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_5547122",
-          "number": "1",
-          "name": "DOMINGUEZ MOYA, ALVARO"
-        },
-        {
-          "playerId": "rfaf_10808211",
-          "number": "2",
-          "name": "UREÑA ROSA, PABLO"
-        },
-        {
-          "playerId": "rfaf_15558591",
-          "number": "3",
-          "name": "MOLERO CAMPOS, ANTONIO JOSE"
-        },
-        {
-          "playerId": "rfaf_10921523",
-          "number": "4",
-          "name": "RAMIREZ ROLDAN, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_8570921",
-          "number": "5",
-          "name": "PEÑA LOPEZ, SERGIO"
-        },
-        {
-          "playerId": "rfaf_4215385",
-          "number": "6",
-          "name": "MORALES ROSAL, ANTONIO JESUS"
-        },
-        {
-          "playerId": "rfaf_14521222",
-          "number": "7",
-          "name": "ESCUDERO REY, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_32690479",
-          "number": "8",
-          "name": "MORANTE, LORENZO"
-        },
-        {
-          "playerId": "rfaf_8073682",
-          "number": "9",
-          "name": "CHAVES CONTINENTE, DAVID"
-        },
-        {
-          "playerId": "rfaf_5184749",
-          "number": "10",
-          "name": "CRISTINO CASTRO, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_14689057",
-          "number": "11",
-          "name": "CASTELLANO MUÑOZ DE LEON, MANUEL"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_5151008",
-          "number": "13",
-          "name": "CASTILLO MARTINEZ, ARTURO"
-        },
-        {
-          "playerId": "rfaf_10808960",
-          "number": "14",
-          "name": "RUIZ SARRASIN, ANDRES"
-        },
-        {
-          "playerId": "rfaf_11143639",
-          "number": "15",
-          "name": "GUTIERREZ DE RAVE JURADO, JAVIER"
-        },
-        {
-          "playerId": "rfaf_11495722",
-          "number": "16",
-          "name": "DOMINGUEZ SAEZ, RODRIGO"
-        },
-        {
-          "playerId": "rfaf_8550024",
-          "number": "17",
-          "name": "PALACIOS VILCHES, AITOR"
-        },
-        {
-          "playerId": "rfaf_14510993",
-          "number": "18",
-          "name": "LOPEZ MORENO, JUAN"
-        },
-        {
-          "playerId": "rfaf_17736545",
-          "number": "19",
-          "name": "JARABA JIMÉNEZ, DANIEL"
-        }
-      ],
-      "events": {
-        "rfaf_14689057": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "9"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8073682": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "31"
-          ],
-          "cardMins": []
-        },
-        "rfaf_12120270": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "44"
-          ],
-          "cardMins": []
-        },
-        "rfaf_26938472": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "50"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8182771": {
-          "goals": 2,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "65",
-            "65"
-          ],
-          "cardMins": [
-            "A62'"
-          ]
-        },
-        "rfaf_14521222": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "90"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11650358": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A38'"
-          ]
-        },
-        "rfaf_10386574": {
-          "goals": 0,
-          "yellow": 0,
-          "red": 1,
-          "goalMins": [],
-          "cardMins": [
-            "R89'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -13278,264 +1605,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j6-08",
+      "id": "dhc-unica-j6-2650224",
       "codActa": "2650224",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 6",
       "jornadaNum": 6,
       "date": "18-10-2026",
-      "time": "12:30",
-      "home": "SEVILLA F.C., S.A.D.",
-      "away": "U.D. ALMERIA S.A.D.",
+      "time": "12:00",
+      "home": "CORDOBA C.F.",
+      "away": "SEVILLA F.C., S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001136978_escudo_sfc_1_.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650224&cod_acta=2650224",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j6-08.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_18901288",
-          "number": "1",
-          "name": "RUIZ MUÑOZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_11373111",
-          "number": "2",
-          "name": "DOMINGUEZ SALVAGO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_12342036",
-          "number": "3",
-          "name": "SUAREZ SAMPEDRO, EDUARDO JAVIER"
-        },
-        {
-          "playerId": "rfaf_11432368",
-          "number": "4",
-          "name": "ANTUNEZ CALERO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_33662288",
-          "number": "5",
-          "name": "DA SILVA FELIPE, GONZALO"
-        },
-        {
-          "playerId": "rfaf_11664410",
-          "number": "6",
-          "name": "MEDINA TRIGO, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_34685685",
-          "number": "7",
-          "name": "PEREZ RADULESCU, GABRIEL NICOLAS"
-        },
-        {
-          "playerId": "rfaf_8331707",
-          "number": "8",
-          "name": "MARTIN CALLEJO, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_8129327",
-          "number": "9",
-          "name": "GUTIERREZ CEADA, PABLO"
-        },
-        {
-          "playerId": "rfaf_15539412",
-          "number": "10",
-          "name": "CORONIL MEDINILLA, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_33394239",
-          "number": "11",
-          "name": "JURADO RUIZ, FRANCISCO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_12394272",
-          "number": "13",
-          "name": "CARVAJAL GONZALEZ, JAVIER"
-        },
-        {
-          "playerId": "rfaf_48690472",
-          "number": "12",
-          "name": "DANSOKO TRAORE, DEMBA"
-        },
-        {
-          "playerId": "rfaf_8127461",
-          "number": "14",
-          "name": "NAVARRO MONTERO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_11104482",
-          "number": "15",
-          "name": "DEQUE TOSCANO, JOAQUIN ANTONIO"
-        },
-        {
-          "playerId": "rfaf_16463493",
-          "number": "16",
-          "name": "SALAS GRANADO, VICTOR"
-        },
-        {
-          "playerId": "rfaf_44978120",
-          "number": "17",
-          "name": "ALOS GORRIZ, CARLOS"
-        },
-        {
-          "playerId": "rfaf_44978380",
-          "number": "18",
-          "name": "REVES CORTADA, IGNASI"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_13084694",
-          "number": "13",
-          "name": "NUÑO RODRIGUEZ, SERGIO"
-        },
-        {
-          "playerId": "rfaf_13153872",
-          "number": "2",
-          "name": "JABALERA GARCIA, VICTOR"
-        },
-        {
-          "playerId": "rfaf_48593222",
-          "number": "4",
-          "name": "PEREZ MOLINA, ALEX"
-        },
-        {
-          "playerId": "rfaf_18829312",
-          "number": "5",
-          "name": "ALVAREZ GARCIA, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_5929802",
-          "number": "8",
-          "name": "FERNANDEZ MURCIA, YERAI"
-        },
-        {
-          "playerId": "rfaf_8306828",
-          "number": "9",
-          "name": "FERNANDEZ SANCHEZ, JUAN MANUEL"
-        },
-        {
-          "playerId": "rfaf_48591841",
-          "number": "12",
-          "name": "GARCIA PALMA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_8607658",
-          "number": "17",
-          "name": "MONTAÑES PEREZ, IZAN"
-        },
-        {
-          "playerId": "rfaf_5813990",
-          "number": "19",
-          "name": "AMADO PEREZ, CARLOS"
-        },
-        {
-          "playerId": "rfaf_3040343",
-          "number": "20",
-          "name": "RODRIGUEZ IBORRA, HUGO"
-        },
-        {
-          "playerId": "rfaf_29152457",
-          "number": "21",
-          "name": "PERLAZA LOPEZ, GEYLER ANDRES"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_47833414",
-          "number": "1",
-          "name": "PAREDES MARTINEZ, RUBEN"
-        },
-        {
-          "playerId": "rfaf_48605413",
-          "number": "3",
-          "name": "PONS MARTINEZ, ALEX"
-        },
-        {
-          "playerId": "rfaf_11423426",
-          "number": "6",
-          "name": "RODRIGUEZ BLANCO, FABIO"
-        },
-        {
-          "playerId": "rfaf_13095882",
-          "number": "10",
-          "name": "CANO GARCIA, RAUL"
-        },
-        {
-          "playerId": "rfaf_8547942",
-          "number": "11",
-          "name": "PICON LIMA, AFELLAY"
-        },
-        {
-          "playerId": "rfaf_18262287",
-          "number": "14",
-          "name": "DOMINGUEZ ORTEGA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_48591980",
-          "number": "16",
-          "name": "TOLEDO VIUDEZ, DIEGO"
-        }
-      ],
-      "events": {
-        "rfaf_8129327": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "33"
-          ],
-          "cardMins": []
-        },
-        "rfaf_15539412": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "54"
-          ],
-          "cardMins": []
-        },
-        "rfaf_44978120": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "83"
-          ],
-          "cardMins": []
-        },
-        "rfaf_33394239": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A52'"
-          ]
-        },
-        "rfaf_48591980": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_11423426": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A92'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -13543,273 +1631,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j7-01",
+      "id": "dhc-unica-j7-2650231",
       "codActa": "2650231",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 7",
       "jornadaNum": 7,
-      "date": "24-10-2026",
-      "time": "11:00",
-      "home": "REAL BETIS BALOMPIE S.A.D.",
-      "away": "SEVILLA F.C., S.A.D.",
+      "date": "Por confirmar",
+      "time": "",
+      "home": "Local 1",
+      "away": "Visitante 1",
       "homeCrest": "",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650231&cod_acta=2650231",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j7-01.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_15530491",
-          "number": "1",
-          "name": "NARANJO RODRIGUEZ, IKER"
-        },
-        {
-          "playerId": "rfaf_14671771",
-          "number": "3",
-          "name": "SANCHEZ LEON, DARIO"
-        },
-        {
-          "playerId": "rfaf_9191540",
-          "number": "4",
-          "name": "ARTILLO GELO, JAVIER"
-        },
-        {
-          "playerId": "rfaf_8281081",
-          "number": "5",
-          "name": "NAVARRO PEREZ, BELTRAN"
-        },
-        {
-          "playerId": "rfaf_11980226",
-          "number": "7",
-          "name": "PERALTA TORRES, JUAN"
-        },
-        {
-          "playerId": "rfaf_8102971",
-          "number": "8",
-          "name": "RODRIGUEZ CASTAÑO, JESUS"
-        },
-        {
-          "playerId": "rfaf_34991147",
-          "number": "9",
-          "name": "COULIBALY CAMARA, MAMADOU"
-        },
-        {
-          "playerId": "rfaf_9024848",
-          "number": "17",
-          "name": "MANCHEÑO VARGAS, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_15502366",
-          "number": "20",
-          "name": "DIAZ VELASCO, MARIO"
-        },
-        {
-          "playerId": "rfaf_5605792",
-          "number": "21",
-          "name": "RAMOS PEREZ, MARCO"
-        },
-        {
-          "playerId": "rfaf_39641926",
-          "number": "23",
-          "name": "AMUNEKE ALONSO, JOSEPH"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_14808227",
-          "number": "13",
-          "name": "LUCENA LEON, BRUNO"
-        },
-        {
-          "playerId": "rfaf_44946501",
-          "number": "2",
-          "name": "MENDEZ QUINTANA, RAÚL"
-        },
-        {
-          "playerId": "rfaf_14596352",
-          "number": "10",
-          "name": "GONZÁLEZ CRUZ, EDUARDO"
-        },
-        {
-          "playerId": "rfaf_48650693",
-          "number": "18",
-          "name": "ACEVEDO GALAN, ASIER"
-        },
-        {
-          "playerId": "rfaf_14520544",
-          "number": "19",
-          "name": "MATITO MONTAÑO, JUAN"
-        },
-        {
-          "playerId": "rfaf_8395190",
-          "number": "22",
-          "name": "SINA CALDERON, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_34995076",
-          "number": "24",
-          "name": "ASOWATA OSAGIE, RICHMOND ENTINOSA"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_18901288",
-          "number": "1",
-          "name": "RUIZ MUÑOZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_11373111",
-          "number": "2",
-          "name": "DOMINGUEZ SALVAGO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_12342036",
-          "number": "3",
-          "name": "SUAREZ SAMPEDRO, EDUARDO JAVIER"
-        },
-        {
-          "playerId": "rfaf_11432368",
-          "number": "4",
-          "name": "ANTUNEZ CALERO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_33662288",
-          "number": "5",
-          "name": "DA SILVA FELIPE, GONZALO"
-        },
-        {
-          "playerId": "rfaf_11664410",
-          "number": "6",
-          "name": "MEDINA TRIGO, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_34685685",
-          "number": "7",
-          "name": "PEREZ RADULESCU, GABRIEL NICOLAS"
-        },
-        {
-          "playerId": "rfaf_8331707",
-          "number": "8",
-          "name": "MARTIN CALLEJO, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_8129327",
-          "number": "9",
-          "name": "GUTIERREZ CEADA, PABLO"
-        },
-        {
-          "playerId": "rfaf_15539412",
-          "number": "10",
-          "name": "CORONIL MEDINILLA, ALBERTO"
-        },
-        {
-          "playerId": "rfaf_33394239",
-          "number": "11",
-          "name": "JURADO RUIZ, FRANCISCO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_12394272",
-          "number": "13",
-          "name": "CARVAJAL GONZALEZ, JAVIER"
-        },
-        {
-          "playerId": "rfaf_8127461",
-          "number": "12",
-          "name": "NAVARRO MONTERO, DANIEL"
-        },
-        {
-          "playerId": "rfaf_45102725",
-          "number": "14",
-          "name": "GARCIA RODRIGUEZ, LUIS"
-        },
-        {
-          "playerId": "rfaf_9162721",
-          "number": "15",
-          "name": "GAMAZA MONTERIOR, DAVID"
-        },
-        {
-          "playerId": "rfaf_16463493",
-          "number": "16",
-          "name": "SALAS GRANADO, VICTOR"
-        },
-        {
-          "playerId": "rfaf_10417585",
-          "number": "17",
-          "name": "GONZALEZ NUÑEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_44978380",
-          "number": "18",
-          "name": "REVES CORTADA, IGNASI"
-        }
-      ],
-      "events": {
-        "rfaf_15539412": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "12"
-          ],
-          "cardMins": []
-        },
-        "rfaf_14671771": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "17"
-          ],
-          "cardMins": []
-        },
-        "rfaf_33394239": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "40"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8395190": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "48"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8102971": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A72'"
-          ]
-        },
-        "rfaf_11664410": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A59'"
-          ]
-        },
-        "rfaf_16463493": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -13817,284 +1657,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j7-02",
+      "id": "dhc-unica-j7-2650229",
       "codActa": "2650229",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 7",
       "jornadaNum": 7,
       "date": "24-10-2026",
-      "time": "12:00",
-      "home": "R.C.R. HUELVA, S.A.D.",
-      "away": "C.D. CULTURAL NUEVO MOLINO",
+      "time": "11:00",
+      "home": "SEVILLA F.C., S.A.D.",
+      "away": "R.C.R. HUELVA, S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001136978_escudo_sfc_1_.jpg",
       "awayCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000685701_ESCUDO.jpg",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650229&cod_acta=2650229",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j7-02.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_8217659",
-          "number": "1",
-          "name": "ROSADO MORA, IVAN"
-        },
-        {
-          "playerId": "rfaf_2928288",
-          "number": "2",
-          "name": "MARTIN GOMEZ, ADRIAN"
-        },
-        {
-          "playerId": "rfaf_4699617",
-          "number": "3",
-          "name": "VELEZ ARADILLAS, DANIEL"
-        },
-        {
-          "playerId": "rfaf_9215130",
-          "number": "4",
-          "name": "GUERRERO REGIDOR, PABLO"
-        },
-        {
-          "playerId": "rfaf_8146597",
-          "number": "5",
-          "name": "MORENO GAMEZ, MARCOS"
-        },
-        {
-          "playerId": "rfaf_27108729",
-          "number": "6",
-          "name": "MARTINEZ SUAREZ, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_8309997",
-          "number": "7",
-          "name": "PERIAÑEZ BEJERANO, QUIQUE"
-        },
-        {
-          "playerId": "rfaf_24832258",
-          "number": "8",
-          "name": "NAVARRO RODRÍGUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_7536252",
-          "number": "9",
-          "name": "ESPINA SOTO, DAVID"
-        },
-        {
-          "playerId": "rfaf_10614723",
-          "number": "10",
-          "name": "MENDOZA MACIAS, PABLO"
-        },
-        {
-          "playerId": "rfaf_19251917",
-          "number": "11",
-          "name": "STINGACIU, DAVID IONUT"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_15505782",
-          "number": "13",
-          "name": "CALERO VALENCIANO, JAIRO"
-        },
-        {
-          "playerId": "rfaf_22924486",
-          "number": "12",
-          "name": "DAZA SEGURA, AMADEO"
-        },
-        {
-          "playerId": "rfaf_7537516",
-          "number": "14",
-          "name": "JACINTO PEREZ, DARIO"
-        },
-        {
-          "playerId": "rfaf_16004770",
-          "number": "15",
-          "name": "FRAMILIO HERNANDEZ, JOSÉ ANGEL"
-        },
-        {
-          "playerId": "rfaf_7537048",
-          "number": "16",
-          "name": "CLEMENTE GOMEZ, AITOR"
-        },
-        {
-          "playerId": "rfaf_32286206",
-          "number": "17",
-          "name": "MEJIAS SÁNCHEZ, JUAN JOSÉ"
-        },
-        {
-          "playerId": "rfaf_11301458",
-          "number": "18",
-          "name": "ALONSO MARTIN, HUGO"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_15536779",
-          "number": "23",
-          "name": "RAMIREZ CRUZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_45601332",
-          "number": "3",
-          "name": "CHEN, YANXUAN"
-        },
-        {
-          "playerId": "rfaf_8952153",
-          "number": "8",
-          "name": "ARIAS MARQUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8247267",
-          "number": "11",
-          "name": "DELGADO RODRIGUEZ, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_27137374",
-          "number": "15",
-          "name": "ROMERO ROMERO, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_8182771",
-          "number": "19",
-          "name": "VÁZQUEZ SÁNCHEZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_26938472",
-          "number": "20",
-          "name": "GÓMEZ GÓMEZ, RAFAEL"
-        },
-        {
-          "playerId": "rfaf_7535512",
-          "number": "22",
-          "name": "ROMERO GOMEZ, JESUS"
-        },
-        {
-          "playerId": "rfaf_11069117",
-          "number": "27",
-          "name": "NEVADO RUANO, ALVARO"
-        },
-        {
-          "playerId": "rfaf_12120270",
-          "number": "28",
-          "name": "RADU RADU, ALEXIS"
-        },
-        {
-          "playerId": "rfaf_11650358",
-          "number": "30",
-          "name": "ARENAS CONTRERAS, JAVIER"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_15347853",
-          "number": "1",
-          "name": "PEREZ PEREZ, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_9036938",
-          "number": "2",
-          "name": "BARRERA MENA, RAÚL"
-        },
-        {
-          "playerId": "rfaf_7866508",
-          "number": "5",
-          "name": "TEIXEIRA MARTIN, RODRIGO"
-        },
-        {
-          "playerId": "rfaf_30899596",
-          "number": "7",
-          "name": "RUESGA GONZALEZ, ANTONIO"
-        },
-        {
-          "playerId": "rfaf_12061033",
-          "number": "9",
-          "name": "VAZQUEZ VILLEGAS, JOSE ANGEL"
-        },
-        {
-          "playerId": "rfaf_6462098",
-          "number": "17",
-          "name": "PEREZ CABACO, AITOR"
-        },
-        {
-          "playerId": "rfaf_11705015",
-          "number": "43",
-          "name": "RIVERA JALDON, DAVID"
-        }
-      ],
-      "events": {
-        "rfaf_11301458": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "47"
-          ],
-          "cardMins": []
-        },
-        "rfaf_12120270": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "82",
-            "90"
-          ],
-          "cardMins": []
-        },
-        "rfaf_7536252": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "89"
-          ],
-          "cardMins": []
-        },
-        "rfaf_2928288": {
-          "goals": 0,
-          "yellow": 2,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A34'",
-            "A89'"
-          ]
-        },
-        "rfaf_7537048": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A60'"
-          ]
-        },
-        "rfaf_7537516": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A89'"
-          ]
-        },
-        "rfaf_11650358": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A37'"
-          ]
-        },
-        "rfaf_26938472": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A53'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -14102,279 +1683,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j7-03",
+      "id": "dhc-unica-j7-2650234",
       "codActa": "2650234",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 7",
       "jornadaNum": 7,
       "date": "24-10-2026",
-      "time": "12:30",
-      "home": "CADIZ C.F., S.A.D.",
-      "away": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
+      "time": "12:00",
+      "home": "C.D. CULTURAL NUEVO MOLINO",
+      "away": "CADIZ C.F., S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000632407_escudotwitter.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650234&cod_acta=2650234",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j7-03.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_12751599",
-          "number": "1",
-          "name": "CALA ORTEGA, IGNACIO"
-        },
-        {
-          "playerId": "rfaf_10655638",
-          "number": "2",
-          "name": "MORÓN MORALES, MANUEL"
-        },
-        {
-          "playerId": "rfaf_48630899",
-          "number": "3",
-          "name": "LOBATO MUÑOZ, MARIO"
-        },
-        {
-          "playerId": "rfaf_5380257",
-          "number": "4",
-          "name": "JIMÉNEZ NAVARRETE, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_14413885",
-          "number": "5",
-          "name": "NARANJO RAMIREZ, ADAY"
-        },
-        {
-          "playerId": "rfaf_4403466",
-          "number": "6",
-          "name": "BERLANGA MESCUA, MANUEL"
-        },
-        {
-          "playerId": "rfaf_8699907",
-          "number": "7",
-          "name": "VALDES SANTOS, RAUL"
-        },
-        {
-          "playerId": "rfaf_10214262",
-          "number": "8",
-          "name": "DE LA CERDA LOPEZ, ALVARO"
-        },
-        {
-          "playerId": "rfaf_9117149",
-          "number": "9",
-          "name": "GONZALEZ PEÑA, JOSE DAVID"
-        },
-        {
-          "playerId": "rfaf_10495530",
-          "number": "10",
-          "name": "GARCIA HERMOSIN, JUAN"
-        },
-        {
-          "playerId": "rfaf_18441060",
-          "number": "11",
-          "name": "BENITEZ FERNÁNDEZ DE LUZ, PEDRO"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_12989690",
-          "number": "13",
-          "name": "DELGADO LOPEZ, MIGUEL"
-        },
-        {
-          "playerId": "rfaf_8714233",
-          "number": "12",
-          "name": "JIMENEZ MELGAR, HUGO"
-        },
-        {
-          "playerId": "rfaf_12607852",
-          "number": "14",
-          "name": "GARCIA NIMO, NICOLAS"
-        },
-        {
-          "playerId": "rfaf_9511389",
-          "number": "15",
-          "name": "GARCIA RAMOS, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_11903839",
-          "number": "16",
-          "name": "ANDRADES GUERRERO, ABIEL"
-        },
-        {
-          "playerId": "rfaf_8919081",
-          "number": "17",
-          "name": "ROMAN TORRES, ANGEL"
-        },
-        {
-          "playerId": "rfaf_6935217",
-          "number": "18",
-          "name": "GONZALEZ MORENO, JOSE"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_7992571",
-          "number": "13",
-          "name": "FERNANDEZ MOYANO, ALONSO"
-        },
-        {
-          "playerId": "rfaf_7992171",
-          "number": "2",
-          "name": "GONZALEZ NAVARRO, ERIK"
-        },
-        {
-          "playerId": "rfaf_11493220",
-          "number": "3",
-          "name": "LUCENA MONTERO, OSCAR"
-        },
-        {
-          "playerId": "rfaf_20952577",
-          "number": "5",
-          "name": "ARCOS PEREZ, CRISTIAN"
-        },
-        {
-          "playerId": "rfaf_8109251",
-          "number": "9",
-          "name": "FUNES DURAN, SERGIO"
-        },
-        {
-          "playerId": "rfaf_5107627",
-          "number": "10",
-          "name": "ROMERO BRAVO, AGUSTIN"
-        },
-        {
-          "playerId": "rfaf_4923263",
-          "number": "12",
-          "name": "LAGUNA GOMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_15943281",
-          "number": "19",
-          "name": "MARTINEZ ALONSO, MANUEL"
-        },
-        {
-          "playerId": "rfaf_8352885",
-          "number": "20",
-          "name": "GONZÁLEZ GÓMEZ, DANIEL"
-        },
-        {
-          "playerId": "rfaf_14977613",
-          "number": "21",
-          "name": "ARANDA LOZANO, PABLO"
-        },
-        {
-          "playerId": "rfaf_14972282",
-          "number": "23",
-          "name": "GONZALEZ GARCIA, CRISTIANO"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_16118987",
-          "number": "1",
-          "name": "ANGELOV LALEV, NIKOLAY"
-        },
-        {
-          "playerId": "rfaf_11799263",
-          "number": "7",
-          "name": "QUINTERO APONTE, CAYETANO"
-        },
-        {
-          "playerId": "rfaf_14967453",
-          "number": "11",
-          "name": "LOPEZ TORRES, HUGO"
-        },
-        {
-          "playerId": "rfaf_15235710",
-          "number": "14",
-          "name": "RUIZ ALVAREZ, JUAN"
-        },
-        {
-          "playerId": "rfaf_44873412",
-          "number": "15",
-          "name": "SANCHEZ ARANDA, RUBEN"
-        },
-        {
-          "playerId": "rfaf_15519191",
-          "number": "17",
-          "name": "HUESCA PUENTE, GONZALO"
-        }
-      ],
-      "events": {
-        "rfaf_8109251": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "15"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8699907": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "27"
-          ],
-          "cardMins": []
-        },
-        "rfaf_10495530": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "29"
-          ],
-          "cardMins": []
-        },
-        "rfaf_20952577": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "67"
-          ],
-          "cardMins": []
-        },
-        "rfaf_11799263": {
-          "goals": 1,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [
-            "92"
-          ],
-          "cardMins": [
-            "A91'"
-          ]
-        },
-        "rfaf_48630899": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A41'"
-          ]
-        },
-        "rfaf_14413885": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A67'"
-          ]
-        },
-        "rfaf_4923263": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A57'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -14382,310 +1709,25 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j7-04",
+      "id": "dhc-unica-j7-2650233",
       "codActa": "2650233",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 7",
       "jornadaNum": 7,
       "date": "24-10-2026",
-      "time": "15:15",
-      "home": "U.D. LA MOSCA",
-      "away": "GRANADA C.F. S.A.D.",
+      "time": "12:30",
+      "home": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
+      "away": "U.D. LA MOSCA",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000643486_ESCUDO_BUENO.jpg",
       "awayCrest": "",
       "score": "VS",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650233&cod_acta=2650233",
-      "actaLocal": "/home/runner/work/scoutingbase/scoutingbase/actas/dhc-j7-04.html",
-      "homeStarters": [
-        {
-          "playerId": "rfaf_27623330",
-          "number": "1",
-          "name": "LOPEZ PARRILA, DANIEL"
-        },
-        {
-          "playerId": "rfaf_12451495",
-          "number": "2",
-          "name": "BURGOS ESPILDORA, JAVIER"
-        },
-        {
-          "playerId": "rfaf_15527483",
-          "number": "5",
-          "name": "MEDINA ABILES, MATIAS"
-        },
-        {
-          "playerId": "rfaf_8395772",
-          "number": "7",
-          "name": "TORRES LIROLA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_4922320",
-          "number": "11",
-          "name": "CAMERO GOMEZ, MARIO"
-        },
-        {
-          "playerId": "rfaf_48782880",
-          "number": "12",
-          "name": "BACO BUSTOS, JAVIER ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_8408340",
-          "number": "16",
-          "name": "JIMENEZ FAJARDO, JOSE"
-        },
-        {
-          "playerId": "rfaf_8361453",
-          "number": "17",
-          "name": "GOMEZ DE LA LINDE, JAIME"
-        },
-        {
-          "playerId": "rfaf_11784181",
-          "number": "20",
-          "name": "SILLERAS TEMES, CLAUDIO"
-        },
-        {
-          "playerId": "rfaf_8357849",
-          "number": "21",
-          "name": "GONZALEZ TRUJILLO, HECTOR"
-        },
-        {
-          "playerId": "rfaf_25424096",
-          "number": "66",
-          "name": "CUESTA MORENO, SEBASTIAN"
-        }
-      ],
-      "homeBench": [
-        {
-          "playerId": "rfaf_18754236",
-          "number": "8",
-          "name": "ROSALES MANNINEN, MIKA DAVID"
-        },
-        {
-          "playerId": "rfaf_11833242",
-          "number": "9",
-          "name": "RODRIGUEZ GARCIA, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_8369645",
-          "number": "10",
-          "name": "OCAÑA MONTESINOS, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_19313274",
-          "number": "19",
-          "name": "ARRABAL JIMENEZ, JUAN ANTONIO"
-        },
-        {
-          "playerId": "rfaf_13898245",
-          "number": "22",
-          "name": "CRESPILLO SANCHEZ, FRANCISCO"
-        },
-        {
-          "playerId": "rfaf_11799059",
-          "number": "23",
-          "name": "TRUJILLO HIJANO, RAUL"
-        },
-        {
-          "playerId": "rfaf_38032631",
-          "number": "24",
-          "name": "ULLA, ELADIO JUAN"
-        }
-      ],
-      "awayStarters": [
-        {
-          "playerId": "rfaf_17037240",
-          "number": "1",
-          "name": "GARRIDO MORENO, JOSE OSCAR"
-        },
-        {
-          "playerId": "rfaf_11408807",
-          "number": "2",
-          "name": "MORENO RAMIREZ, DIEGO"
-        },
-        {
-          "playerId": "rfaf_8488145",
-          "number": "3",
-          "name": "RUZ CIRRE, FRANCISCO MIGUEL"
-        },
-        {
-          "playerId": "rfaf_5030493",
-          "number": "4",
-          "name": "GARCIA MORENO, DAMIAN"
-        },
-        {
-          "playerId": "rfaf_25860642",
-          "number": "5",
-          "name": "PEREZ BELTRAN, LUIS"
-        },
-        {
-          "playerId": "rfaf_11654695",
-          "number": "6",
-          "name": "MECA GERVILLA, GUILLERMO"
-        },
-        {
-          "playerId": "rfaf_11462564",
-          "number": "7",
-          "name": "MARTIN GONZALEZ, MANUEL"
-        },
-        {
-          "playerId": "rfaf_8893094",
-          "number": "8",
-          "name": "NOGUERAS QUESADA, GABRIEL"
-        },
-        {
-          "playerId": "rfaf_8263202",
-          "number": "9",
-          "name": "VALENZUELA DE LA TORRE, SERGIO"
-        },
-        {
-          "playerId": "rfaf_9430191",
-          "number": "10",
-          "name": "RUIZ AYBAR, MARCOS"
-        },
-        {
-          "playerId": "rfaf_12093152",
-          "number": "11",
-          "name": "DIALLO SOUMAH, LANSANA MARQUIS"
-        }
-      ],
-      "awayBench": [
-        {
-          "playerId": "rfaf_6145286",
-          "number": "12",
-          "name": "LOPEZ VALERO, ROBERTO"
-        },
-        {
-          "playerId": "rfaf_12395780",
-          "number": "13",
-          "name": "CASADO ALMANSA, ALEJANDRO"
-        },
-        {
-          "playerId": "rfaf_12036015",
-          "number": "14",
-          "name": "PAEZ GUILLEN, GONZALO"
-        },
-        {
-          "playerId": "rfaf_26994527",
-          "number": "15",
-          "name": "GONZALEZ MORENO, IGNACIO"
-        },
-        {
-          "playerId": "rfaf_11669083",
-          "number": "16",
-          "name": "GARCÍA FERNANDEZ, ADRIÁN"
-        },
-        {
-          "playerId": "rfaf_8241854",
-          "number": "17",
-          "name": "HUERTAS TENORIO, FRANCISCO JAVIER"
-        },
-        {
-          "playerId": "rfaf_26731251",
-          "number": "18",
-          "name": "MURIANA MUÑOZ, ALEJANDRO"
-        }
-      ],
-      "events": {
-        "rfaf_8263202": {
-          "goals": 2,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "10",
-            "37"
-          ],
-          "cardMins": []
-        },
-        "rfaf_26994527": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "72"
-          ],
-          "cardMins": []
-        },
-        "rfaf_8408340": {
-          "goals": 1,
-          "yellow": 0,
-          "red": 0,
-          "goalMins": [
-            "92"
-          ],
-          "cardMins": []
-        },
-        "rfaf_38032631": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A47'"
-          ]
-        },
-        "rfaf_11833242": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A62'"
-          ]
-        },
-        "rfaf_8369645": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A73'"
-          ]
-        },
-        "rfaf_19313274": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A79'"
-          ]
-        },
-        "rfaf_5030493": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A29'"
-          ]
-        },
-        "rfaf_12093152": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A56'"
-          ]
-        },
-        "rfaf_8893094": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A62'"
-          ]
-        },
-        "rfaf_9430191": {
-          "goals": 0,
-          "yellow": 1,
-          "red": 0,
-          "goalMins": [],
-          "cardMins": [
-            "A66'"
-          ]
-        }
-      },
+      "actaLocal": "",
+      "homeStarters": [],
+      "homeBench": [],
+      "awayStarters": [],
+      "awayBench": [],
+      "events": {},
       "federacion": "RFAF",
       "categoria": "Cadete",
       "division": "División de Honor",
@@ -14693,9 +1735,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j7-05",
+      "id": "dhc-unica-j7-2650235",
       "codActa": "2650235",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 7",
       "jornadaNum": 7,
       "date": "24-10-2026",
@@ -14719,9 +1761,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j7-06",
+      "id": "dhc-unica-j7-2650232",
       "codActa": "2650232",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 7",
       "jornadaNum": 7,
       "date": "24-10-2026",
@@ -14745,9 +1787,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j7-07",
+      "id": "dhc-unica-j7-2650230",
       "codActa": "2650230",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 7",
       "jornadaNum": 7,
       "date": "24-10-2026",
@@ -14771,9 +1813,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j7-08",
+      "id": "dhc-unica-j7-2650228",
       "codActa": "2650228",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 7",
       "jornadaNum": 7,
       "date": "24-10-2026",
@@ -14797,9 +1839,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j8-01",
+      "id": "dhc-unica-j8-2650239",
       "codActa": "2650239",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 8",
       "jornadaNum": 8,
       "date": "Por confirmar",
@@ -14823,9 +1865,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j8-02",
+      "id": "dhc-unica-j8-2650238",
       "codActa": "2650238",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 8",
       "jornadaNum": 8,
       "date": "30-10-2026",
@@ -14849,9 +1891,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j8-03",
+      "id": "dhc-unica-j8-2650236",
       "codActa": "2650236",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 8",
       "jornadaNum": 8,
       "date": "30-10-2026",
@@ -14875,9 +1917,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j8-04",
+      "id": "dhc-unica-j8-2650240",
       "codActa": "2650240",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 8",
       "jornadaNum": 8,
       "date": "31-10-2026",
@@ -14886,7 +1928,7 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "away": "A.D. MALAKA C.F.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123043_admalaka-escudo.jpg",
       "awayCrest": "",
-      "score": "VS",
+      "score": "0 - 6",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650240&cod_acta=2650240",
       "actaLocal": "",
       "homeStarters": [],
@@ -14901,9 +1943,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j8-05",
+      "id": "dhc-unica-j8-2650243",
       "codActa": "2650243",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 8",
       "jornadaNum": 8,
       "date": "31-10-2026",
@@ -14927,9 +1969,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j8-06",
+      "id": "dhc-unica-j8-2650237",
       "codActa": "2650237",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 8",
       "jornadaNum": 8,
       "date": "31-10-2026",
@@ -14953,9 +1995,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j8-07",
+      "id": "dhc-unica-j8-2650242",
       "codActa": "2650242",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 8",
       "jornadaNum": 8,
       "date": "31-10-2026",
@@ -14979,9 +2021,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j8-08",
+      "id": "dhc-unica-j8-2650241",
       "codActa": "2650241",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 8",
       "jornadaNum": 8,
       "date": "31-10-2026",
@@ -15005,9 +2047,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j9-01",
+      "id": "dhc-unica-j9-2650246",
       "codActa": "2650246",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 9",
       "jornadaNum": 9,
       "date": "Por confirmar",
@@ -15031,9 +2073,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j9-02",
+      "id": "dhc-unica-j9-2650248",
       "codActa": "2650248",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 9",
       "jornadaNum": 9,
       "date": "07-11-2026",
@@ -15057,9 +2099,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j9-03",
+      "id": "dhc-unica-j9-2650251",
       "codActa": "2650251",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 9",
       "jornadaNum": 9,
       "date": "07-11-2026",
@@ -15083,9 +2125,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j9-04",
+      "id": "dhc-unica-j9-2650245",
       "codActa": "2650245",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 9",
       "jornadaNum": 9,
       "date": "07-11-2026",
@@ -15109,9 +2151,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j9-05",
+      "id": "dhc-unica-j9-2650247",
       "codActa": "2650247",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 9",
       "jornadaNum": 9,
       "date": "08-11-2026",
@@ -15135,9 +2177,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j9-06",
+      "id": "dhc-unica-j9-2650250",
       "codActa": "2650250",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 9",
       "jornadaNum": 9,
       "date": "08-11-2026",
@@ -15146,7 +2188,7 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "away": "U.D. LA MOSCA",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123043_admalaka-escudo.jpg",
       "awayCrest": "",
-      "score": "VS",
+      "score": "1 - 3",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650250&cod_acta=2650250",
       "actaLocal": "",
       "homeStarters": [],
@@ -15161,9 +2203,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j9-07",
+      "id": "dhc-unica-j9-2650249",
       "codActa": "2650249",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 9",
       "jornadaNum": 9,
       "date": "08-11-2026",
@@ -15187,9 +2229,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j9-08",
+      "id": "dhc-unica-j9-2650244",
       "codActa": "2650244",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 9",
       "jornadaNum": 9,
       "date": "08-11-2026",
@@ -15213,9 +2255,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j10-01",
+      "id": "dhc-unica-j10-2650258",
       "codActa": "2650258",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 10",
       "jornadaNum": 10,
       "date": "Por confirmar",
@@ -15239,9 +2281,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j10-02",
+      "id": "dhc-unica-j10-2650257",
       "codActa": "2650257",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 10",
       "jornadaNum": 10,
       "date": "14-11-2026",
@@ -15265,9 +2307,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j10-03",
+      "id": "dhc-unica-j10-2650252",
       "codActa": "2650252",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 10",
       "jornadaNum": 10,
       "date": "14-11-2026",
@@ -15291,9 +2333,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j10-04",
+      "id": "dhc-unica-j10-2650255",
       "codActa": "2650255",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 10",
       "jornadaNum": 10,
       "date": "14-11-2026",
@@ -15317,9 +2359,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j10-05",
+      "id": "dhc-unica-j10-2650254",
       "codActa": "2650254",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 10",
       "jornadaNum": 10,
       "date": "14-11-2026",
@@ -15343,9 +2385,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j10-06",
+      "id": "dhc-unica-j10-2650259",
       "codActa": "2650259",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 10",
       "jornadaNum": 10,
       "date": "15-11-2026",
@@ -15369,9 +2411,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j10-07",
+      "id": "dhc-unica-j10-2650253",
       "codActa": "2650253",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 10",
       "jornadaNum": 10,
       "date": "15-11-2026",
@@ -15395,9 +2437,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j10-08",
+      "id": "dhc-unica-j10-2650256",
       "codActa": "2650256",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 10",
       "jornadaNum": 10,
       "date": "15-11-2026",
@@ -15421,9 +2463,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j11-01",
+      "id": "dhc-unica-j11-2650262",
       "codActa": "2650262",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 11",
       "jornadaNum": 11,
       "date": "Por confirmar",
@@ -15447,9 +2489,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j11-02",
+      "id": "dhc-unica-j11-2650263",
       "codActa": "2650263",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 11",
       "jornadaNum": 11,
       "date": "20-11-2026",
@@ -15473,9 +2515,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j11-03",
+      "id": "dhc-unica-j11-2650264",
       "codActa": "2650264",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 11",
       "jornadaNum": 11,
       "date": "21-11-2026",
@@ -15499,9 +2541,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j11-04",
+      "id": "dhc-unica-j11-2650266",
       "codActa": "2650266",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 11",
       "jornadaNum": 11,
       "date": "21-11-2026",
@@ -15525,9 +2567,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j11-05",
+      "id": "dhc-unica-j11-2650265",
       "codActa": "2650265",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 11",
       "jornadaNum": 11,
       "date": "21-11-2026",
@@ -15551,9 +2593,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j11-06",
+      "id": "dhc-unica-j11-2650260",
       "codActa": "2650260",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 11",
       "jornadaNum": 11,
       "date": "22-11-2026",
@@ -15577,9 +2619,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j11-07",
+      "id": "dhc-unica-j11-2650267",
       "codActa": "2650267",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 11",
       "jornadaNum": 11,
       "date": "22-11-2026",
@@ -15603,9 +2645,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j11-08",
+      "id": "dhc-unica-j11-2650261",
       "codActa": "2650261",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 11",
       "jornadaNum": 11,
       "date": "22-11-2026",
@@ -15629,9 +2671,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j12-01",
+      "id": "dhc-unica-j12-2650273",
       "codActa": "2650273",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 12",
       "jornadaNum": 12,
       "date": "Por confirmar",
@@ -15655,9 +2697,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j12-02",
+      "id": "dhc-unica-j12-2650274",
       "codActa": "2650274",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 12",
       "jornadaNum": 12,
       "date": "28-11-2026",
@@ -15681,9 +2723,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j12-03",
+      "id": "dhc-unica-j12-2650272",
       "codActa": "2650272",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 12",
       "jornadaNum": 12,
       "date": "28-11-2026",
@@ -15707,9 +2749,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j12-04",
+      "id": "dhc-unica-j12-2650269",
       "codActa": "2650269",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 12",
       "jornadaNum": 12,
       "date": "28-11-2026",
@@ -15733,9 +2775,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j12-05",
+      "id": "dhc-unica-j12-2650271",
       "codActa": "2650271",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 12",
       "jornadaNum": 12,
       "date": "29-11-2026",
@@ -15759,9 +2801,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j12-06",
+      "id": "dhc-unica-j12-2650268",
       "codActa": "2650268",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 12",
       "jornadaNum": 12,
       "date": "29-11-2026",
@@ -15785,9 +2827,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j12-07",
+      "id": "dhc-unica-j12-2650275",
       "codActa": "2650275",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 12",
       "jornadaNum": 12,
       "date": "29-11-2026",
@@ -15811,9 +2853,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j12-08",
+      "id": "dhc-unica-j12-2650270",
       "codActa": "2650270",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 12",
       "jornadaNum": 12,
       "date": "29-11-2026",
@@ -15837,9 +2879,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j13-01",
+      "id": "dhc-unica-j13-2650276",
       "codActa": "2650276",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 13",
       "jornadaNum": 13,
       "date": "Por confirmar",
@@ -15863,9 +2905,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j13-02",
+      "id": "dhc-unica-j13-2650278",
       "codActa": "2650278",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 13",
       "jornadaNum": 13,
       "date": "04-12-2026",
@@ -15889,9 +2931,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j13-03",
+      "id": "dhc-unica-j13-2650280",
       "codActa": "2650280",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 13",
       "jornadaNum": 13,
       "date": "05-12-2026",
@@ -15915,9 +2957,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j13-04",
+      "id": "dhc-unica-j13-2650282",
       "codActa": "2650282",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 13",
       "jornadaNum": 13,
       "date": "05-12-2026",
@@ -15941,9 +2983,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j13-05",
+      "id": "dhc-unica-j13-2650279",
       "codActa": "2650279",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 13",
       "jornadaNum": 13,
       "date": "05-12-2026",
@@ -15967,9 +3009,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j13-06",
+      "id": "dhc-unica-j13-2650281",
       "codActa": "2650281",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 13",
       "jornadaNum": 13,
       "date": "05-12-2026",
@@ -15993,9 +3035,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j13-07",
+      "id": "dhc-unica-j13-2650277",
       "codActa": "2650277",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 13",
       "jornadaNum": 13,
       "date": "05-12-2026",
@@ -16019,9 +3061,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j13-08",
+      "id": "dhc-unica-j13-2650283",
       "codActa": "2650283",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 13",
       "jornadaNum": 13,
       "date": "05-12-2026",
@@ -16045,9 +3087,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j14-01",
+      "id": "dhc-unica-j14-2650290",
       "codActa": "2650290",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 14",
       "jornadaNum": 14,
       "date": "Por confirmar",
@@ -16071,9 +3113,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j14-02",
+      "id": "dhc-unica-j14-2650288",
       "codActa": "2650288",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 14",
       "jornadaNum": 14,
       "date": "12-12-2026",
@@ -16097,9 +3139,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j14-03",
+      "id": "dhc-unica-j14-2650284",
       "codActa": "2650284",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 14",
       "jornadaNum": 14,
       "date": "12-12-2026",
@@ -16123,9 +3165,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j14-04",
+      "id": "dhc-unica-j14-2650287",
       "codActa": "2650287",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 14",
       "jornadaNum": 14,
       "date": "12-12-2026",
@@ -16149,9 +3191,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j14-05",
+      "id": "dhc-unica-j14-2650286",
       "codActa": "2650286",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 14",
       "jornadaNum": 14,
       "date": "12-12-2026",
@@ -16175,9 +3217,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j14-06",
+      "id": "dhc-unica-j14-2650289",
       "codActa": "2650289",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 14",
       "jornadaNum": 14,
       "date": "13-12-2026",
@@ -16186,7 +3228,7 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "away": "CADIZ C.F., S.A.D.",
       "homeCrest": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000632407_escudotwitter.jpg",
       "awayCrest": "",
-      "score": "VS",
+      "score": "3 - 1",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2650289&cod_acta=2650289",
       "actaLocal": "",
       "homeStarters": [],
@@ -16201,9 +3243,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j14-07",
+      "id": "dhc-unica-j14-2650291",
       "codActa": "2650291",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 14",
       "jornadaNum": 14,
       "date": "13-12-2026",
@@ -16227,9 +3269,9 @@ window.RFAF_COMP_DATA["dhc-unica"] = {
       "compId": "dhc-unica"
     },
     {
-      "id": "dhc-j14-08",
+      "id": "dhc-unica-j14-2650285",
       "codActa": "2650285",
-      "competicion": "División de Honor Cadete",
+      "competicion": "División de Honor Cadete (Grupo Único)",
       "jornada": "Jornada 14",
       "jornadaNum": 14,
       "date": "13-12-2026",
