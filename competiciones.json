@@ -38,6 +38,44 @@
       "jornadas": 17,
       "archivo": "data/dhj-g4.js",
       "activo": true
-    }
-  ]
-}
+    },
+    {
+      "id": "lnj-g13",
+      "federacion": "RFAF",
+      "baseUrl": "https://www.rfaf.es/pnfg/",
+      "categoria": "Juvenil",
+      "division": "Liga Nacional",
+      "grupo": "Grupo 13",
+      "ambito": "Autonómica",
+      "codCompeticion": "48465911",
+      "codGrupo": "48908427",
+      "jornadas": 14,
+      "archivo": "data/lnj-g13.js",
+      "activo": true
+    },
+    {
+      "id": "2aj-ma",
+      "federacion": "RFAF",
+      "baseUrl": "https://www.rfaf.es/pnfg/",
+      "categoria": "Juvenil",
+      "division": "2ª Andaluza",
+      "grupo": "Málaga",
+      "ambito": "Provincial",
+      "codCompeticion": "48465929",
+      "codGrupo": "48465930",
+      "jornadas": 13,
+      "archivo": "data/2aj-ma.js",
+      "activo": true
+    },
+    {
+      "id": "3aj-ma-g1",
+      "federacion": "RFAF",
+      "baseUrl": "https://www.rfaf.es/pnfg/",
+      "categoria": "Juvenil",
+      "division": "3ª Andaluza",
+      "grupo": "Málaga Grupo 1",
+      "ambito": "Provincial",
+      "codCompeticion": "48465931",
+      "codGrupo": "48465932",
+      "jornadas": 12,
+      "archivo":
